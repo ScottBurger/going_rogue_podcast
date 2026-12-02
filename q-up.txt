@@ -1,0 +1,1454 @@
+0:14
+Greetings Scrubs and welcome to the Grog Pod Roguelike podcast.
+For each episode we hop into the gaming chair of a Roguelike APM and ladder climate for ratings numbers and if it's MMR is high enough, revisit it at the end of season at Roguelike Mind Sport Championship.
+0:33
+I am your Sport coat wearing and aggressively graying millennial lead commentator of the podcast Scott Burger and with me for the Roguelike Pro Series are my commentator Co hosts.
+This is Will Wright, your one in 1024 chance of having 10 bad flips in a row.
+0:53
+And it's Colin, the 3X multiplier, that makes your game go so much better.
+And Andrew heads up 7UP Harshman.
+We might be joined with a special guest later in the episode, but we'll leave that door open for the moment.
+This week we are talking at queue up and for the for the AI transcribing this that's the letter Q dash followed by the word up not Nubby's number factory that we originally planning on covering.
+1:24
+I think Colin, you had played that for 20 minutes and bounced off of it and.
+Yeah, I mean, it was basically a coin flip between these two games anyway.
+So I played that.
+I was like, eh, let's play the queue up game.
+And I'm glad we changed because.
+Big mistake.
+1:40
+Andrew's not the best decision.
+But yeah, so the we we landed on the Q side this time with Q Up released November 5th, 2025.
+I believe this is a Steam exclusive and published by one developed and published by one Everybody House Games that has quite an eclectic development history to say the least, having in 2017 published the board game Anti Grams and also in 20 C 2017 published a a very high up on Will's ranking game Universal paper clips.
+2:16
+Hell yeah, I saw that in the like previous games.
+I'm like this.
+This is my jam right here.
+Oh my God, I can't believe they've made another.
+It it took me a second to like feel the the like vibe between them.
+Like it felt different at first, but then once you get in the later game, you're like, Oh no, this is the same.
+2:35
+It's got that same Gen.
+Issaquah.
+But they've also made a 2020 release of Hey Robot, which is a game played on smart speakers. 20/21/2021 Babel Royale, which is like, what if Scrabble meets Pub G?
+2:51
+We have 2025 for Q up 2026 out right now, hot off the press relatively recently, I think maybe in like the past few weeks or so.
+Their game Towers of Babel, which has a lot of Q up ascetics going on with it.
+3:07
+That's that's like a a Scrabble tower defense game that is as weird as all the ones I've listed so far and coming soon.
+I don't have an ETA for this one.
+A game called Mercury Prime, which I believe is supposed to be like a traditional roguelike inspired game.
+3:24
+That the more that I watched the Steam store description for it, the more confused that I got.
+And then I thought, yeah, I'm fully on board with this, but but Q up comes into the the what?
+What are those coin wrapper things?
+I guess I don't know Coin wrapper of the number 780, third most popular.
+3:44
+I guess this I think this is a has a roguelike tag on it if.
+Not variance which makes sense.
+I mean like the the the Hacker class is roguelike.
+In it, well, I mean for the aspect if like if it is tagged on Steam with any of the things that say roguelike or roguelite or whatever.
+4:03
+I don't remember if it does or if it just has procedural generation in it Anyway, if it is on that list, it would be the number 780 third most popular with 1225 total reviews.
+Your average pro player of queue up has about 9 hours of gameplay in it.
+4:24
+But Colin, your E sports team has arrived at the queue up Grand finals but needs your one sentence description of what they need to do in the game in order to win that gigantic shiny trophy.
+Queue Up is an ingenious, intense puzzle strategy game pretending to be a coin flip gambling simulator.
+4:47
+It's quite facetious in the way it does it too.
+It's it's a brilliant system.
+Yeah, with a with a layer of satire and E sport.
+Yeah, E EE sport poke fun at.
+On top of it.
+At least in the the the initial campaign.
+Well, to, to to kick off maybe some discussion on esports, I have my T-shirt reveal surprise here of wearing my boom Team Liquid 2002 Wow that I I bust into my rotation every so often, but I thought got to wear it for this one.
+5:22
+Yeah.
+What's our history with esports?
+Because I was writing down games over the over the ages that have kind of pushed me into competitive gaming.
+I think it's safe to say that I don't know, Andrew might be the most still in that scene out of all of us.
+But like between trying to climb the ladder in Star Craft, trying to grind out ranks in Halo 2, doing some, I think I don't remember who was there with us when we tried doing an in person land event for Counter Strike.
+5:54
+I think it was Counter Strike Go that we did in.
+Oh yeah, that was that was.
+Rough land event for it.
+And then of course, we can't, we can't not mention that League of Legends, but you.
+Can't play you?
+Can't actually get over that and just completely eliminate that from the history of the.
+6:11
+Yeah, just.
+Don't, don't go into that one right?
+Also I mean this is I feel like the most a pastiche of Overwatch so like this is if if this was trying to mimic the style of one single game I think it's overwatched the most.
+6:28
+Yeah.
+That's that sounds fair, yeah.
+Yeah, well, I, I I also have something to share.
+I'll be right back.
+Goodbye.
+But I do remember like it felt like Halo 2 for maybe for our generation was like the Genesis device of like online matchmaking systems where it's like, oh, like it's the skill.
+6:48
+Like look at that little number next to your next to your things.
+Oh, what?
+What is this that we got?
+Here, Oh yes, we have.
+Here, of course, the gold medal from Penny Arcade Expo 2010 folks for the Call of Duty tournaments.
+Yes, that's right.
+7:03
+And boy howdy, I'll, I'll regale you in the review section with the the long form version of the story.
+But my wife is wonderful and she was on the team.
+We weren't married yet.
+I, I, I proposed at the at the award ceremony.
+7:22
+No, that's a joke.
+And now she also has a medal, a gold medal from the Counter Strike.
+Pardon me, Call of Duty packs 2010 tournament.
+But she while I framed mine and displayed it at many workplaces and it now resides on the wall of my house.
+7:41
+She threw hers in a drawer somewhere with some dirty clothes never to be found again.
+So just going to show our where our priorities are.
+But yeah, anyway, I think the most E sporting that I did was like in it, very casual, Very casual.
+8:00
+What I liked about the Penny Arcade Expo for many years was that the competition was reasonable.
+And then like any foray into actual E sports, I was immediately slapped down.
+Slapped down.
+Unfortunately that that that in person counter Strike go land situation like there's a decent amount of money to buy in and then the actual tournament, like the the competition level was out of control and it was pretty poorly run.
+8:32
+We showed up, we played our first match.
+We did not win, was it?
+Was this the barely hominid Team I?
+Think so.
+I think so.
+And then like like not exaggerating.
+I think there was like 4 hours until our next match.
+8:48
+That sounds right, yeah.
+That's that's outrageous.
+It's ridiculous.
+Like take my money sure, like maybe feel bad about how bad I am at this game but don't waste my time come.
+On that's the that's the old, the old style of esports.
+This is this is the new, the hot, the better kind of E sports were used.
+9:07
+It's the future.
+Yeah, well, we just flip coins so much.
+Better.
+But before we move on from this topic, I do have to mention that when Counter Strike, pardon me, Counter Strike.
+I'm just mixing up all these games names.
+StarCraft 2 Ever heard of it?
+When that game came out, I was on the the razor's edge.
+9:28
+I was on the vanguard of an amazing strategy called bunker rushing.
+And this strategy got me like they, they, they had to nerf and increase the the speed at which it took.
+They had to increase the amount of time that these these bunkers took to be built.
+9:48
+So many times, so many passes before I would give up on this.
+And yeah, basically just, you know, find the enemy base, build a barracks very close to the enemy base, run it with an SUV and build a couple of bunkers.
+Throw your Marines into the bunkers.
+10:04
+Now the gold standard was you could get, you could send in one Marine and two SC VS and the Marine would go would go between some minerals, a mineral patch and an Espian geyser.
+And then you could build, start building the two buildings on each side, giving them, walling them in so that your Marine could not be touched while they were being built.
+10:28
+And that brought me all the way to #1 folks, they had to invent a new league to, to, to accommodate for this.
+This, this is before we had like, you know, Grand Master League and all that tomfoolery.
+But so that was a lot of fun.
+10:44
+That was a lot of fun.
+But Oh my word, what's this?
+A challenger appeared.
+Challenger has appeared and she is dual wielding coins and she's flipping up a storm.
+Oh my gosh.
+Please introduce yourself.
+11:01
+Mystery dropping guest.
+Hi, I'm Dalia, a rare materiel war banner that grants plus 10 Cumult on an upside loss.
+Excellent.
+And I did try to come up with the worst possible item that I could be.
+That would be pretty bad.
+Yes, this is this has been a way overdue revisit for for Dalia having I think appearing the last time on our program over three years ago on the Hand of Fate episode.
+11:30
+Absolutely.
+Yeah, blast, blast from the past, but glad, glad to have you back for the future of E Sports.
+Curious flipping bonanza.
+Yeah, Coin flipping.
+I'm curious, Dalia, from your perspective, like was there like a specific game that you remember as like the first one that you were playing that like you really got into like the hardcore competitive matchmaking aspect of it?
+11:56
+As far as hardcore competitive matchmaking, OG Counter strike doesn't count 'cause that was all land parties.
+But that was that was a pre pre broadband era.
+So I think the first like where it's not just you whipping ass against your friends.
+It would probably have to be either Unreal Tournament 2K four at I don't I don't know what they call them in America.
+12:22
+PC bongs where you you'd rent time on the the PCs and play against people there.
+Or.
+Is that in America?
+That was in America that used to be for like 3 years.
+That was big business and I and and I and business was good or StarCraft Brood War.
+12:39
+That's probably the first E sports as we know it today where it is.
+It is people you don't know and you get to be real upset about how how much better they are at things that you think you're really good at.
+You get to be on tilt.
+I didn't like the tilt meter.
+12:57
+It's.
+A.
+It's a solid reference.
+That's a.
+That's a pretty fun just like metric to be adding in.
+Now.
+Wait, hold on.
+I feel like we've been talking for like 15 minutes and we've described nothing about the game whatsoever.
+13:14
+Well, we're.
+We're then I've dropped in at the perfect time.
+Yes, we're we're we're table setting for the table pounding, rage inducing flame wars that come naturally with with online competitive gaming.
+13:30
+And and I think like the goal that they try to to to serve.
+And I think it it really underscores how good the parody is in this game.
+I think with what do you do in this game?
+So yeah, I think this is a game where you flip a coin is flipped for you and then you get points as a result.
+13:51
+And that's based like on the face of it, that kinda is it, but.
+Well, it triggers things which may.
+Result.
+But the very the very first time you boot it up, all you do is press go and it flips a coin and you either win or lose based off the outcome of the coin flip.
+14:08
+And and I think I.
+Would like to interject in here the a little bit about the actual plot of the game.
+You it's not a real coin, it's a it's a highly specialized simulation of a coin that is like 80% of the lore that gets dropped in the game is.
+14:26
+It's not.
+Really.
+A coin.
+I kind of want to so, so this game is is very silly.
+It has you boot up kind of like this Windows XP desktop interface in a way.
+And you have like this e-mail system.
+14:43
+You have kind of like an in game shop and stuff.
+But but one of the first emails that you get, and this is this is the only one that I'll read, but I think it's kind of all inclusive of like the game's humor.
+And it does I think like a good job explaining kind of what's going on here.
+14:59
+You get one of these emails from education@strategyininteractive.com the fake company that runs the the the queue up E sport and it says it's it's FAQAQ and it says what is Q.
+15:14
+So in in this game you flip a coin, you get Q is your is your points, but it says what is Q.
+Every competitive game needs a system for calculating the relative skill levels of players.
+A rating that goes up and down as you win and lose games.
+This rating lets you track your progress as you improve at the game and can be used to match you up against players of a similar skill level.
+15:35
+In chess this is called ELO or Hilo, in in some online games it's called MMR. All ours is called Q.
+Just big letter Q.
+Who invented it?
+Q was invented by the mathematician John Edmund Carrick, a pioneer in statistics and probability theory who is a devoted gamer with a special passion for games.
+15:53
+In pure chance, during World War 2, Carrick was interned at a German prison camp where in the past time he tossed a coin 10,000 times and recorded the results.
+The results of this experiment led to the mathematical equations at the heart of Q theory.
+And how does it actually work?
+16:08
+Well, it might seem complicated.
+Q theory is actually quite simple.
+Start by closing your eyes and picturing every game of Q up you have ever played, ever will play, or ever could play.
+Arranged as a cluster of points in A5 dimensional space in parentheses, the orthonormal basic vectors Q up, West and L plus the 5th dimension of time.
+16:28
+The distribution of these points form a complex Banach space H within which your current rank is a bounded linear operator R operates Q2U.
+The important question is whether every possible R has a non trivial closed R invariant subspace W in which different from curly braces O and from H such that R of West intersects into W and it goes on from there so that that.
+16:57
+Is did you did you math nerds get a get a kick out of that math and physics?
+I did get a kick out of a lot of the stuff in this game because it does, it's very tongue in cheek about that kind of like stupidity of like our system is so balanced and, and look at all these math equations and stuff going into it.
+17:17
+And some of the emails you get into this game are just straight up using like quantum mechanical operators for things.
+And during the actual quote gameplay of this, where you see this is digital coin flipping.
+I think the lore behind it is like this is like like a like a digital representation of a coin in some sort of mathematical rendered space that can only exist in like, you know, various like highly controlled environments or like, like they.
+17:48
+Do send fake emails to you apologizing if you lose 3 times in a row.
+Yes, which I did enjoy and and aggressive emails if you win three times in a row.
+They get so mad if you if you get a triple.
+I think one of the interesting things about it to to dovetail off of what you just said, Scott, is that they talk so much about how it works and at no point do they ever make clear exactly what it is that is doing the simulation.
+18:16
+Like your idea that this is like the like as close to a plunk length like simulation of a coin flip as we can get is what they're doing is just as valid as probably any other theory any of us have come up with.
+And I think that I.
+18:32
+Just have a bunch of guys in a basement flipping coins and just writing down the results.
+Yeah.
+And what we actually see in the on the screen is a random number generator that tells us which one of the guys we look at.
+That's just as valid as as what Scott said.
+18:48
+And frankly, I like it better.
+Collin, yours is my favorite one.
+But yeah, so so you you have installed this wacky game and I guess to be to be upfront, this game isn't really a rogue like a rogue light to start with.
+It does have a mode that you unlock later that is very rogue like and we'll get to that in a minute.
+19:10
+But you are you're greeted with like a very, I think, like Colin was saying, overwatchy art style, but it feels maybe more comic bookie than that.
+I I do like the art comic.
+Bookie an Overwatch.
+I think I kind of get what you're saying right?
+19:26
+Yes.
+It's more comic bookie in that they don't move.
+Yeah, it's, it's, it's stylized, you know, it's got a good artistic style.
+Yeah, yeah, you might see the Steam page for this game and think, oh wow, I can't wait to battle over the control point with my trusty, like, raccoon buddy.
+19:47
+And I'll be maning the the giant sperm whale character and I'll be flying on.
+Excuse me, It's definitely a humpback.
+Whale.
+And then you know the cows.
+On whale knowledge. 69 or whatever is going to come in with his cool gun and like no no no no no so I but but.
+20:05
+To the games, like to the credits of the artists and of the designers, the slew of characters look like they could legitimately be in a team hero shooter game for sure.
+Each each one of which I think is actually like a very good parody of not even just like characters that you select in E sports games, but like of the sort of mentality of some of the players where just straight up one of them.
+20:35
+So like the first three that you have unlocked by default are mint the pro, Leia the medic and Luke the gambler.
+And the pro has like this like douchey pro E sports headset with like the the cool like jacket with all the sponsors on it.
+20:53
+And you know, every game has a medic class and you know, the gambler class is like, you know, go big or go home.
+And like, medic makes even less sense in this game.
+It's like, what are you medicating?
+You're literally betting on coin flips.
+21:09
+Yeah, but but yeah, we have a a a a giant whale Captain Boomer the the whale again, just it's so the spicing is so perfect here of E sports and whales.
+You have this the streamer hypercube.
+21:25
+You have the troll Pesca.
+You have it was an actual troll, an actual troll and whose game mechanics revolve around you trolling your feather fellow players and you have the wizard Quetzel, Quetzel look the you know, the the the Aztec serpent thing that's.
+21:41
+Lauderless.
+And and then like they are designed for all these characters.
+It's very good.
+It's very evocative.
+I think of that kind of scene and they all have very distinct kind of play styles to them.
+I think the first time that I played this, I I fired up the gambler and each one of these characters has their own sort of unique major mechanic that as you are going through a a round of this game, this unique mechanic fluctuates back and forth or does like a thing.
+22:12
+And then each of these characters has a kind of convoluted skill tree associated with it that triggers off of that sort of unique mechanic.
+All.
+Right, but but so specifically to the.
+Actual mechanics.
+Yeah.
+So the so all of this, the coin flipping is really only a way to start the chain of this side subtree of like a hex of nodes where you place the nodes in different spots and you create this Rube Goldberg machine of point generation of Q generation.
+22:48
+So basically you're trying to generate their version of MMR off of coin flips, which is an interesting like the further you get into the game, the more it feels like like this is the only part of the game.
+And like the coin flipping is entirely unrelated to the the game that you're playing.
+23:08
+But yeah, you you like, for the gambler, everything is like, you know, you get a 50% chance of this 50% chance of this when you unlock the robot.
+It's all about like moving from node to node of like go TOS and like trying to create some weird for loop that loops a billion times and like generates points based on how many times you've done a loop and all that stuff.
+23:31
+So.
+Yeah, they're, they're all super unique.
+And when I was first going through this game playing as the gambler, I didn't really understand what I was doing.
+I'm like, I guess number go up.
+And so each so each character you go to the skills screen and it's just this huge array of dots.
+23:51
+And some of these little dots or nodes have like fixed things that you can't, can't move around, like they're just kind of fixed in space.
+And as you unlock and progress through the game, you'll get more skills that you can kind of drop into different kind of places on this.
+24:08
+I hesitate.
+It's called a grid.
+It's more of it's a hex grid.
+Yeah, yeah, I guess.
+Yeah, it's a hex grid.
+Sure.
+And so some of these, some of these items are locked into place.
+You can't move them.
+Other, I think like a vast majority of the skills that you unlock, you can you can kind of position it anywhere on this grid.
+But it's worth noting there's a sort of blinking, you miss it thing called a node order overlay that you can click in the in the bottom that shows you that like the nodes trigger in this like big spiral pattern starting from the center and like spiraling outwards.
+24:39
+So you can kind of see the trigger sequence of like, OK, it'll start here, then it'll go here, then it'll go there and then activate this thing, which triggers like three other things around it.
+But then like the node trigger sequence will continue walking that spiral around and around and around.
+So that way you say like, OK, well, my goal here is to do this.
+24:58
+How do I action that system as these nodes are triggered in this kind of specific sequence?
+And I feel I don't know that I've ever really seen a game do that before.
+Am I?
+Am I crazy like?
+Yeah, why would anyone do that?
+No.
+25:14
+Well, which part?
+Which?
+Part is pretty.
+Unique.
+I guess, I guess like the the combination of because like there are many games that like trigger in a sequence, sure, but like using like it's, it's not even just like a linear sequence.
+25:29
+It I think like the spiral nature of it makes it so much more interesting because a lot of these skills do things with like adjacency and that lets you like jump back into an earlier part of the spiral.
+Or there are other things that are like, you know, Oh, if this skill makes a Direct Line or like a or like a chess night, like L move to another part of this grid.
+25:54
+It feels very interesting from like a space, like a good, like a very interesting use of space.
+Well, or or the the cat squad all this one once you I mean, I have still haven't unlocked that character, but you could get his skills on the the roguelike mode.
+So much of this those spoilers, spoilers, spoilers, so much of their skill is based off of if the node that triggered this was odd or even or prime number, then do this crazy thing.
+26:23
+And so you have to be like really understand exactly the triggering order and like you can set up stuff.
+So it's like trigger this, then hit this other thing, then do that again, then hit it again so that it's only triggering it on odds.
+And like, yeah, it's I, I, I will say that the, the, the closest I've played to games that feel like this or any of the Exactronic games, those are like explicitly just brain puzzle games.
+26:51
+So I was, I was pleasantly surprised by this because that I like those games a lot and I wasn't expecting it to be quite as puzzle brain oriented so.
+Yeah, I think the closest thing I've ever seen to something like this is like backpack battles where it's a similar.
+27:08
+There's a grid, you manipulate the grid and you put stuff on it and there's adjacency and things happen in a certain order.
+This is that to like the NTH degree that gets it's gameplay from you not having a whole lot of control over what you get and and being a bunch of weird bullshit.
+27:25
+And then it has like, but you're also doing fakey PvP and this is like, no, we're gonna we're gonna throw all of that out there.
+You have these things, you know exactly what they are, exactly how they work.
+There's very little uncertainty except.
+For in the hacker mode.
+And, and you just gotta, you just gotta know what the fuck you're doing in order to, to make it work.
+27:46
+It has to work the way you want it to.
+Otherwise you're going to get one bad run and reset your progress back to bronze one, yeah.
+Right.
+This game is super.
+Yeah.
+I think this game is super interesting with how it balances like the the deterministic nature of your skill tree that you've set up with the stuff that you don't have control over, which is the other the other allies on your team that show up through the matchmaking system and the opponents that you face.
+28:20
+Because there are some characters that like, so for the pro, for example, their signature mechanic is or signature skill is, is meta read where like you, you have on like the main screen, you have like your kind of main little mechanic at the bottom and you can like click on all the different heroes and you put like a little crosshair on it and say, OK, I'm going to assume like I'm guessing that the opponent's team is going to have one of these characters on it.
+28:50
+And you're kind of like meta gaming a little bit of like, you know, oh, I think, you know, as I get higher and higher up into the game, there's going to be more medics As for a reason that we'll find out in a second.
+And like, oh, like the more times, I guess correctly that a medic will show up, that will increase this, the skill that you have.
+29:10
+And then all of the things that you have your build centered around might trigger off of that.
+So if your meta read is like 100 or something and you trigger all these different skills, like, oh, that's great.
+But then on your next match, Oh no, like that character wasn't there.
+My meter has now totally reset.
+29:27
+What do I do?
+I'm screwed.
+I'm not.
+I'm going to lose that E sports sponsorship to to Circuit City.
+What am I going to do?
+So yeah, Colin, you were going to say something before.
+Oh, yeah, so, and specifically, like you are trying to gain this cue.
+29:45
+And it seems like it would be, you know, you're building this, this machine to build your MMR thing.
+And after each coin flip, you generate either the base MMRQ points or a multiplier for it.
+30:01
+And so you're like, well, it seems like you just always kind of go up.
+But if you win the coin flip, you basically get like 100 points to start with.
+And so you know, oh, you build up another thousand points and then you multiply it by 5.
+If you lose the coin flip, you start out of like -1000 so you have to balance that risk of like, oh, I don't want to have a multiplier of 50 if I'm going to multiply it by -1000 So like, especially when you get higher up and you're trying to like really fine tune your machine.
+30:34
+It's all about trying to figure out a way to get a bunch of multipliers or points on the flips that you win and keep that from happening on the flips that you lose.
+And each character has his own like interesting way of either mitigating it or or stopping you from losing points.
+30:55
+Or you just get.
+Or you just get so many points when you win that it doesn't matter how much you lose when you lose.
+Yeah, right.
+I'm sure, I'm sure there are.
+I just imagined like a speed running community for this game and it it blew my mind for a second to consider that there are people who like like try and have the minimum number of games you can do to like get to levels to the unlock the things to like have a crazy multiplier in one game.
+31:18
+And if they don't get it, they just have to reset.
+And I, I felt both hopeful for the human race and sad for that individual having to do that simultaneously there.
+Oh my God.
+Yeah, a speed run where you're trying to do minimum, minimum games played.
+Yeah, yeah, yeah.
+That would become more and more you're actually just trying to get good coin flips.
+31:37
+Do you know what?
+What's the level that you have won the game at?
+What's the minimum level?
+Is that something you guys are aware of right now?
+I didn't track it.
+That's.
+My like sort of like temperature check for like am I like doing much better than I should be because if you're level 50, which is the maximum level, then yeah, you should have won the game by then.
+31:57
+But like if you're level 40, if you're before level 40, then it starts to feel like that's where it's like your specific synergies and your setup really made a lot of a difference.
+But I don't know if.
+Well, so it's interesting because there's, there's I guess like one question for this is like in service of what Like why are why are you doing this and.
+32:18
+Irrelevant.
+Yeah.
+I think part of.
+Because because you guys record a podcast, actually.
+There we go.
+Yeah, you you are climbing the MMR ranks of podcasting and the I think the the in lower universe reason is to climb up the ranks to get to tongue in cheek novice rank at the end after after like what?
+32:45
+How does it go?
+It goes yeah, like your standard progression.
+This game, like most the competitive matchmaking games, goes like bronze, silver, gold, platinum, diamond master grandmaster.
+And at that point it's like, oh, you are you're like in the pro leagues of of coin flipping E sports.
+33:03
+And then eventually you get to Anomaly where the game labels you as a cheater and starts giving you some interesting headwinds to play against.
+But you go from anomaly to improbability rank, exploiter rank, cheater rank, and then eventually novice, which is like kind of kind of like the post game.
+33:21
+And as far as I can tell from like the the also tongue in cheek stats page that you can unlock it from the store is that you have like a a time and a number of flips that it takes for you to get to novice.
+33:37
+So I feel like that is, is maybe one way that you can measure like how good of a speed run it is with like, you know, how much time to novice, how much, how many like specific flips And just looking at the leaderboards here will is the #2182 ranked.
+33:57
+How do you?
+How do you see these things?
+You have to.
+So you have to get the novice rank and then at the stats page, there's a little thing at the bottom called leaderboards and you click on that and that tells you after you've joined one of the, the queue up E sports teams tells you what your, what your novice ranking is, which we can get into that.
+34:20
+It it tells you how many flips it took you to get from the start up to novice rank.
+So will will beat me pretty handily in that regard by getting to novice in 260 flips when it took me 377.
+So I'm way down there.
+I'll get dumped on, but is that for like the main, the first run, the campaign run?
+34:40
+Or is that for the Hacker class?
+That's for a campaign run.
+Well, that was like, that was just an intro.
+It took you how many more?
+Oh my God.
+Well I have will beat in time to novice in that it took me 5 hours and 30 minutes and it took will five hours and 49 minutes.
+34:56
+You know, I had the game minimized.
+That was things.
+Yeah, well now I have to play a new character and see how fast I can do it.
+Yeah, I'm on to three hours.
+Like yeah under 3 hours for most of the runs that were post the initial campaign for sure.
+But it's worth talking because we are a podcast about rogue like and rogue like games, whatever those are about what happens when you get to Anomaly rank, where this is where you get to unlock the hacker class, the secret hacker class from the game that allows you to play a a roguelight mode of this roguelike, I guess.
+35:33
+Well, the first thing that happens is like, you get this very hilarious red flashing warning sign that pops up on your screen that says you've been banned.
+Your account has been suspected for unsportsmanlike flipping ban duration indefinite, and your little thing just says what?
+35:49
+And it says your account has been suspended.
+At Strategy Interactive, we think play should be seriously fair, and that's why we take fair play seriously.
+Our auto moderator system has flagged your account for earning Q in excess of reasonable values and flip manipulation.
+36:05
+Uh oh, what's next?
+Well, how about a nice deep breath?
+Doesn't that feel better?
+In cooperation with our partners, we employ an around the clock team of gaming therapists and mentors to help help you help yourself.
+Together we'll work to answer questions like why is cheating important to you?
+36:24
+Why do you feel the need to prove yourself to others?
+Why isn't you or why isn't you just the way you are enough?
+Don't worry when don't worry, once you are cleared of our gaming by our gaming mentors and have watched Don't Get Mad get better, our short video series will have you back and queue up in no time.
+36:45
+And the little action button says schedule my gaming mentorship session.
+Just chef's kiss in terms of handling.
+Gosh, the the number of times that like I've been griefed by very obvious aimbotters and hackers in various games, which is any time that I lose, by the way, because that's the only way someone could beat me in StarCraft.
+37:11
+That it's just a lot of the writing that you get through the e-mail system is like that where it's so snarky but so fun.
+I just love that.
+So hacker mode, you get these things that's like you've been flagged as a cheater.
+37:27
+And now when you're playing from hacker mode, I think kind of indefinitely until you release this mechanism, you have this headwind called Q block, where at this point, like once you've mastered the game systems, you're earning like, I don't know, like 60 billion points per flip.
+37:45
+Trillions or quadrillions in some cases.
+Yeah, you're, you're just, you're just like throttling the system and bending it to your will.
+But the game has said no, no, no, no.
+You're earning points too quickly, my friend.
+That's a violation.
+38:01
+And anytime that you earn a violation by earning too many points, your point limit is capped.
+So let's say you are, you know, you are flagged as a cheater.
+You've earned 60 billion points on this flip.
+Oh, I've got it made.
+Oh, no, I've been capped down to like 1 billion or like a million.
+38:19
+I forget where it starts.
+Like 50 million I.
+Think it's just 50 million.
+Yeah, and it just feels like, Oh no, this broken build that I have I.
+Lost I lost one of the the the run before I won on the like hardest hacker mode.
+I lost because it.
+38:35
+Removed.
+Like 1.3 trillion points, it would only let me keep 100 million of them.
+And I was like, well, I never figured out how to not get -1.2 trillion points on the on the -1 so Oh well.
+38:54
+But every time you incur one of these violations, you you collect corruption fragments, which are sort of a, another kind of currency that you can use in the shop to to increase that Q blocker limit.
+So initially starts pretty low, but as you incur these violations, you can up the cap to, you know, 2 billion, three billion, I think to 10 billion.
+39:15
+And then it just like uncaps itself after that.
+So you can release that mechanism, but it does have this deliberate headway that's built into sort of like the last third of the game, maybe maybe the last quarter of the game some to some degree.
+And when you when you were playing in the rogue light mode offers, yeah, like a very serious challenge to your build at that point.
+39:39
+So maybe we'll talk about the, the actual hacker mode to begin with now where so all the classes that we've kind of described before, they all have their own individual skill trees that each one of their little nodes has like their own little logic sets associated with them.
+39:56
+And they're all like kind of themed around like the major mechanic they have going on for that character in hacker mode.
+It's just all put into a blender.
+And now you are just like, Oh my God, what do I do with all this stuff?
+And if you have not.
+Encountered some of these characters before you'll have no it well it it can give you a little bit of a preview as to how those characters operate.
+40:17
+But up until this point the game has almost been a tutorial for for this mode because it's like here's all the mechanics OK in hacker mode you have like 3 levels of difficulty.
+The easiest 1 is like you have to rank up to the next thing in 2020 games so each series of like coin flip 20. 1010.
+40:38
+OK, ten.
+Yeah.
+Is it 10?
+I thought it was 20 but anyway so. 10:10 sounds about right.
+It's 10, seven and four for the the three.
+Easy game, hard.
+And so you're so you're given 10 whole games of of coin flipping to get from bronze to silver from 10 hole flip or 10 hole.
+40:57
+Game.
+And to be clear, a game is best of three.
+I don't think we've ever actually said that, but.
+Yeah.
+So you could lose 3 O, you could win 3 O, or it could go, you know, up to 774.2.
+Yeah.
+No 55.
+And so depending on your character's build, if you win too quickly, that might be a problem.
+41:17
+If you are like, they have a super dialed and medic build, you're like, oh man, like I'm winning too much.
+This is a huge problem.
+I need that negative number, dammit.
+It can it can cause all sorts of mayhem.
+So on the hardest difficulty, if you if you only have four games to get from one rank to the next, that kind of headwind score capping mechanism really creates a very fine head of a needle for you to leap through to make sure your build is like laser focus because otherwise you're throwing a lot of points out the window.
+41:53
+So I think I I like the aesthetic of of this hacker mode a lot where one thing I felt a little amiss because I had played so much of the gambler class and then like, oh, I've got like the roguelike mode finally unlocked and then click on it.
+42:10
+Oh, it's just like the gambler skin in the background again, but like their faces graffitied out with like this pink marker.
+I'm like, I get it.
+But I just saw the the that's because like 90%.
+Of the people choose Luke the gambler as the first character I'm pretty sure, and they just wanted to make it so the hacker was like the most relatable.
+42:30
+That's my guess.
+I suppose I do really like this this like fake Linux terminal that pops up in the middle of the screen for this though, where it's like it's got like the cool hacker esque inspired ASCII art of like, you know, matches remaining and it's like in red and it just feels like a very well dialed in like terminal style display.
+42:56
+Like what a what a hacked computer would see on the inside.
+Yeah, like, yeah, I mean, if you spend most of your time in Vim and your SSHSSH ING into, you know, different servers and stuff and you have it all like decked out with cool colors and stuff, you would be right at home with us and be like, Oh yeah, this is this is my jam.
+43:18
+But with this hacker mode, you know, you, you're starting off, everything is totally random.
+And I, I have a feeling that it's the, the things that you unlock are like, you know, you, you're not given like a level 99 skill to start off with for level 1.
+43:34
+They're kind of rank appropriate things that you unlock along the way.
+But you know, the first thing that you unlock might be something from the medic class, or the second thing that you unlock might be something from the whale.
+Or the third thing that you might unlock might be something from the troll.
+And you're like, I haven't seen two of these characters yet.
+43:50
+What am I supposed to do?
+So it becomes this very fascinating.
+I still don't know what followers.
+Do followers are, as I learned?
+Because I'm not.
+You know what?
+It's not important, but I'm going to say it now because I've already started.
+Followers are essentially like the every time that a node activates, like if you have fewer followers than the total number of activations, then you'll get another follower.
+44:17
+And that's the mechanic is that you'll like you grow followers by having more activated nodes and that's kind of all there is to it.
+Yeah.
+And then I don't know how that like plays in since I've never really done it.
+I don't know like what the nodes are because I just ignore any of them that talk about followers so.
+44:35
+Well, that's the thing.
+The other one with the robot character.
+The battle bonus is literally just the number of activations, so a lot.
+Of actually no, no, there's battle bonus is for the medic, BB is for the.
+Which is same initials.
+44:51
+They use the same initials on purpose.
+Sorry to mess with.
+You it's busy Beaver, which is.
+Easy.
+Oh yeah, That's, that's really clear.
+Sorry.
+No, I mean, that's definitely on purpose.
+Like yes, wouldn't it be funny if they both had the same acronym and I got a?
+Piece of the satire.
+45:07
+I like it.
+While we're asking questions about this shit post of a game, which which I say with I'm with mad respect, like it's, you know, it's, it's very funny.
+And the commitment to the bit is, is impressive.
+45:25
+And I mean, again, these character designs, I mean, they look better and more enjoyable than like any of the Concorde characters or frankly even some of the Overwatch characters.
+But so the the the nodes, there are the permanently placed hexagonal ones, and then there are the circular ones, which you can drop anywhere when you're unlocking, when you're using skill points to upgrade the hexagonal one.
+45:57
+Does the location of the upgrade point matter in relation to at the beginning of this podcast?
+It's the first time learning about the spiral business so.
+OK, I think I understand your question.
+46:13
+How did I was under the so like I was trying to just like make them adjacent to each other and I was like, hmm, maybe my build's not working because only if I have an upgrade on that part of the hex will it affect a a a circular.
+46:30
+Oh, this is this.
+Is like the that like, yeah, this is like that experiment where they put like pigeons in a box and if they pressed a button that it either would or would not dispense food.
+And the ones where it always dispensed food, the pigeons were normal about it.
+And the one where at like only 50% did the pigeons all developed like specific rituals on on how to press the button.
+46:53
+This is this is that you?
+You skinny, you built up.
+You built up, you had like a stinky, like lucky Jersey.
+You had all of that stuff happen.
+As the resident FPS meathead and OCD Haber, you're.
+Absolutely right.
+47:11
+That's not how it works.
+Those are just like upgrades to the node.
+There is a specific sequence that it'll it'll trigger from and then especially if you're playing the gambler, a lot of them are pick a note at random to trigger around it, which introduces all sorts of chaos into that series.
+47:34
+And it gets increasingly difficult to figure out like what is going to trigger when because I like I still don't really understand like how it adds to the stack.
+Like if you hit a thing, it'll trigger a bunch of times and then another one will trigger and then it'll go back to triggering the first one.
+47:52
+And it's got some some convoluted way of.
+I think the way it works is if it's doesn't have something queued up because of like an activation, it will just do whatever the next number is.
+I believe that's the.
+Way it works.
+I'm sure Will figured it out to AT because he's he's got it dialed in.
+48:11
+He's got the high score among all of us.
+So whatever he says he's got, he's got the authority.
+But that's what I noticed.
+Yeah, game play impacting randomization.
+Cool.
+So the this, this roguelike mode, the hacker mode, when you say So what?
+What are all the random factors?
+48:27
+Basically it's it's grabbing all of the hexagonal nodes and all of the circular nodes and it's throwing and it's randomly grabbing some of those.
+Presumably the location on the the pegboard of skills is also randomized.
+Yeah, you, you will only get tier one skills in Tier 1 locations and vice versa.
+48:48
+Don't ask me how you know if something's tier one or not.
+What?
+I presume it's one of the things that can be in that location.
+I didn't do the testing.
+We'll hear from Will later, because I'm sure he did.
+I'm just going to keep saying that until we find something where Will doesn't like knowingly like grain to say.
+It's very, it's very true.
+49:03
+There are different tiers.
+I don't actually have all the logic figured out because I just kind of played it by ear, but that was enough.
+So.
+Yeah.
+But yeah, so you'll sometimes you'll get a fixed node, sometimes you'll get one of the circle ones.
+You're always given options to choose between, and you can reroll those by giving up one of your what's the word matches?
+49:24
+Matches.
+Yeah, yeah.
+Which is really important of course.
+Very possible difficulty.
+And like if you have 4:00, if you're only getting four matches to make it to the next rank and you're like you're served with three utter bolt.
+Like you know the tiers, you've learned the game so far.
+You're like, I'm looking at D's and C's right now.
+49:40
+Like what the fuck?
+You have to roll it.
+And that's where like knowing when to roll is like that's the end game like skill.
+And if you can do that, like you significantly improve your odds at getting to complete a game.
+49:55
+Because some things like like the things that are the the X molt, XQ molt, I guess I'm thinking bilatro terms here, but molt, you know, there's like 3.
+I'm pretty sure there's three, maybe there's more, but there's three that come to mind that are like if you don't have one of these in the end game, you lose.
+50:11
+And those are simply like the Angel of Death, which is like 3 eggs Mulk.
+There's another one which is Snowball and another one which I'm forgetting the name of, But like they're all like, if you hit these things last after you've built up like hundreds or thousands of molds and they're just doing 3X3 X-ray, 1.52 X, like they're doing these huge numbers.
+50:30
+That's how you set off a build.
+And if you just don't get them, you'll lose.
+And so you need to know.
+There's no amount of plus threes you can get to 1,000,000.
+Linear.
+Linear is not going to get you to the trillions and quadrillions that you need at the end.
+Well, technically a billions is really the only the number you need to get.
+50:48
+To.
+I think it's.
+It's probably also important to point out that as you are ascending through the ranks, I think we we maybe glossed over this a little bit, but like in Bronze league, for example, bronze rank one, when you win, you get 100 Q points.
+51:04
+Hooray, on a loss you get -50 oh, well, that's not so bad.
+Silver one on a, on a win, you still only get 100, but on a loss, you get -500 and as you progress through the game on a win, you'll only ever get 100 points.
+51:23
+But on a loss, that will start to climb exponentially, where at cheater rank you're losing 100 million points per loss.
+And so, you know, if, if on a win you're only getting plus 100, on a loss you're getting -100 million, how are you going to balance that math equation with all the skills that you have in order to get to the next rank before your, before your matches timer runs out?
+51:51
+And that's, that's really the the essence of what's going on here.
+At the lower at the lower tiers, you usually can generate enough points on your board to turn that negative number into a positive number.
+So you can make like a little bit of of Q on a loss at the higher levels.
+52:10
+It's not.
+It's no longer about getting stuff out of the loss, it's about making sure you don't lose very much by by.
+Equipping grit and setting your cumul to 0.
+Yes, exactly the like the absolutely required item, but.
+Yeah, the grit is.
+52:27
+Grit is 1 and the other is putting all of your ex molt nodes behind on win node triggers.
+And so there's one in particular which is on win it will activate everything above it within a certain range and on loss everything below it.
+52:44
+And so there's a number that are like, yeah, on win, it'll do off in this direction.
+Or it's just generally on win or versus on loss, it'll like trigger different nodes.
+And if you could just put all of the big multiplication stuff at the very end of the interaction after the win has secured, then you'll only hit those like massive sort of multipliers like yeah, after after you're sure that you're win.
+53:09
+Otherwise if you lose, you doesn't expand by quite as much.
+And so that's really the goal is, is to find those nodes or alternate.
+And then it's not a requirement.
+It's not a street requirement because you can actually just like oscillate up and down every single time and go right back down to 0 because Anomaly as a, as a skill level actually puts a floor for you can't actually go back to bronze one once you get to Anomaly.
+53:33
+And so once you get to that level that if you're bouncing up and down, if you're bouncing up high enough, you'll earn enough to like break the, the Q block.
+And that's, this is me talking about a lot of terms.
+You're not playing the game.
+You have no idea what the.
+It's it's rather than rather than climbing up the stairs.
+53:48
+If you throw the bouncy ball at the ground so hard that it flies into the stratosphere, it doesn't matter that you have to do it a bunch of times to get it up there.
+Eventually you'll hit a plane.
+And those are the two primary ways to play in the game basically right there.
+Like you go up and down by an insane amount or you do it in a very controlled fashion to like, you know, 2 steps forward, one step back sort of thing.
+54:09
+Well, even as.
+Like adage, it doesn't matter how many times you got to throw the physics defying bouncy ball, eventually it'll fly up into the stratosphere and hit a plane.
+Hey, this just in this just in.
+I got AI got an update, an update from one of our our other friends of the show, one of our other past guests from Helen.
+54:31
+Helen, y'all, Y'all think you're cool?
+Y'all think you got high scores?
+Y'all think you got those chivos?
+Well, guess what, Helen was on the ground floor.
+She played the demo of this game.
+That's right.
+So that's pretty impressive.
+But hey, we're talking all about this.
+54:48
+This the rogue like mode always.
+Of course, we're interested here on the Grog pod.
+How long are the runs?
+Is the run length ideal or less so?
+Three hours, yeah.
+55:04
+What I mean?
+Oh yeah.
+Well, it depends on how you define a run, but yeah, like you could maybe win in three hours.
+And and you're talking about the hacker mode specifically, Yeah, because I.
+Because the other one the other stuff has other bullshit like all the emails.
+The campaign like slows you down with a.
+55:21
+Bunch of well you can't actually lose if you're playing one of the like main characters.
+You just you just keep gaining XP.
+There's no loss condition.
+I was taking very studious notes from a queue up speed runner who I think speed ran the medic class in like 90 minutes.
+55:37
+So I feel like there's you you.
+It can probably take us average gamers around 3:00-ish hours, especially if there's lots of beard scratching.
+And I bet that.
+Is an awesome GDQ stream.
+For real I would.
+55:53
+I would love to see that at GDQ.
+I feel like the fat on it will the better you are at this game the faster you can go the more of the game is actually just the you watching the coin flip part.
+And and.
+Which does feel bad.
+Nobody watched.
+56:09
+Nobody watched that stuff, right?
+Like it was all on the side of the game.
+And like I always had like 2/3 for the game, 1/3 for UT.
+We're ready, whatever the fuck else I'm doing.
+And Seinfeld.
+And.
+I put it on normal speed and I watched the whole thing every time.
+56:25
+Listen, I'd like to mention your.
+Behavior.
+Called Nubbies number Generator and this is a great game to play while there is something else happening on the interesting.
+Because you play both of these games at the same time.
+Absolutely Steam.
+56:41
+Does Steam let you play 2 games?
+Yes.
+Yeah.
+In some cases Steam will let you play multiples of the same game multiple times.
+Could you been playing?
+Could you play queue up on like both halves of your screen?
+That sounds like something a cheater in the game.
+56:57
+Damn.
+And waiter.
+I know that.
+For most most.
+Games you got to like hack it to to not get make steam freaked out.
+But like some of them have specific like launch commands to be like no let's steam as launch as many of these as you want and they do that for speedruns.
+57:14
+You know what I realized?
+We never did.
+We never did the Co-op mode.
+Why would you?
+That's a, That's a, that's a fair question.
+That's a fair.
+Question an extension of the shit post extension of the joke is like oh what if you could play this up to three of you.
+Could play the medic class, you could all be medics and you could make it so your losses were wins.
+57:33
+Unironically, there is an aspect to this game that once you hit novice rank and you, you select like a a fake E sports team to join.
+Like weirdly, the game does feel like it has an option to be like this weirdly competitive game at that point, 'cause you have all the stuff unlocked.
+57:55
+I can imagine if, if you had ten other sickos wanting to, to do like a best of five money match at some like, you know, some fighting game tournament or something like that, You know, like we're gonna, we're gonna hook up a bunch of laptops.
+58:13
+We're gonna get, oh, I guess it's technically A4V4.
+So you, you and seven other sickos to play this game.
+There's there's like a lot of interesting stuff that like could, could happen where, you know, if you, everyone hits the matchmaking thing at the same time, you'll be partied up or well, I guess, yeah.
+58:32
+Like the two parties like join in and then now you have like, if your goal is like, all right, we're gonna win this $100 prize pot in a best of three coin flipping match.
+And like, I can just see like us strategizing like, OK, I'm gonna, I'm gonna go medic.
+58:48
+So that way I can like reduce everyone's queue down and that'll boost up.
+Like I think the matches that I've been doing, I've been getting like 8 trillion points.
+And then everyone else on my like all the bots on my novice team are getting like mega negatives.
+And the one time that Will and I accidentally queued up at the same time, I had something like 88 trillion points and Will had something like -86 trillion points in our, in our money match that we had going.
+59:20
+As a big as a yeah, there's a big loss right there.
+But you know, it was on scale.
+That was totally fine.
+It was expected.
+As long as you get 1 quadrillion points the next flip.
+But it's interesting because like at at the novice level, you you can win the OR lose the coin flip, but the actual match result is determined by who has the most accumulated positive score at the end of it.
+59:44
+So you could lose like your your team Grogpod could lose O3 for all L's on the flip.
+But if we come out with like 75 gorillion points at the end of it, then we won the match because we had more positive points.
+1:00:00
+So it's there's like all this just completely insane like Uroboros of like the game eating itself at the end of like it becomes like weirdly compelling.
+Like the more Shitpostia gets is very is is fascinating.
+1:00:18
+And yeah, I think that like that, that could be a legitimate case or if.
+I felt bad that like maybe I, I should like join in with like with Andrew to get him over the line to, to unlock the anomaly mode.
+But but it does feel like the times where you match make and get like other humans that you're playing against feels interesting like this.
+1:00:42
+Just the fact that the game has the option to like get a crew together to go and like play this cooperatively is great.
+And I I never played it cooperatively, but just the fact that it's there is fun.
+And that brings me to the point of, oh, you thought this was just a parody game?
+1:01:01
+You thought this was satire.
+No, no, no.
+There's multiple jokes of different types.
+We've also got some beautiful.
+I wouldn't call them puns.
+I would say clever word play.
+So Co-op, queue Co-op, Co-op it's right there.
+Queue up, Co-op, boom it's right there.
+1:01:19
+Furthermore, at first you think queue up the name of this game is is a reference to like which side of the coin is going to be up?
+Not so fast.
+You have to enter the queue to start a match, do you not?
+You need to queue up in order to play queue up.
+1:01:36
+Whoa, come on now.
+It's working on multiple levels.
+I mean, that's the pun, right?
+That's it right there.
+That's the first one.
+But yeah, the first one of two, The first.
+One of two folks and now we need to talk.
+About just like the sides on a coin.
+1:01:52
+Whoa.
+Whoa.
+So check it out at some point, Colin, actually, I shouldn't dime you out.
+Dime.
+See what I did there?
+All right, so someone was complaining about the fact that you can't, that there is not a turbo mode for getting into these matches quicker.
+1:02:10
+No, no, no.
+As far as I can tell, every time you go into a match you have to hit the Q button and then the game makes you wait.
+Well, if you're playing on online mode.
+Yeah, you got to, you got to do offline if.
+You're you got to do offline only off like the online mode's bad.
+1:02:25
+Oh my gosh, it's so my my complaint.
+Excuse me?
+Right, so I'm not now you might think.
+You should you should be able to pay you should be able to pay your money to get like a queue queue skipping that would be that would be the appropriate that would be the appropriate satire line satirical.
+1:02:45
+That in.
+Here with all of these low queue people who don't know about this, it's just low.
+I mean, you need to get some queue boosters.
+Come on man.
+You boost.
+Honestly, Colin, you're starting to talk me into the fact that maybe the satire didn't go far enough because every time you drop something that would have made it go better.
+1:03:05
+Like he really does understand the satire of it so much better than they did.
+Yeah.
+So the e-mail, each character you play, all of the emails are exactly the same.
+They should have been very slightly different for every character.
+So they're like you are you big gambler?
+1:03:22
+You like, I can't believe you'd you'd risk it all like that.
+And then like for the whale, it should be something about how like we love how much you're spending on our game.
+But then all and at the same point regardless, that would be satire.
+So I actually have a counter argument to that that agrees with you, but in a different way.
+1:03:40
+I think the emails should not be from the perspective of the characters because you play the characters I.
+Think or that yeah or they should be linked to an account.
+Yeah, account.
+But the emails you have talked me into, the emails should not all be the same because the broad strokes of it, none of the emails matter.
+1:03:58
+The point of the emails is look how silly this is.
+Look how?
+Look how this is being taken seriously by VCs and and tech people who have absolutely no connection to to gaming or E sports or any of this.
+And you don't need to tell the exact same story with the exact same beats in the exact same order to do that.
+1:04:21
+You can have, you know, 100 and something randomly assigned emails that you just kind of get drip fed and maybe like a main plot point series of emails that get you to the end.
+It doesn't have to be exactly the same.
+I think so, you know when, when they get ready to make queue up to I think we make Colin creative director is what I'm saying.
+1:04:42
+Yeah.
+I agree.
+Well, I was going to say that I I like that the the game actually makes you sit through 30 seconds every time, but apparently you don't have to do that.
+You don't have to.
+And what's funny is like I think even if no one else is queuing up.
+Yeah, I actually went, sorry, I actually went online to Google it to figure out like, is this a common complaint of the game that you had to wait to queue up?
+1:05:04
+So I did not find this immediately, Andrew.
+But I think part part of the subtle satire is I think if no one else is queuing up for the game, it will like randomly, it'll it'll either like like randomly select like, oh, it's like between, you know, 5 and like 65 seconds or something.
+1:05:24
+So even if no one else is playing the game, the fact that you're like waiting in this imaginary matchmaking queue for like over a minute, like on on one side of the coin is frustrating game design, but on the other side is like amazing, brilliant satire of like.
+I got to get.
+1:05:39
+Correct.
+I thought it was funny, like the first five times, yeah.
+And then I was like, actually.
+Doing it all the way through now for for me as subjectively correct.
+Take will write.
+But as you because you were watching Star Trek on your other.
+Side and you're like you hit the button like it just trains you to like not pay attention to anything going throughout the entire match.
+1:06:02
+And so you like, you hit the button, you ignore the game for like 4 minutes as it goes through this auto battling thing and you're like OK And then you come back into it and you like make a few moves.
+And I like that sort of.
+Like hands off.
+1:06:18
+Yeah, the hands off nature of it, the fact that I could do other things and then come back to it and there's no, there's the only information it reveals to you is like is the sequence of your nodes in the right order.
+That's all it's revealing.
+And so if you choose your own involvement right, like you understand the pattern, then you don't have to actually tune into it.
+1:06:39
+Yeah, like you get a really big loss and you could be like, wait a minute, what just happened there?
+And you'll watch and you'll see, oh, we went here, we went here.
+We were here.
+Oh, we did.
+We were not, we were not close enough to 0 on this loss to start juicing up the multiplier here.
+And that's the only amount of attention you need to pay.
+1:06:54
+You can.
+You can be watching Seinfeld on two different monitors, watching two different episodes at the same time if you wanted.
+To well, I'm gonna disagree with you, but agree with you in a different way, Dahlia.
+Hey, I did that earlier.
+That's a.
+Lot 0 Attention.
+I tried to pay 0 attention.
+1:07:10
+That did not work.
+That did not.
+Work.
+You gotta you gotta know the game. 1st, I guess I'm still technically moving forward to some extent, but hey now if you do pay attention to the actual the actual match, as it were.
+That coin flip animation Woo Mama really good.
+1:07:30
+That is crisp.
+This is a nicely rendered coin.
+And I'm only like half joking because as if you've been listening to the podcast for a while, you know, I'm very critical.
+I've got I've got my eyes trained and I'm looking for any time a developer slips up on a dice roll animation, I'm ready to jump.
+1:07:49
+Famously DND beyond terrible dice rolling.
+The worst animation is dreadful.
+Dreadful.
+Astonishing how many times it gets like weirdly half cocked.
+So true, so true.
+But I need to increase the gravity I think.
+You've got pump that gravity SB under score gravity 200 at least.
+1:08:07
+I'll talk to my guy.
+But with Q up, you got this, you got this great animation.
+And again, I'm only half joking.
+This could this could look terrible and it could you know, it's kind of the core visual of the game.
+So you know, the fact that they're able to nail it.
+I do.
+I do appreciate.
+1:08:22
+I do appreciate and.
+They've got a really solid normal map on there.
+Oh yeah, without a doubt.
+And I'm going to go, yeah, normal map, bump map, all the maps are OK Bitmap probably.
+I'm on.
+I'm on.
+It how they make the diffuse.
+I am now looking for queue up coins which everyone on this episode will be receiving in the mail for.
+1:08:45
+Christmas.
+For grog mess, queue up coin.
+Come on baby, Surely there's a hastily 3D printed one.
+Oh no.
+Andrew, you could, you could become a AQ millionaire.
+I could being the first person there's.
+AQ coin shaped hole in the market.
+1:09:01
+Or I guess no it'd be AG millionaire cause GS the currency.
+Yeah, we haven't really talked much about the shop.
+Oh yeah, there's there's also items and stuff.
+There's yeah, I guess like the.
+Oh yeah and the like PvP combat, I forgot about that too.
+Yeah, there there's a There's weirdly a lot going on in this game for how simple it presents itself at first.
+1:09:21
+So the shop, I think we we touched on a little bit before, you have these gems that are kind of your meta progression of like you, you like, you get gems from leveling up.
+There are other items that like give you gems and stuff as you play, but you use that to like unlock more items in the shop or unlock various other game mechanics.
+1:09:42
+Like I think you use the the crystals or diamonds to unlock specifically the the game dueling option.
+But these are things where and they're all they all feel so E sporty as well, where they're just like like weirdly random, but like also kind of like semi adjacent to video gaming in a way.
+1:10:05
+And that you'll have like different flavors of them, like, oh, this one's like a mech flavored one or this one's like a material or a magic 1.
+And they all have different rarities associated with them.
+But they there are ones that you can stack called shards.
+1:10:23
+So if you get like an 8 ball that gives you +8 molt and you stack 19 of them, that's 8 * 19 whatever that number is molt that your items will trigger off before your whole spiraling skill tree sequence initiates.
+1:10:39
+So if you also like, there can also be skills that trigger things like oh, trigger the item that has the most stacks as well.
+And if you put that at the very end, there's, there's lots of variation involved with that.
+There are things that but like you know, the paper doll gives you plus 600 Q per hero that matches you on your team.
+1:11:01
+So if you just have a another case for getting a bunch of your friends in, if you just roll a whole team of medics that everyone has a bunch of paper dolls in their inventory.
+You can stack up a much of early game money that way.
+But like will you were pointing out there's an item that's like, if you're the only player of your kind on your team like that, complete paired with the hacker where you in the hacker mode, you are playing offline and you are guaranteed to be the only person in that entire match who is a hacker.
+1:11:35
+That will just pop up automatically and then you'll just like be rolling in the the cue points as a result.
+But there's also this hilarious and convoluted PvP system called honor duels where your character, let's say like your third down or you're like the third row down.
+1:11:55
+We'll get into a duel at the end of the coin flip skill tree sequence with the the player opposite from you, the 3rd row down on the other side of the team.
+So you you battle for bonus XP and each player will have some HP, you can add items and crit and speed and all sorts of things.
+1:12:18
+And you have this triangle of Pokémon types that you know, material beats magic that beats mech that you know the cetera where the end goal for this is just getting bonus XP for your character.
+So once you hit level 50, you don't really have to worry about it anymore.
+1:12:33
+But if that's another kind of thing to balance as you're playing hacker mode of like I.
+Need unless you're playing one of the ones where you get extra Q if you win your thing.
+There is one.
+Note that if you if your opponent has been killed, you get plus 1,000,000 Q.
+1:12:51
+Yep, that is such a.
+That's an S tier right there.
+Which?
+Makes sense so.
+You you have to kill the enemy because 1,000,000 but like like that's like that's a.
+Factor 1,000,000's a lot.
+It's a factor of 10 from like almost all the other like nose you could possibly get.
+And because you can trigger it so many times, you could easily get out of the negative even in the most advanced losses that you have.
+1:13:16
+It's very good.
+Yeah, and I thought like the first time that I encountered the auto or the the PvP thing, I was like, this is it just adds to the to the zaniness factor.
+Because I, I think the thing that you like, the specific thing that you unlock in the shop, like all of the, all the unlocks in there also have hilarious descriptions of like the PvP 1 is like, well, people were clamoring for at at queue up interactive.
+1:13:43
+They were clamoring for more PvP mode.
+So we added this in.
+So here you go.
+Have to have fun with the, with this thing in a very kind of defeated tone.
+There's lots of things of like, you know, here's more crystals because we know people love crystals and other things of like we're running out of create creative things right here.
+1:14:02
+Please click this How?
+How.
+Disappointed they are when you buy the shop re roll.
+But yeah, all sorts of, but yeah, I think like that that item inventory stuff combined with how your skill tree pops off is kind of like another kind of key core component where it's really like helping to define your build and another major source of the randomness in the game that you have to mitigate.
+1:14:32
+Did we want to talk any about balance blind spots?
+I mean, we can.
+There are there are several blind spots, but I'm not sure that they are detriment to the game.
+I feel like this is one of those games like luck be a landlord, where once you absorb the meta of the best strategy, you just do that and then you win like the the fun of the game is learning how to beat the game.
+1:14:57
+And I think that for a game like this, you don't it is it's not infinitely replayable.
+Like this is not like a traditional rogue like because there is one pattern of end game win states.
+And I say this to someone who has three of the the highest level difficulty wins in a row.
+1:15:16
+And then that's my own hornier.
+But like, I think I understand at this point, like what the game wants from you and I just, Oh yeah, go ahead.
+So I, I was looking through trying to figure out if they're going to do any more development on this and I found out they added the hacker after release, which makes a lot of sense.
+1:15:37
+It does feel like they built everything else and then added the hacker on.
+I think that they could squeeze another couple hours out of you if they retooled some of the items only for when you're playing the hacker because basically the ones that talk about like how many bots are you facing?
+1:15:57
+How many people exactly like you?
+It's like these items don't make sense if you're playing the hacker and if they just change those or remove them it would change the like optimal end game strategy by a substantial amount.
+Want to make more fun though, because I feel like learning those strategies and exploiting them as the final status you get as an exploiter, like that's the the class you get at the very end.
+1:16:22
+Like it feels like that is the point is that you once you learn that that that quirky little guy plus 100 bolts and the capitalists and the grits, like as soon as you learn the synergies there, that is you beating the game and that's you are awarded with the here's the smart person badge and it feels like a yay we did.
+1:16:47
+It you've won and you don't have to play ever again, and also you kind of can't play ever again.
+Well, if you play again, because it has a little like whenever you open up the the hacker option at the start of the game, it says streak and it says zero.
+Well, you can't have that.
+And that's why I played so much because I'm like, I need to know if the style that it seems like the ultimate strategy, if it's actually is it reliable?
+1:17:13
+And so that's why I had to do it a few times, but it seems like it is.
+I'm done with it now.
+I think with my hours I feel like I'm at like 70 in like 7.
+Days maybe?
+Like it's like it's, it's it's a lot of hours and not a lot of time, 58 hours, OK.
+1:17:29
+I'm only at 18 hours, but I guess I wasn't really playing it on my side screen, so most of the time I was actually watching all the things go.
+I just want to watch my rube Goldman machine, Goldberg.
+Yeah, I think I think this game has a lot of interesting things that I I want to see more games like this, either from like the satire aspect or just from like the Rube Goldberg machine style.
+1:17:53
+Like shit's popping off number go up crazy high.
+Like it's it's just it's such a unique thing.
+It's a.
+Stanley Parable of sorts.
+This is like a Stanley Parable of this category.
+Yeah, anything else we want to talk about before we we get into our MMR rankings for for this episode?
+1:18:17
+I guess I will say that the the ending for the campaign mode is very fun.
+It has a lot more of that kind of tongue in cheek computer fun Ness to it with with Bennett Fadi and Gabe Kazillo from Baby Steps having a a fun kind of conversation about the rebooting, rebooting the universe of simulations at the end of it, which was a nice touch.
+1:18:39
+So yeah.
+Yeah, well I'll kick us off with our ratings here.
+Now generally I remind all the listeners that my Co host hoodwinked me into using a weird goofy rating system and then switched to a a different system.
+1:19:00
+Sadly, I'm still stuck on the old one.
+So it's not perfectly random, it's not perfectly 5050 coin flip, but I, I don't feel right giving this game a score because I like, I mean, yeah, it was technically running and I was technically pressing buttons on it periodically, but I, I barely engaged with this game.
+1:19:21
+Yeah, but what do you get?
+What score do you give Nubby?
+What score to get nubby?
+I mean, it just it generates numbers, so it's got to be like the highest maximum possible I would say.
+What?
+What's the highest maximum number?
+The highest?
+1:19:36
+Oh well, we'll established that for rankings.
+The highest possible numbers 11.
+Actually, it's true.
+It's.
+True.
+Now I can think of a couple numbers.
+Fast 11.
+That can't be it.
+Keep going.
+That well, 1314.
+Now we're talking I literally.
+1:19:52
+Never heard of these numbers before.
+But yeah, so back to my opening story about our experience with E sports.
+So there I was, PAX 2010.
+We're playing Call of Duty 4.
+The first time they made a Call of Duty 4.
+We're playing this goofy mod to make it more like Counter Strike, which begs the question why we just have a Counter Strike tournament, but whatever.
+1:20:10
+So but but look, here's what I got a cop do is that.
+We did get the gold medals, but we did not actually get first place.
+It was like, it was like the release it was.
+It was the year that StarCraft 2 was released.
+And that sort of was the first time in in the zeitgeist of competitive gaming that like the idea of platinum, something higher than gold had been introduced.
+1:20:33
+And and so the actual winning team received silver medals.
+And from a distance, I thought, well, maybe they're like platinum medals or something.
+But like, really, I was in a state of mind.
+I was so excited to to win, quote UN quote, win or get a get a a medal at one of these packs events that I was, you know, willing to justify it.
+1:20:54
+However I needed to like, all right, we got the gold.
+What a deal.
+In retrospect, I think I realized that the reason that the other team I wasn't angry about getting the silver medals in place of the gold medal is the fact that they got so much more prize money.
+1:21:10
+So that was that was probably why they they didn't care.
+But yeah, so let me go through my notes here real quick, wrapping up my thoughts on on queue up.
+It ain't it ain't my kind of game at all.
+But like I'm shocked that with all this number go up talk, we haven't discussed like the UI at all.
+1:21:28
+There's lots of like bars raising and sound effects and like there's that spiral happening and it's kind of a, you know, it's definitely got this a very good design in terms of its in in terms of its casino slot machine UI design.
+1:21:45
+And I think that will kind of, you know, resonate with some people or it'll further buff the enjoyability of the number going up and and having a a combo that's really cool and killer and great.
+I think it's despicable if anyone's skipping the 32nd queue time, that's essential to the joke.
+1:22:06
+And frankly, I think it's an insult to the designers if you if you skip that.
+So that's that's my two cents on that.
+And lastly, hey, queue up.
+Talk about a game that needs AVR mode.
+I need actual physical coin flipping.
+1:22:23
+Come on, let's go.
+Sorry.
+In my in my defense, I played this game on my Steam Deck on the train, OK?
+I wasn't.
+I wasn't offline on purpose.
+That's so true.
+Of course, yes, Dalia, you're absolutely right.
+You are the exception and and of course, you're exceptional and, and thank you for being on the podcast, So appreciate it.
+1:22:44
+All right, who's up next to I score on this?
+Yeah, I will.
+Shockingly, I will go next giving this game a lucky 7.77 just I think like just barely behind luck be a landlord.
+They feel so similar in DNA.
+1:23:01
+The only reason I think why is I enjoyed this game a lot like this game a whole whole lot.
+I think it's it's the aspect that like the hacker mode, like the rogue likiness to it feels like it's so good that I want I want like a standalone version of that, like almost like outside of the queue up spectrum.
+1:23:23
+I don't know, like I'm conflicted because there's so many good things that I'm like, I just I want more, but I don't know why that ranks it.
+I feel well luck me a landlord, clearly a rogue first style game.
+The fact that queue up is basically more of like a single player auto battler RPG to begin with, which is fine.
+1:23:43
+I think the hacker rogue light mode is done very well and then it complements the main game very well.
+So if it was like if it was just like just ranking on that, I feel like that would be kind of the the number they give it.
+None of these numbers really make any any difference anyway, but I think the the very minor nitpicks that I have, it felt like when I was the first time I was playing, it felt like it took a little long to unlock the the roguelike hacker mode.
+1:24:09
+But I can see why because it it's overwhelming once you get there.
+Once Colin pointed out that the e-mail story content was the same for every character, I thought, well, yeah, I kind of, I kind of want it to be a little more nuanced or different.
+Like, otherwise I'm just going to be skipping that whole bit for every other character, which I don't know, like, again, it's a minor thing.
+1:24:31
+And I feel like there's there's like a missed opportunity for some kind of like E sports level, like boss team, like a like a team rocket that you fight every so often of like this is like your rival enemy team or some there's something like that that feels like there's kind of something missing of like as you progress through like, oh, team rocket has come back like from from the losers bracket finals to to finally fight me in the in the end game or whatever.
+1:24:57
+Again, like very minor things did not really sour my overall fun with the game.
+So the goods here.
+I think this game has just an absolutely fascinating premise and it's just top tier parody of this thing that was like a big deal for my my early adult years.
+1:25:18
+I think the the build decision that you're doing in this game is is also super interesting and it's it's so unique.
+Love the art style.
+It's very fun and tongue in cheek and I think that just the overall game systems is very well done.
+1:25:34
+I think this is a very interesting incremental auto battler that has a rogue light mode in it and I think that that mode is has done very well and complements the main game, which is no small feat to accomplish.
+1:25:49
+So for me on the Scott rankings 7.77 just behind Luckbee landlord and just ahead of some of other games that we have played in the past like the last spell or I guess just barely ahead of of ball X pit.
+1:26:07
+But overall, overall pretty good because our Colin and the number changed.
+I did.
+I'm upgrading.
+I had a bit where I was like, well now because you guys have the same number, I'm gonna force you to flip the coin for who goes next.
+1:26:25
+But my God.
+Wait, wait, you went.
+Down will I went down.
+I went up.
+I was gonna, OK, I mean, like it's all in the range, it's all viable, but I mean, I can go next or you all right?
+Fine, you go next.
+OK I I mean I I was an 8.5.
+1:26:41
+I looked over the games I had an 8.5 with and then I moved it back down to an 8 point O and I.
+Actually ranked blueprints up so that I could move this game up.
+Yeah, because I feel like, yeah, this is not a.
+Blueprint, I was like, I was like, it's it's tied with blueprints for me.
+So I was like, well, if this is a yeah, all right, you go.
+1:26:58
+OK, Yeah, No 8 point O this is a phenomenal game and an unexpected delight.
+And I think that the this this the game luck be a landlord has been thrown out there.
+And that is the that is the feel right there.
+1:27:14
+This luck be a landlord has as a slot machine right where it's an auto bad lurk quote, UN quote where the battle is like, how will things land?
+And that is like, how will your flip turn out?
+How will your activations like run like?
+It's all about like how the synergies work through this build that you're, you're creating in a way that it's, it's very, very satisfying, especially the exponential nature of it.
+1:27:39
+And, and they've really tapped into this like this thing that is so human where when you see the number go up in this incredible way and you realize, oh man, if I only put these nodes together in this format, it will hit this, that the Angel of laws, the three XQ.
+1:27:58
+If you can hit that multiple times and then like add more to it so that it'll even more often.
+It's just like saying like, wow, quadrillions is the numbers that you're getting up to when like you're being limited down to like billions and it just feels like, Oh my God, I'm lifting such a huge number right now.
+1:28:16
+And all the little things in the in between the the the the items, the the exact nodes.
+They're a balance issues, sure, but like it's a game where you play it till you win in most cases and then you're done with it.
+Or my case, you want to win a few times in a row and it's a blast the entire way through.
+1:28:38
+Like every time I had this game open at no point, unlike other games, like am I thinking, oh, I just wish this is over.
+Like I'm always like absorbed and interested and thinking about the placement of the board and all that fun stuff.
+1:28:53
+It's just it's an 8 point O game.
+It's a great game.
+You should play it.
+And with that, here's Colin.
+Yeah, so I actually boosted blueprints up to 8.1 so that this could also be an 8.1 and then beat out a couple games at 8.
+Yeah, I yeah, I agree with most of the things that Will had in his review.
+1:29:14
+Like there are some there are some flaws.
+I think it could be a better game.
+I think it seems like they're not updating it anymore, so I doubt it will become the game that I like.
+I think they could, I think they could get a half point more out of this with a little bit more balance, a little bit more work on story stuff as you're playing, a little rejiggering of things.
+1:29:33
+But yeah, like, I, I was delighted by the puzzle aspect of it.
+And like, how like the further into the game you go, the more it feels like the coin flip is some like literal engine powering your other engine, which is a very interesting perspective on it, on like randomness in general too.
+1:30:01
+And like how it became just like, it's just one key thing.
+And like how you could bet on all this stuff and organize it so it all falls, these dominoes fall in a specific way that triggers all these things.
+So I had it.
+It definitely scratched a puzzle itch that I haven't been able to scratch in a while.
+1:30:20
+You know, I put it, I I, I mentioned Zach Tronic games before.
+I think those are probably the closest games to this style of game in terms of just like you need to achieve an objective with this weird spatial timing mechanism, arrange things to do.
+1:30:36
+So it just happened to have like you need to optimize for two separate states, a coin up or a coin down.
+So I like, I thought that was an interesting twist.
+And yeah, I like the game.
+Nadalia, as the esteemed guest that we have here, you get the final say the the the last games that you came out of the podcast were for were for hand of Fate 2 and Hand of Fate one.
+1:31:01
+Where does where does this rank on that on that spectrum?
+This is the worst game I have ranked for this podcast.
+Frankly, that's not true.
+I think this game has more interesting things to it than Hand of Fate One does.
+I apologize for the joke that is based entirely in lies.
+1:31:20
+I think this is a really good game.
+I don't think it's as good as Will does, but Will knows the game better than I do.
+Maybe this is a game that just keeps getting better the more you play it.
+I'm I'm convinced I think if we got Andrew to play this for another week, he might actually enjoy it a little bit.
+1:31:38
+Maybe.
+And I and I think when we finally get that Kickstarter for queue up to two up, Q up.
+See, This is why Colin's the creative director Q2Q2.
+No, it's gotta be two up.
+It's gotta be two up QT Pie.
+1:31:54
+You know, I don't know this is.
+Q Yeah, Q2 it's more more corporate espionage.
+But I think we can get it to a nine.
+I think with Colin at the helm, we can't lose.
+Unless I flip up you depending on which side I'm on.
+1:32:10
+I mean, you're the creative director.
+You get to make these decisions.
+For all I know, you're going to add a third, a third side to the coin.
+You know one in 1000?
+Yeah, Edge add.
+An edge.
+That'd be good.
+That actually would be fucking fire.
+That would that would break my brain.
+The.
+First time it just happened in the game just like wait what?
+1:32:27
+The.
+Actual simulated like coin tosses instead of the like.
+Yeah, where's my physics engine?
+The simulated point and so you can't actually land it on the edge in some like one in 1000 cases or whatever.
+We'll get the the D&D physics die guy in here.
+1:32:44
+OK, well I guess it gets that gravity right.
+That was for as much as I say the numbers don't matter, the actual usefulness of the number rankings that I use is to calculate a gem score that I used to determine.
+For games like this that are fairly overlooked, math goes in, number comes out, and queue up has come out as the number one hidden gem game of our podcast, beating out Brogue somehow with at at the number one spot.
+1:33:17
+So definitely.
+This calculation here.
+Let's see what's under.
+The game.
+All right, let me find I might have. 8 dude what is that?
+Where where queue up is our new number 21 out of of 107 games that we've ranked just behind inscription and just ahead of our previous episode white knuckle, which pretty pretty good, I would say not not too shabby there.
+1:33:43
+There are.
+Let's see, let's see real quick similar games to this.
+We talked a lot about Luckbee landlord previous episode.
+Surprised we didn't talk more about Bilatro previous episode as well, but Colin you were talking about some Zac Tronics games.
+Rogue voltage is one that I think is very Zac like in that it uses a lot of the spatial stuff going on here with the skill tree.
+1:34:06
+We have some a whole laundry list of auto battlers ranging from the last flame, which I think some some of you have played.
+Backpack battles was mentioned for sure.
+There is a one that I I have been getting a little bit addicted to called a Batoman Showdown, which is very Pokémon inspired, but keeping those Nintendo lawyers at Bay just at an arm's length.
+1:34:30
+There's one Cat God Ranch, which is also another kind of cutesy animal battler, 9 Kings, which may be a little more a little more on the gritty serious end.
+And then you have some other games that are more kind of bilateral style number go UPS.
+1:34:46
+Cursed words is a is a Scrabble like game where there's a lot of like tile transformations.
+So it it becomes like this weird non Scrabble game.
+Eventually, there's a game called how do I pronounce this AO Tenjo Colon infinite hands AOTENJO, which is a mahjong bilatro game, but also not not the not the bosomy one that is demonic Mahjong.
+1:35:16
+You have Alka Mortis, which love that title.
+And then I'll also just mention at the very end, maybe the game that this is parroting the most outside of Overwatch team fight tactics and auto battler by Riot Games that has been undergoing quite, quite the you know, I I fired up a video just to see like what is what is team fight tactics feeling like these days?
+1:35:41
+And it's like every video that I was watching was like a queue up parody of like they've changed the engine and now everything is fucking crazy and like they don't understand anything that's going on now.
+All the queue flipping mechanism is fucked up, right?
+Has no idea what they're doing and blah, blah, blah.
+1:35:58
+And I was just like, this is just it's the satire has just broken the actual E sports world for this that I yeah, it is just it just made queue up so much better watching these team fight tactics videos.
+1:36:13
+So so kudos again on on queue up there.
+As we wind down here, Dalia, any last things to say about queue up or plugs you want to shout out along the way?
+You know, I never forgave myself for missing the the tales of Meggial episode, so I'm I'm happy to have been able to right that wrong and and talk about this very, very silly game.
+1:36:41
+I, I don't have any upcoming tour dates or anything.
+You can buy my book on Amazon.
+That's not true.
+I'm gonna launch a a cryptocurrency based on this episode.
+Thank you.
+But yeah, so that's that'll wind us down here.
+1:36:57
+Our e-mail grogpodzone@gmail.com.
+That's where you can send in all of your E sports horror stories.
+Our Mastodon Grogpod at gamedev dot place website, Grogpod dot zone that has all the rankings and stuff.
+Just go there.
+But that is going to do it for our new #1 hidden gem game of the pod.
+1:37:18
+Big surprise on my part.
+I thought it was going to be upside.
+It turned out to be Q side pleasant surprise.
+But our next pick, our final pick of season 4 of the Grog Pod.
+We've been saving a biggie for the final one here.
+We're talking Dwarf Fortress.
+1:37:34
+Oh, right.
+And we've been talking about a a lot of sequels, so I'm so excited to be talking about.
+Dwarf Fortress 2.
+Well, not the well, Dwarf Fortress's full title is Slaves to Armoc 2 Colon God of Blood Colon Dwarf Fortress.
+1:37:53
+So the fact that dwarf fortress is a sequel in and of itself will be very interesting father to talk about.
+But that will oh, it's also important to note that that episode will be delayed slightly because we're bringing on we're on a tear here with with amazing guests joining our our program.
+1:38:12
+That episode will likely publish to your feed on December 22nd, which is about a week later than usual because we wanted to bring in a a surprise guest expert on tour Fortress.
+So stay tuned for that and a half.
+1:38:30
+It'll be a fun one.
+But to play us out from our queue up episode, here will be some drum and bass house music tunes as you're firing up that Quantum Q coin flippin simulator.
