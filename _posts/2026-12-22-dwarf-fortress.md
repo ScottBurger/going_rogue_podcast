@@ -6,7 +6,7 @@ file:
 description: "
 "
 explicit: "yes" 
-keywords: "steam, roguelike, podcast, gaming, rogue-like, rogue-lite, roguelite, white knuckle"
+keywords: "steam, roguelike, podcast, gaming, rogue-like, rogue-lite, roguelite, dwarf fortress, kitfox, tarn adams"
 voices: "scott, will, colin, andrew"
 cover-img: /assets/img/df_ascii_wide.png
 thumbnail-img: /assets/img/df_ascii_wide.png
@@ -16,7 +16,7 @@ length: 102411456
 tags: ["2006", squad management, honorary rogue, Guest Episode]
 ---
 
-Strike the Earth! The great roguelike Dwarf Fortress has come: an enormous colony sim meaning with spikes and goblins, beware is poisonous menus! With a reputation of having the highest skill ceiling of almost any game ever created, we dig deep into 56 different types of metal strata in search of chasms, artifacts, adamantine spires and the horrors that lie within.  
+Strike the Earth! The great roguelike Dwarf Fortress has come: an enormous colony sim menacing with spikes and goblins, beware is poisonous menus! With a reputation of being one of the hardest, most complex games almost any game ever created, we dig deep into 56 different types of metal strata in search of chasms, artifacts, adamantine spires and the horrors that lie within. 
 
 <div class="container">
   <audio controls style="width: 100%;">
