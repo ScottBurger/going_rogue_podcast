@@ -16,7 +16,7 @@ length: 64383456
 tags: ["2026", grogpod, interview]
 ---
 
-PAX is back, all right! Due to scheduling shenanigans, our winter special episode comes a couple weeks early as Scott goes back to PAX for the third time to interview roguelike developers on the show floor. Lots of great discussions on AI development, the benefits of showing games to live audiences and not just online, meetups with strangers, technical problems, genre definition frustrations, and feet-based speedruns! 
+PAX is back, alright! Due to scheduling shenanigans, our winter special episode comes a couple weeks early as Scott goes back to PAX for the third time to interview roguelike developers on the show floor. Lots of great discussions on AI development, the benefits of showing games to live audiences and not just online, meetups with strangers, technical problems, genre definition frustrations, and feet-based speedruns! 
 
 [Be sure to check out our standalone interview we did with the solo dev behind The Void Rains Upon Her Heart!](https://grogpod.zone/2026-09-16-void-rains/)
 
