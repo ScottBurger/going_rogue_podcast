@@ -1,0 +1,917 @@
+0:14
+Greetings friends and welcome to another winter special episode of the Grog Pod Roguelike Podcast.
+I am your host Scott Berger and normally this is the episode I I put at the end of the year to give my very kind Co hosts a a A.
+0:31
+Week off.
+From the drudgery of what we normally do of reviewing roguelike or roguelite games or games that kind of fit that kind of general ethos to them and slap some rating numbers on them and stuff like that.
+So this is a little out of order.
+0:48
+So this end of year special episode is coming a few weeks early.
+So because we have some special guests scheduling that we had to work around to get working for our Dwarf Fortress episode, which will be coming up next after this one.
+1:05
+So buckle up, stay tuned for that.
+It's gonna be a fun one.
+But this is our our third year in a row now of me heading out on the street to do some man on the street interviews for, for roguelike devs that have come to the Seattle area over Labor Day weekend to come to PAX W the Penny Arcade Expo in downtown Seattle.
+1:28
+And it's always a fun time.
+Like I've I've always been amazed at how much stuff there is to do and see.
+And this time I had, I actually had two days to to do it instead of the turbo all in one day from 2025, if I'm getting my numbers right.
+1:47
+So yeah.
+So this was a lot of fun.
+I had a blast interviewing a whole bunch of indie devs, showing at their games that have yet to be released, some with major technical difficulties, and having a lot of fun just talking with strangers.
+2:02
+I know that's something that your parents tell you never to do, but sitting down at some of these these meetups and just talking to people, which was a lot of fun this year.
+So stay tuned for some debriefs on that as well.
+Yeah, Gosh, what else to to cover?
+2:17
+Oh yeah.
+So as part of this I did a stand alone interview with Angel who's the solo dev from the very popular Rd.
+Light Bullet.
+Hell.
+I guess in air quotes bullet love game the void reigns upon her heart.
+2:37
+That was a really great interview that I wound up publishing earlier this year.
+Lincoln in the show notes.
+I could not wait until the end of the year to to have that just stuffed away into into this episode, but that was a lot of fun.
+Give that a look.
+Got almost an hour to sit down with Angel and he was super kind all the people at his booth were were super helpful and finding us a good place to sit down and Chad so so that was that was a lot of fun that's the kind of stuff that you can expect to to encounter at these these gaming Expos.
+3:09
+So one, a few questions that I had for people were ranging of the things like, well, you know, why, why even go in person to an Expo?
+Why not just dump your stuff on Steam and be done with it?
+Lots of stuff about how the the world of generative AI has crept into game dev.
+3:27
+This was before the Steam Nextfest slop pocalypse, which hit like a tidal wave recently.
+So that'll, that's a, it's an interesting perspective from some devs views as well.
+And yeah, so, so have a have a listen to some of these very nice interviews that the people were able to grant me some time for.
+3:51
+Listen to me ramble about the experience with some nice background noise there as well.
+And then then, yeah, maybe I'll I'll rejoin back at the end for a little bit of an outro to help wind the showdown and and guide us towards Dwarf Fortress.
+4:08
+But without any further ado, let's kick it over to pass to Scott once again on the on the streets of downtown Seattle.
+Well, it's another year and another Pax W here in downtown Seattle and I am here once again, third year in a row now.
+4:29
+And you would think that this would start to feel old hat at this point, but having just walked through the front door here and seeing all of the the flashy banners and all the all the just the geek stuff.
+Everywhere.
+Just.
+4:46
+It fills me.
+With a, with a, a good level of joy that you just don't get throughout the year, especially for just seeing demos and stuff online.
+And there's a kind of, I don't know, Genesee Qua of the of the real world that as you walk around and experience all the sights and sounds and smells that you know, you just don't get from just sitting in front of a browser.
+5:11
+So I'm already three feet inside the front door and seeing all sorts of fun stuff to look.
+At and you know, I was kind of going to Pax W with a.
+A detailed itinerary of OK, I'm going to go here, I'm going to do this I'm going to go here, I'm going to do that and always willing to be distracted, go off the beaten path and this time I actually have two days instead of.
+5:38
+Trying to cram it all into one day.
+As before, so this will be a a fun experience to just kind of mellow out a little instead of trying to turbo mode it like I did last year one of the nice to haves featured here this year as soon as you walk in through the front door, you got the the big major game players you got your Bandai namcos, you got your konamis you got your Xfinity you know all the.
+6:06
+The major game developers, but you also have the indie incubator.
+Cube, I guess a little.
+Section that has I think a good chunk of.
+A lot of the indie rogue light rogue light games that was very interested to to play test and and interview the devs for.
+6:26
+And so I'm very glad to kind of see it front and centre.
+Kind of the first thing that you sort of see walking in here past sort of the big the big test is usually it's kind of packed away in the far, far back across the sky bridge here at PAX.
+So it's good to kind of see it within walking distance of the front door.
+6:45
+I'm actually kind of walking around and seeing a lot of stuff here that I haven't seen normally before.
+Usually when you walk in through the front door, it packs, it is well packed with a lot of the the triple-A big budget kind of things that really kind of dominate the space and your attention first and foremost.
+7:08
+And having all the the port Indies shoved into the back dark corner, far, far and away from the front door, I feel like maybe lose a little bit of visibility.
+So it's very nice to have them very, very upfront and accessible today.
+7:28
+Who am I talking with today and what are you showing off?
+Yeah, so my name is Alex.
+I'm the community Manager with Kabam and Herobeat Studios, and we are showing off Wilderings, The Lost Spring.
+It's our upcoming creature collecting Rogue Light, where you are playing as Abby, the last lone survivor, last survivor of a tribe of pollinator guardians fighting to restore nature in a world that has been overrun by pollution and pesticides.
+7:55
+And along the way, you're going to be trying to team up with these little creature called Pontu.
+They are going to be your weapons, your, your power ups, your, your bonuses, all all that good stuff.
+And they'll be fighting alongside you as you try and clear this open world map.
+8:11
+And every time you fall, rogue light mechanics kick in.
+You go back up to your your base level up, you feed them, they get stronger, you get stronger, and you keep going again and again until you're strong enough to take on a boss and save your family.
+One thing that kind of drew me as I'm walking around packs here is the art style's very strong.
+8:31
+It's it feels very stand outish.
+It feels very unique, colorful.
+What can you tell me about how the sort of art direction for the game was was designed for?
+For sure.
+Yeah.
+No, I mean, the art style I think is one of our strongest selling points in terms of, you know, drawing people in quickly.
+8:50
+I think there's a lot to love about the game as well, But it's it's easy to to spot, you know, and, and art design as as you're walking by.
+But yeah, no, our, our, our director and our art team are super, super talented artists, you know, from their, their previous game and link extinction is forever, which wasn't a rogue light, but was also very strong art direction, art style.
+9:11
+As As for this one, we've been describing it as Studio Ghibli asks.
+So Studio Ghibli and anime in general been a major influence on on the direction of style.
+I think another thing that really is a key to it is the dichotomy between sort of like dark grey, desaturated and bright colors, vivid, vibrant.
+9:36
+You'll see as you play through, you start in areas that are corrupted and they're Gray and all very samey, but as you restore them, they become bright and vibrant again.
+So playing with color and with saturation was, I think, sort of a key part of it as well.
+Yeah, that's one thing that really kind of stood out to me in the brief time that I've had to play it was that, yeah, it like it feels very kind of grim.
+9:59
+You can kind of feel the the Dark Souls vibe a little bit, not just from the game play mechanics, but from the sort of vibe that it gives up and then boom that like that color explosion, really like that.
+I was walking mass like whoa that looks interesting.
+Yeah, I was saying it's one of my favorite things.
+10:16
+I, I, it's really hard for me as a community editor to not say, oh, this is my favorite thing about everything.
+But genuinely, one of the things I love is every time you, you complete a spring, which for us, these are sort of like our encounters, arenas, rooms, what have you for your, you know, rogue light.
+When you when you finish that and the rewards pop up, you don't just get a list of cards to pick from for your words, you also physically transform the environment around the spring.
+10:41
+You, you, you, you turn it from, like we said we were saying before, Gray, gross, desaturated into vivid and alive.
+And seeing that pop of color explode onto the screen as a reward for, you know, defeating that last enemy is almost as enticing to me as getting the reward itself.
+10:59
+Rogueliker light game mechanics are they're kind of hard to to get across, especially in like a, a live demo session like this.
+You know, there's so much to kind of internalize and see and do.
+What are you hoping that people will take away from sitting down and playing the game for the brief time that they can?
+11:17
+Yeah, it is always tricky.
+It's funny, we've talked with folks a little bit.
+We have a tutorial, but we've always just been telling people to skip it and just get into the gameplay and we'll just, we'll tell you how to play as you go.
+But yeah, what, what we would love for people to get out of it is a a sense of the combat and of the, the movement, the fluidness on the gameplay.
+11:41
+And if they can go long enough and, and get into a bit of the road light mechanics, go back up to the airship.
+See some of the, the base, I don't want to say base building because it's not base building, but you grow plants and, and, and garden on your ship, which gives you permanent bonuses in addition to, you know, your traditional skill tree and all that other stuff.
+12:01
+So hoping that everything we just give them a taste.
+Yeah, it's, it's sort of tricky because it also it ultimately really comes down to each individual players play style and and aptitude and, and whatever you might have somebody who they're just really good and they're just going to keep going and they're never going to die.
+12:17
+So for them it's not a roguelike because they never have to reset, but you might have somebody who goes down immediately and then they they get to to to restart.
+So ultimately my very long winded way, we'll bring it back around.
+What I would love for people is to get just a sense of how the game feels and plays and, and hopefully it makes them want to play more of it in the future so that then you know, they can play it at home and then they've got plenty of time to to really dive into the real life mechanics.
+12:43
+Cool.
+Awesome.
+Thanks.
+Yeah.
+Thanks so much.
+Yeah.
+Who am I talking with and what are you showing off today?
+Jack, Hugh Monahan were the brothers that are the Co owners of the company and we are showing off the early access version of Brigador Killers, the second game.
+13:00
+I'm Hugh Monahan and so I'm in charge of design and this over here is Max.
+He's the lead writer on this game.
+Hey, how you doing?
+Yeah.
+So one thing that kind of stopped me was like, wow, like Brigador one been out for a long time.
+13:19
+A lot of really good universe, world building, art, gameplay direction, very unique.
+And it's been a long time for killers to come out.
+What was what was sort of that journey like?
+Well, COVID didn't do us any favors.
+The the big part of it was the decision to be able to get out of the MEC, which came from a lot of feedback.
+13:40
+You know, people like you who love the world wanted to participate more in it, and we needed to let you to get out and actually interact.
+Turns out that was a pretty big logistical increase in terms of development.
+So we wanted to make sure we took our time and laid the groundwork for everything that we wanted to do with the game and make sure that it it still felt good while still being able to play like Frigidor.
+14:05
+Because towards the end of the game, you're getting back into all of those big vehicles that you destroyed the city with.
+So to have that breath of infantry combat working all the way up into building size tanks took a lot of work.
+14:21
+But I, I think we're there now.
+And now we're in the the race of just getting all of the the maps and characters and vehicles like all of that up, bringing it up.
+Nice.
+What are you most excited to showcase at?
+14:37
+PAX this weekend.
+We're just happy to see people playing the game.
+It's, it's, it's been a long time coming.
+It's about, you know, close about a part of a decade.
+And so to actually see be able to play early access is a wonderful time.
+It was a great is what it was.
+I mean, rough start, but what it was to hone if you I mean, if you especially if you played Brigadier when it was earlier, it's changed enormously over time.
+15:01
+So.
+We're, we're, we're.
+Anticipating the same kind of journey for Big Work Pillars, we're really excited.
+It's really important to us to develop the game in communication with the community.
+We learned a ton on the first game through the early access period and into five years of post launch support.
+15:21
+And we have the same intent for Killers where we're listening to what people are saying, what people want out of the game.
+Brigadore Killers is a much more expansive game, so we can bring in a lot more of those hopes and suggestions.
+It's going to take us a while, but you know, to to really, there's a lot of stuff that we just didn't quite fit into Brigador that we're now able to really get in on the new game.
+15:46
+Regarding narrative, there's a lot of narrative in the first game.
+It's, I think very delicately balanced between all the gameplay and art and it just comes together in a very nice package.
+What can what can we expect from the game playing killers or sorry, like the story of the narrative of killers.
+16:04
+So one thing that people really liked about the first game, the people who really got into it was the item descriptions and the everything having like kind of a dark soul style, like write up from a character in the game world is something that people really resonated with.
+I really liked it a whole lot.
+That's one of the reasons why I stuck with the game for decades of pounding around on the discord.
+16:24
+And now I'm writing for it and I'm essentially trying to do the same thing.
+But then from the from the the, the narrative side, I know that one of the things that Monahan's wanted was to have more of that stuff actually in the game where you could interact with it and not just in a separate menu.
+16:40
+So having characters talking to you, even just something as simple as like ephemeral text that pops up above characters like Fallout 1 style, which is partly me and it's partly a couple of our level designers like Aubrey and Nick who've been doing a really good job on that stuff.
+And so the hope is to take all the stuff that you'll like about the first game and actually make it more present in the world as you're playing rather than just being squirreled away in a separate like hidey hole that you had to essentially jump through hoops to access.
+17:07
+So servicing more of what was good about the first one and at the same time also supporting that like you're now no longer a detached like observer who's taking the role of all these basically personaries who are taking a billion dollars to kill other friends.
+17:23
+You are a person in the world and you are experiencing the events of the game from like a more linear perspective.
+Although also we're we're open to exploring other like, you know, do you want to allow different characters?
+Do we want to have missions that are flashbacks to other times and places that would allow us to to tell different stories that are outside that perspective.
+17:42
+So a lot of that's up in the air right now, but basically just what is the sequel?
+You take what work in the first game and you iterate on it.
+Nice.
+The other thing that I'll add to that is the original Fallout one and two were huge inspirations and the feeling of being in the world that Fallout created.
+18:00
+Obviously, visually we take a lot from Fallout and now with killers, we're able to learn a lot from their narrative storytelling.
+To have characters have this little ephemeral dialogue, these little bits of text that pop up interacting with computers or, you know, looking at buildings and, and getting that direct feedback as opposed to reading some entry somewhere.
+18:22
+It's like, no, no, no.
+I'm standing in front of this building and it and I'm learning something about the world that I'm in.
+Has there been anything surprising in the, I don't know, two hours that PAX has been open so far of of people coming and play testing the game that you never would have expected the.
+The number of people coming up and saying, Oh, you know, Brigador I, I, it's very nice that, that, you know, cuz when we were doing the original tour on Brigador, you know, we did PAX for four years and it, it was clawing tooth and nail just to get any recognition.
+18:51
+Like the second someone popped up and was like, Hey, I played this game.
+We threw a party practically now it's been, I mean, half the people coming by the booth are either a diehard regular fan or at the very least familiar with what we've been doing.
+So that's just been a huge tree for us.
+How?
+19:07
+I mean, I guess there's a lot of other people also making that journey here at PAX.
+How do you make continue that grind of like, OK, I've done the convention circuit.
+Now it's time for like the, you know, the hard work of maintaining that community and building up.
+So you do have that brigade or killers moment of coming back and having people come back and say, you know, like me stopping and being like, Oh my God.
+19:30
+That's, I mean it's a.
+Unique feeling.
+Right, so the first thing is taking it in cycles, right.
+So like we, we toured pretty hard for several years and there was a point where it's like, okay, it's time to rest it, figure out, work on folks on development, recover a little bit.
+19:46
+But the other part of it is that like we don't exist as a company without the community.
+And I don't just mean that financially, it's that as a developer, you know, you kind of run out of gas at some point and having the support of people who care about the project that you're working on.
+20:03
+We've got a Discord now that we started in 2016 that's got I think 6000 people in it now.
+And a lot of the guys now working on killers are people who we've only hired pretty much directly out of the community.
+And so both in as a form of, you know, in franchising and giving back to the community, but also.
+20:22
+They're supporting us where their enthusiasm, you know, now that the game is out for releasing builds the the chatter and like seeing people's excitement and feedback, that's the stuff that is really vital for us to keep going day-to-day on the project.
+Nice.
+20:38
+Well, I wish you guys all the success for the weekend and I'm excited.
+I'm excited for Killers.
+Likewise.
+Yeah.
+Appreciate the interview.
+Good to meet you.
+Who am I talking with today and what are you showing off?
+Hey I'm Vincent, I'm one of the developers of Fuchsia mini game roguelike and I am more focused on the marketing aspect for this game.
+20:59
+So one thing that kind of stands out to me about this is it's a mini game collection in a roguelike format.
+Feels very I think I heard someone else around here saying very UFO 50 in a way.
+Was that kind of one of the major inspirations?
+Yeah, so one of the inspirations, one of the actually two of the artists and the main developer love UFO 50.
+21:19
+Big shout out to them.
+And they kind of wanted to see the idea of what if we turn it into kind of like Roblox.
+And then it ended up becoming this mash up of kind of like UFO 50 with warrior work, kind of like mini games.
+And it all just was born out of that idea in a game jam.
+21:35
+And now we have a whole demo.
+Wow, what was the game jam development process like?
+Oh well, from that part, I was not part of it, but I I've heard of it and it was like a pretty, it was the big mode game jam 2025 and it was just a couple of days and it was a very, very simple game.
+21:51
+It was just the the forest that it's a pinball and slash pool kind of like mini game where you got to like set bumpers and just like line up your shots and do trick shots.
+It was only that game mode.
+And then from that, both of the main developers were like, what have we expanded it into more?
+22:07
+Now from the marketing side, it feels like the rogue light space of games feels very crowded.
+It feels very hard to stand out.
+What have been some of the learnings or things that you've observed from like the rogue light gaming genre of well, this is how you should market a game in this space?
+22:28
+So the main the main thing that I would say from a marketing standpoint is don't put all your eggs into the social media basket because there is it's like screaming into an empty void sometimes.
+And what we have realized, at least with future that I think it's the case with a lot of rogue likes is that it's only the playability, how people play the game, if they will decide if they like it or not, if they see it.
+22:50
+I think we do have a great advantage here that the art is pretty eye-catching, but still a lot of people like get confused about what is the game about and everything.
+And one of the best things that we did was release a mini version of the demo on H dot IO for free, a web playable.
+We got players playing it and we got about a million impressions each day rolling because we got front placement luckily.
+23:10
+And that was a huge marketing boost for us, mainly because players were actually playing the game and realizing what interesting while in social media.
+Sometimes it's more about like showing more flashy games.
+It could work more for like friends slope games in not a direct, not in a bad term.
+You know, I'm not saying in a bad way.
+23:26
+It's just like but kind of like multiplayer 3D games when in 2D Rogue like you want the people experiencing it.
+Yeah.
+And related to that, I guess you know, having the presence on itch and having that kind of blow up there, why, why showcase in person at packs like what, what, what is the sort of marketing benefit from like the in person angle?
+23:47
+Oh yeah.
+Well, I think that festival showcasing both online or in person are one of the main pillars of games marketing that every indie developer should focus on.
+They're extremely helpful, especially packs, especially because right now we're front page of Steam on the event.
+So that will drive a lot of like online wish list.
+24:05
+But as well, here we get the people, as I just told you how important it is for people to play the game.
+We can actually get to meet people like you or meet other gamers that just want to experience the game and they might get a wish list or simply give us feedback back for us to keep improving the game.
+So I think it's pretty critical to try and get yourself out there.
+24:21
+We were lucky enough to get selected and invited here as the Packs Racing Showcase, but there are tons of free festivals that any in the developer can apply and I would highly suggest people to do so.
+Has there been anything interesting or surprising about people's in person interaction with the game that you didn't anticipate?
+24:41
+So far, I would say that the reception is pretty great.
+I did, I will.
+We were both pretty scared that no people were going to come.
+But we see a lot of people stopping by asking us like kind of like when we give them our elevator pitch, they're kind of like chuckle a smile and and we're like it.
+It has given us a great confidence that we actually have something great here because online it's so hard getting that validation as well sometimes, you know?
+25:03
+So yeah, I think it's just the reception has been awesome and that that surprises.
+Awesome.
+Well, good luck.
+Thank you so much.
+Yeah.
+Who am I talking with today and what are you showing off here at PAX?
+So my name is Alex Rushdie and I am the creative director on Dungeon Lurker which is a retro style action rogue light that is coming out next year.
+25:26
+Nice.
+Yeah, I was super hyped to see this just kind of walking the show floor.
+I've had it on my Steam wish list, played the demo a little bit and like, oh, now I have a chance to play it in person.
+Meet the minds behind the Behind the game.
+I was just talking with your colleague whose name escapes.
+25:45
+Me.
+Justin and he was saying that you guys have been on tour like you know, you were just at games com out in Germany and now you're here at PAX.
+What's been the experience of showcasing the game in person like compared to just seeing what people are doing demo wise on online?
+26:02
+It's been great.
+It's been, it's been really, really good people.
+I really love the visuals.
+They and they really like the gameplay.
+I mean, that was the important thing for me because the game is a rogue light, but it's got the levels are entirely handcrafted.
+26:19
+You know, there's no procedural generation in the levels.
+There's generation in the enemy encounters, in the loot and all that kind of stuff.
+So it was a bit of like a risk.
+We weren't sure if people were going to like that.
+Thankfully they dig it and, and a lot of that has to do with, you know, there's there's different choices to go down the dungeon.
+26:39
+They're meaningful.
+There's tons of secrets to unlock.
+So it's been amazing, but it's also been exhausting.
+Yeah, I bet what what was the I can see the immediate kind of like design inspiration from like older style beat em up games like streets of rage or Golden Axe.
+26:57
+I don't know if that has also sort of inspired your controller choice for today, but what was what was sort of the idea of like making a beat em up style roadway for?
+So.
+We.
+27:14
+Our last game was a game called Dawn of the Monsters and it's a giant monster beat em up, a Kaiju beat em up and we released the game and it was like a mission based story game and people liked it, but they immediately said we want more game.
+27:30
+So we released the DLC arcade mode and in between every stage you would pick a power up.
+So we were like, oh, why don't we try and just like do a rogue ish version where the power ups are random.
+So that was like a modifier and people really liked it.
+It was really fun.
+27:46
+So that was like the kernel of the idea.
+And then we also just really like this perspective.
+We like this kind of combat and I love side scrolling beat em UPS, but they don't necessarily need to just scroll left to right linearly.
+28:03
+So we wanted to explore.
+What if it's a dungeon crawler and you can move all over the dungeon, you can do puzzles, you can do all sorts of stuff.
+Still very combat focused, but we wanted to play around with those ideas and build on what we had learned.
+What was sort of the inspiration behind the art style?
+28:19
+Because it feels, it feels very retro.
+It feels very like I'm a person that's drawn to scan lines when I walk past them, but was like, what was the the sort of reason why I picked on the art direction?
+So we love pixel art.
+28:35
+We've got some really talented pixel art artists at the studio and the people who worked on this game, they worked on Blasphemous, Cortana 0, Binding of Isaac, Shakedown Hawaii, even Skullgirls.
+28:51
+And we've always loved pixel art.
+I love retro games.
+I still love retro games, but as much as we love pixel art, we knew that if we just made a 2D pixel art game, it might not stand out.
+There's a lot.
+29:07
+There's a lot of them.
+So if you love pixel art that's great, but if you're trying to stand out, it's tricky.
+So what we wanted to do was we wanted to look at that era between 16 and 32 bit when a lot of things were still 2D, but a lot of things started to move to 3D and, and there's a lot of blending.
+29:23
+A lot of people mentioned this game for the sake of Saturn called Guardian Heroes, 2D characters and 3D environments.
+So we wanted to explore that that aesthetic, that early 32 bit aesthetic.
+And that's why we've got a mix of 2D and 3D assets, low Poly stuff, pixel art, all that kind of stuff.
+29:44
+And then yeah, because I love retro games and we're trying to really evoke a story that brings people back to that time of gaming.
+We hand and custom built ACRT shader that it actually gets down to like the details of the aperture grill.
+30:00
+If you look really close, especially if you're playing in the 4K version, you can see the red, green and blue light diodes.
+Wow.
+So yeah, that was that was the inspiration behind that.
+Is the intention that if if you play it with some sort of wacky CRT hookup, that it would kind of evoke that almost exact same kind of design aesthetic there?
+30:22
+That's the goal.
+I mean, I haven't tried routing the game through a CRT yet, but I'm sure if I did it would look pretty close to what we've got.
+Yeah, we we did.
+When we were designing the CRT filter.
+We took screenshots of the game and we put them onto my like.
+30:41
+We.
+So that I could load them onto my CRT and see how does our art look on a CRT through composite, through component video, all that kind of stuff.
+So yeah, put a lot of thought into it.
+Cool.
+What are you hoping that people will see about Dungeon Lurker here at PAX?
+30:58
+What What are sort of the kind of key takeaways you want people to?
+To.
+Take away from the game as they come by and play with it.
+My hope is that they obviously that they enjoy the combat and they enjoy the, the game field and the exploration and all that kind of stuff, but they also realize that there's so many secrets to explore.
+31:23
+You know, like I really wanted a game where you're obviously going to be doing multiple runs, but each run is meaningful because you know where you're going and why you want to go there.
+I I might want to go to this level instead of this level because there's a heel in this one or this one has an item that I want to equip.
+31:43
+Yeah, and not to maybe spoil it too much, but I think I overheard you or someone else saying that there's a a very fun kind of like instruction manual effect that you pull up that that having an aspect in the game of maybe pay attention to that because that could have something to do that that's more than just the side scrolling beat em up, which itself is very fun, but there's maybe A twist to it.
+32:09
+There's definitely A twist because you're playing a copy of the game that belong to someone else before you.
+And you know, the, the more you play, the more you realize whoever had it before you is, is haunting the game.
+32:25
+So it's got that element.
+Obviously it's, it's a very gameplay focused experience.
+That's what we do.
+But the story around the game is is interesting enough to keep you coming back run after run, even if you're more of a casual action game player.
+32:42
+Cool.
+Well, great.
+Thanks.
+Good luck with the show.
+Thank.
+You so much.
+Yeah.
+Appreciate it.
+We are deep current studios.
+We are currently at PAX W for the Labor Day weekend.
+Please check us out on Steam Disaster Response Force.
+33:00
+My name is Andrea.
+I do music and sound, but I also do social media and Steam releasing.
+I'm Ella.
+I've been doing environment art.
+I'm Oliver.
+I've been doing character design, character art, and character animations.
+And I'm Adam Scruggs.
+33:17
+I'm an IT and cyber security instructor.
+So how this project happens?
+It's a capstone project for our school.
+We have our video game design class.
+They break into teams and then each of those teams develops games.
+33:33
+They get into an alpha version and then they present to my class composites and machining, and then they ask us to build a video game housing that matches the theme of the game.
+We come back, present and then they hire whatever team that they want to actually build it.
+So then we have 5 weeks to build it out and then they present to the community.
+33:53
+The top two games from there get to come to packs.
+So then our school, we hire the booth space and then we help the students form their own companies and then get it posted up on Steam, get them registered back.
+So these, they're their own game studios.
+34:08
+Our school doesn't own any of the rights to anything.
+They're out here.
+They're on Steam right now, selling it, making money.
+Wow.
+I mean that's an impressive feat.
+Like 5 weeks is not a lot of time, especially for developing like a solid game to show off at something as big as this.
+34:24
+So I guess what what was the sort of biggest challenges you had to overcome for that process?
+I believe the biggest challenge we had was mostly the time limit.
+Like you mentioned, there's the five weeks that we have to develop everything planned out, but it was also working with other classes because it's four classes that we have to work with and many people from the team.
+34:49
+A lot of times there can be a lot of miscommunication, especially having to run back from all the classes.
+And if someone doesn't pick up their phone, we're not hearing back from them for like the whole day.
+So yeah.
+Oh no, we got it.
+Resolved, especially over the summer when there was less people working on it at a time.
+35:05
+It got easier to to finish bug testing fixing up the machine too.
+Is there something that that has surprised you about how people have interacted with the game that you didn't anticipate when you were developing it?
+People refuse to read.
+35:21
+That's something I noticed, because in the character select screen, it tells you how to play the characters, but no one reads it.
+They just assume that they know how to play.
+And so the three different characters, they have different move sets and different ways to know how to play and people just don't read it.
+35:39
+So we always.
+Have.
+To tell them.
+And that's also why the little diagrams there is that people read it, but we still have to tell them.
+What has been so a lot of tools these days for building games or building software and art in the AI world has kind of complicated things.
+36:00
+How has that sort of helped to sort of inform or like what?
+How does that merge into your tool set for building stuff like this?
+Well, we personally, we really don't like to use AI.
+36:17
+We actually for one of our groups, they made us a cab or they made us like a prototype cabinet, but we didn't pick them because they used AI in theirs for like a little picture on the screen.
+Yeah.
+But we do all of our art ourselves using like pistol and we use Unity for our main like platform.
+36:37
+Yeah.
+I have another thing is as well Unity, they have certain versions that when they implement their AI thing, it kind of does it for you, but not in the right way how you want it to.
+So we had to use a version that was before AI but had a security beach.
+36:55
+So afterwards we had to boot it back up to the newest version.
+So also we don't get sued.
+Please don't sue us and.
+It's all it's.
+OK.
+Now we just try to avoid it mostly so it doesn't mess up our progress because how we do it versus how AI I do a completely different.
+37:12
+Is has that been the kind of the experience in terms of how students have been learning?
+Game development is like modern I guess AI tools in air quotes been something that like, well maybe don't introduce that just yet.
+37:28
+So the instructors again, I'm the IT instructor.
+His focus right now is to get the kids to understand how to do the programming themselves and try and stay away from the AI tools.
+As much as possible.
+Also they do.
+I know they do a lot of like industry analysis and what different portions of the industry are.
+37:50
+Focused on using it and who are against.
+It and so kind of getting the kids set up to be able to go into both areas.
+What was sort of, were there any games that kind of inspired like this style or was it was it more of an assignment base?
+Both actually.
+38:07
+We had an assignment, so we needed to come up with something for it.
+We went with pixel art because it's just something we worked with before and we're familiar with and I'm inspired by, you know, pixel art games such as classic Pokémon, Undertale and the like.
+38:28
+Awesome.
+Well, Congrats on releasing a game, guys.
+It's it's something that a lot of people can struggle with.
+Yeah.
+A little bit of context.
+I'm Scott.
+I host a podcast on roguelike and roguelike video games.
+One of my good friends has also graduated from Digipen, maybe 10, let's say 10 years ago.
+38:48
+I won't age him too much, but who am I talking with and what are you showing off here at PAX West?
+Yeah.
+So my name is Caitlin Andrews.
+I'm an industry events specialist here at Digipen.
+So I put on these shows for cons across the country.
+39:04
+But PAX W is our biggest flagship show.
+And here at the Digipen booth, I'm representing Digipen Institute of Technology, where we are offering single and multiplayer games to demonstrate for guests.
+And in exchange, Thank you.
+We're also running a raffle, so if you play any round of any game, you can enter to win all sorts of cool prizes every day of the show.
+39:27
+Cool.
+One thing that I was interested to kind of stop by and ask the Digipen crew about was that the world of game dev these days feels, I guess to put it mildly, different than what it was maybe 5-10 years ago.
+39:45
+How?
+Like, how has Digipen kind of navigated that chaotic landscape, let's say, over the past five years or so?
+Oh my gosh, great question.
+You know, it's really helpful that a lot of our faculty are also industry veterans.
+40:01
+So a lot of them are still working in the industry or have just come from the industry and have those contacts.
+So they're able to constantly adjust our curriculum to basically accommodate to the shifting demand of the industry for the job market.
+40:17
+And our, the way that our accreditation works is we literally cannot be a college unless we place students in the area of program that they are actually studying.
+So if a computer science major goes and gets a job at Starbucks, we don't get points for that, You know?
+40:34
+So our whole existence hinges on making sure that our curricula matches industry standards and requirements and that we're able to adjust accordingly and nimbly.
+Yeah.
+To meet those industry demands.
+Obviously, like AI is shaking up everything.
+40:51
+The dust is settling a little bit with that.
+It's not as much of A black box as it used to be.
+But again, our faculty are constantly trying to find ways to amend curriculum to make sure that our students are not only prepared for the games of today but also the games of next year.
+41:07
+Sure.
+Five years from now, things like that.
+Have you noticed any kind of patterns with as AI tools in air quotes?
+I guess have sort of democratized or maybe flattened the barrier to entry.
+I'm I'm walking on egg shells a little bit with the with the terminology, but how, how have you noticed like the changes of grads from digipen?
+41:33
+Are they all going into like small indie self published games?
+Are they all joining big AAA studios somewhere in the middle?
+That's a great question with multiple I think answers inside of it.
+Sure.
+So at least for like where our grads are headed right now, it's primarily in the Indy space.
+41:50
+Triple H isn't hiring, they're laying off, you know, which is their prerogative.
+They need to, you know, adjust to their business model of whatever their you know.
+Line goes up.
+Yeah, line goes up.
+You know, the magic bar, The magic graph goes up.
+So we are seeing a steady placement at AAA Despite that.
+42:10
+But a lot of our focus as a college is also pushing industry, sorry, indie partnerships.
+We launched a new Indies Interns to Indies program where we are working on guaranteeing an internship with a local indie company for any digipen student who wants 1:00 and basically building those connections early before they graduate.
+42:32
+So then they can kind of foster that into a job opportunity if that does come up.
+How has the educational tooling landscape at Digipen changed over the past few years?
+Like are you, are you relying on like, you know, Unity, Unreal and like the sort of like very intensive engines built there or are you starting more from the kind of ground up of like, no, no, no, no, you can't use those fancy tools until you've learned how to program everything in C first.
+43:00
+That's a great question.
+And we actually kind of implement both in a way.
+By our sophomore year, our students are actually building their own engine.
+So we don't let them touch Unity or Gadot until they've actually built their own engine, which kind of makes them understand more quickly the mechanics of those more high concept engines.
+43:20
+We also see a lot of our students wanting to learn more about Gadot as well.
+So Gadot is like kind of like making its way in, but you know, obviously in the foundational year they're also learning CC plus C# kind of the languages to that import into those self making engines and then also the the big ones too.
+43:38
+What's been the biggest surprise for Digipen, kind of showcasing, I guess availability at packs.
+Have have you noticed like a big intake in new students from it or have you noticed that like people coming away with really like unique ideas?
+43:56
+Yeah, I think the nice thing about packs, I think for us, cuz we're like 1/2 hour away, right?
+We're so local.
+I'm an hour away so, well, 45 minutes I guess so, yeah.
+It's really, it's just us participating in the community and what we've noticed having showcase here for like upwards of almost 2 decades is that it's just a lot of soft brand awareness.
+44:18
+People are like, oh, I love playing the Super space like multiplayer friendly Co-op game, you know?
+And then like at Year 5 they're like, oh, this is a college.
+And then they start to kind of think more seriously about what we can provide them as an institution.
+So it starts off with like, let's make some good memories of people.
+44:36
+Let's connect with casual gamers and industry professionals alike and then see where those relationships take us.
+And it is really cool to see that kind of come back and feed into the school as time goes by, so.
+Do you see more people coming to Digipen for like programming or more from the art side?
+44:53
+I guess in video games it's a mix of both, right?
+Yeah, yeah.
+We, our program is incredibly popular, but we also see a lot of people just wanting to understand, like, the mind of game development and how that can maybe, you know, be interpreted as like applied psychology.
+45:09
+So we have like, ABA in game design where you can, you know, learn how to really think about the user experience.
+And people just also love programming.
+They're like, oh, I kind of got that like UX stuff, but I want to know how to, like, do graphics and stuff.
+So it really does depend on what folks are interested in.
+45:26
+And they only have so many programs.
+So they start to branch off pretty quickly into their, like, niche.
+Yeah.
+Do you have any personal favorite rogue like or rogue light style games?
+Man.
+No, is also an appropriate answer.
+It's hard to say.
+45:42
+They might come after me if I say I have a favorite game for Rogue Life.
+But, you know, maybe you could test one for yourself and see if you come away with anything, yeah.
+Well, very nice to meet you.
+It's wonderful to meet you.
+Thank you for your questions, they're so great.
+And good luck at the rest of the convention.
+45:59
+Yes, thank you.
+You too.
+46:11
+There's really, truly nothing that prepares you for the sheer amount of stuff and surprises that happen at PAX every year.
+And just when I think I've seen it all, there's always something that's very interesting, and even some stuff that you just happen to miss out on having to kill some time thinking.
+46:32
+I was just about to start up a Spelunky 2 tournament that I practiced a whole 2 hours for.
+I'm actually kind of glad that I didn't do it because I would have gotten bodied in the first round anyway.
+But thinking to myself, OK, I've got plenty of time to kind of peruse the show floor and wander around for the next event.
+46:53
+And yeah, there's just so much stuff to sit and look at and all the arcade games and pinball machines and cosplayers and things walking around.
+It's just an endless stream.
+Just got out of a unexpectedly very interesting session hosted by the Seattle Online Broadcasters Association that was kind of like an online content creator meet up.
+47:19
+And I selfishly had thought like, oh, this would be great to record for the podcast, but just got so engrossed in conversation with, well, all of their names escape me, as you would expect.
+But we had one content creator who was from the Eve Online community that has a big long Gray beard that probably doesn't narrow it down any who has been doing stuff since gosh, I guess 1997.
+47:46
+We had one Minecraft streamer.
+We had one streamer from or AV tuber from Second Life and one person who's starting up a podcast now on let's see if I can write the Twilight Zone.
+And oh, and one, one streamer who primarily focuses on Call of Duty as well.
+48:06
+So quite an eclectic mix of, of people to kind of sit down.
+Lots of different age ranges, age ranges as well.
+And I thought it was very interesting.
+I sat down.
+I was almost kind of having heart palpitations going into it, thinking to myself, man, am I actually, how extroverted am I really to sit down at a table and just talk to random people?
+48:28
+But you know, someone who hosts a podcast, I guess it comes with a territory.
+So sat down, started conversating with folks and yeah, it was just a lot of very good discussions about what it means to to make content, what are people's success criteria?
+48:46
+What are people's goals?
+And really it underscores my appreciation for not only just my my Co host, but for the listeners tuning in that there are the.
+Expectations for the Grog?
+49:01
+Pod are so low that there there's really no need to be putting out 10,000 YouTube clips or stuff on on TikTok or or one person.
+I think the Minecraft streamer guy was saying he streams on Sundays for like 11 or 12 hours straight and I got to hand it to him.
+49:21
+That's quite the level of dedication.
+I don't know that I would have quite that level of stamina.
+So yeah, I think it meetups like those are interesting from the aspect of being able to just see perspective and being able to kind of understand what it is that other people are doing and how you also you can kind of share your experience as well.
+49:44
+You know, they were, they were asking, oh, how long have you been doing podcasting?
+And my got a few more extra Gray hairs when I said, oh, you know, I've been doing it for about four years now.
+We just passed 100 episodes and everyone was very impressed.
+Wait till they actually hear the episodes.
+But but yeah, I think that like being able to kind of share what experiences you have with other people in these kind of social settings helps them out.
+50:07
+It's helpful to hear their perspective as well about sort of what what they're aiming to get out of it.
+I'm also kind of kind of glad that the podcasting space is so much more mellow and less cutthroat than the world of of Twitch streaming specifically.
+50:24
+So yeah.
+Gosh, just so so.
+Many interesting conversations here from PAX day one.
+So many more interesting things to do still have me standing around doing a voice memo here on on the phone as I'm trying to figure out places to do interviews for Day 2 and where, where to get food and how to prep for this Croakin old tournament coming up.
+50:51
+And, you know, am I, do I even have a shot at this bilatro tournament at 9:00 PM kind of thing?
+Yeah.
+I mean, the the the two day pass definitely feels like it's getting its money worth this time, which is great.
+Beautiful weather here in the Seattle area again, this time reports of thunderstorms elsewhere.
+51:12
+But yeah, just really an amazing day.
+Very glad to do the to do the two day.
+Well, as PAX day 2 here is winding down, it's been a very fun weekend.
+51:30
+Not without its technical challenges as well.
+Had had lots of great interviews for day one.
+Day 2, lots of great interviews, met lots of great people, played lots of great games and salvage a couple of recordings out of it.
+51:47
+As it turns out, maybe I should double check to make sure my phone isn't actually a connected microphone through my headset and my backpack during interviews with with developers.
+So just to recap some of the the interviews here that I did with games that stood out as interesting from PAX.
+52:08
+There was a roguelike game brouhaha which is a kind of Co-op.
+Push your luck, wave base turn base alchemy generating game that is very cute.
+52:25
+It's got a very cute art style.
+The developers local to the Seattle area from Capitol Hill and was I believe also previously worked on the game Voyne, which I've heard good things about.
+Gameplay great.
+I played.
+I sat down and played it with another person and we beat the final boss in one sitting and it was a good time.
+52:44
+I would totally recommend it.
+Also wound up.
+Going and seeing another game in the indie incubator zone called Vagabones, which was another very cute, very Nintendo Y styled game that Co-op have more hack and slash kind of gameplay running through these very colorful almost Mario party looking dungeons in a way.
+53:10
+And then I went and talked to the developer from the game Don't Wake the Beast, which was very interesting.
+It was very stealth oriented roguelike game, kind of kind of like a heist game as it were, but really neat aesthetic, really interesting use of audio and felt appropriately stealthy.
+53:32
+And whenever you have a grappling hook that you can use to kind of hook up into the ceiling to get out of line of sight or to use it as a as a as a tool, I thought it was was very cool.
+I thought it was very interesting and and innovative.
+And then comes in tech challenge mode, where I had walked past the booth for the the Mac Rogue light game Siege of Eden on Friday and nothing was really kind of set up.
+54:04
+As I talked to the devs today here on Saturday, they had said that they had a bunch of technical challenges and the game was just not having a great time.
+They were up in their hotel room debugging and debugging and fixing stuff on the road on their drive up from California and all that stuff.
+54:20
+And it was really kind of illuminating take on how a lot of the games that you play, these kind of conventions feel like, oh wow, yeah, everything is so polished.
+Everything's just running so seamlessly.
+When really the reality is that hanging on by thread on the back end.
+54:36
+And also exemplified with the the Hades 2 speed run that I sat in on, which was very fun, very interesting challenge speed run that I'll link to in the show notes by a a streamer who predominantly plays with his feet.
+54:54
+And that stream was was great.
+It also had some technical difficulties for a good little bit beforehand, but it was it was well worth it and like all good rogue light games, you know you can only really expect victory so many times and run was going great.
+55:13
+Oh boy, we're.
+Last like 3 ticks of HP.
+On the final boss for in any world or any percent underworld run and then boom, dead right at the very end.
+And I think the streamer was was appropriately bemused at it.
+55:34
+But you know, such is the way of life of things and such as the way of life of me.
+Accidentally losing 6 recordings today as a result, but I think it was a good day.
+I think, you know, I have the recording from the interview that I did with the developer Angel from the Void Rains Upon Her Heart.
+55:54
+But overall, day 2 was a fun experience.
+This is one of those conventions that booking two days is absolutely worth it.
+You, you go in with a plan of all right, I'm going to go and hit XY and Z and I'm going to do AB and C and then all that flies out the window the second you walk in through the door.
+56:10
+There's just so many cool things to look at and interesting things to get distracted by and games to play in, tournaments to be a part of and people to talk to and you really just can almost never see it in a single day, let alone 2.
+So yeah, I'm about to head into a discussion on retro games hosted by the Seattle Area Retro Games group.
+56:33
+That should be very interesting.
+So I think overall this packs weekend has been great.
+Happy always come back here in the future.
+And yeah, see what the the future holds in store for Rogue light game development in the Seattle area.
+56:50
+Who am I talking with and where?
+Where are we at PAX today?
+I'm.
+Ariel Zena they them pronouns.
+We are at the greater Seattle area.
+Retro gamers meet up.
+And want to meet up because I feel like it is.
+It's hard, at least for me.
+The Gray hair is showing that anytime after 8:30 PM it's hard to get me anywhere.
+57:09
+But this is a pretty good turn out for 9:00 PM on a Saturday.
+Yes, and I'd say quite a few of our members are millennials or or Gen.
+X, so some baby boomers.
+And this is late for us.
+I would like to be in my pajamas curled up with a game right now.
+57:24
+But I had to come out for the community and I'm very happy.
+I'd say we have maybe 40 people here, a lot of 3DS is out playing St.
+Pass and folks having a good time talking about the old games that we love.
+Awesome, and as someone who is ensconced in a a torture genre definition.
+57:43
+What?
+Is what is retro.
+Oh, isn't that the debate?
+So for the purposes of our group, we go back to the previous console generation.
+So currently we're saying that's 360, Wii U, PS3, so but of course there's some debate then like PS scores what, 12 years old now?
+58:09
+So but still has games coming out.
+So in a previous era that 12 years old would have been an ancient console.
+So it's kind of a different time and maybe we need a new definition of retro.
+I was about to say that the the rogue genre has gone through waves of different things of what it means over time and you have rogue lights.
+58:29
+Now that are.
+Becoming popular, you have people trying to make traditional rogue likes a thing of, you know, preserving that kind of identity from from the 90s.
+So if if there were multiple cuts of retro, what what would that kind of look like?
+58:46
+Yeah.
+And then we also have modern retro, which I'd say some of the Rogue games I've played or seem to be as the layperson going for that modern retro aesthetic.
+And so I don't know, that's a good question.
+How do we divide this up and how do we preserve our history when a genre like Rogue that has such a rich history and then kind of this new resurgence of popularity, people like me who had never played them before, maybe like Dead Cells, I'm a newbie and it was an old game I love, like Castlevania, that got me to check it out.
+59:20
+Retro gaming meetups for the Seattle area ones what's what's like a typical kind of meet up feel like?
+So we try to meet at CON since we're already here and that's how we meet new folks.
+So I'd say this is pretty typical.
+Good turn out what we might expect.
+59:37
+Then we have smaller meetups like, hey, who wants to meet at the food court of the mall and trade some Pokémon or play around with the Game Boy Camera?
+And I'd say those are folks who've already kind of been pretty active in the group.
+So it's great to get to know everyone better when we have our more localized meetups.
+59:56
+But the cons are really where we find new members.
+Top five retro games.
+Oh gosh, I like Final Fantasy 13, which is hard to believe that it's retro.
+I feel like it just came out Castlevania original Zelda.
+1:00:17
+Classic.
+Chrono Trigger.
+That's a good one.
+You put me on the spot so I don't have my deep cuts ready, Xenogears.
+That's a good.
+One any top rogue style games whatever.
+So, yeah, so this is a new genre for me, so I could ask you a lot of questions about what what do you feel like people misunderstand about the rogue genre?
+1:00:38
+And I'll come back to your question.
+Well, that's that itself is a good question.
+What do people?
+Yeah, well, so we just so I have three other Co hosts and we just wrapped up a big 100th episode especially.
+We've been doing it for four years.
+Somehow I don't know how I've convinced them to stick along with me for this long.
+1:00:56
+But for that we, we went back to the roots of the original 1980 Rogue and the games from the 70s That kind of inspired it.
+And then the first wave of roguelike games, the real, the organic grass fed roguelike games from the 80s to see how that has kind of evolved in its wake.
+1:01:18
+And I feel like one thing that people kind of misunderstand is like, oh, they see these games that have all these like ASCII graphics and really high barrier to entry upfront.
+The user inputs and things like that and there's.
+1:01:34
+You know, a key for literally everything that you can think of and it feels very overwhelming and bamboozling.
+My took my take away from that was that it felt worth the effort that like these old games are, they're old, don't get me wrong.
+Or they're they're classic, they're retro.
+1:01:51
+Some of them have not aged very well.
+But the ideas that there were at the time have kind of seeded things that people have.
+Have taken and taken to a new generation and I feel like that that's worth thinking about and at least worth experimenting with, even with some of these older games that might not have the greatest visual curb appeal.
+1:02:19
+Can you say your question again?
+Yeah, Yeah.
+I guess my question was Rd. games.
+What in terms of Rd. games kind of stand out these days from a retro gamer perspective?
+So for me, I don't know the older Rogue games, so I would love to go play them.
+1:02:38
+So maybe I need to listen to your podcast to find, you know, which which are more accessible to a modern gamer who didn't experience them in the 80s and 90s.
+So for me, like as someone who likes retro games, I'd say I've gravitated towards the ones with the that that have the retro arts style, so the pixel arts.
+1:02:58
+And so I guess you'd have to tell me what should I go back and play.
+You if you are into.
+SNES style graphics.
+There is a a traditional roguelike for the Super Nintendo that has a very good presentation style.
+1:03:13
+It's on a it's on the They made a remastered version of it for the Nintendo DS.
+Sheeran the Wanderer, no.
+I'm not familiar.
+It's a a spin off of the Dragon Quest series.
+There was one that was released thinking like 89 or something that has like a fan English translation.
+1:03:35
+It's it's so it's serviceable, but the core gameplay to it's actually pretty good and like disturbingly close to the original rogue, but it has very accessible graphics that you could find on a on a super Nintendo console.
+So I feel like if that's, I mean, you had mentioned a Chrono Trigger, I feel like that kind of aesthetic and accessibility sharing the wanderer would be a good entry point to think, OK, is this style of gameplay for me because the the interface and accessibility to it really lowers the barrier to entry.
+1:04:05
+OK, yeah, I'll check it out.
+I appreciate the recommendation.
+And I feel you've touched upon why I like retro gaming groups because I've been playing my favorites that, you know, going back, I started gaming in the 80s like mini millennials.
+So I replay my favorites like the aforementioned Zelda and Kroner trigger, revisit those often.
+1:04:24
+But there's a lot of games I've never heard of.
+And so doing something like our group has a game of the month club, so a lot of the games that get voted that we're going to play, I've never heard of.
+And I get to explore something new.
+So you've given me the idea.
+Maybe we'll use the rogue theme and see see what we find.
+1:04:42
+Very fun.
+Where can people find more info about the Seattle Retro game?
+Club.
+Seattle area retro gamers.
+We are kind of a fluid community that's just people coming together.
+So we have a Discord and a Facebook and you can search for us at either of those places.
+1:04:58
+Well.
+Thanks again for the time and thanks for hosting.
+Good to meet you, Scott.
+Yeah, likewise.
+All right, that is going to wind us down here from our 2026 winter special interviewing devs at PAX once again.
+Thanks again to Alex, Jack Hugh Max, Vincent, Alex, Andrea, Ella, Oliver, Adam, Caitlin all of the people that I lost interviews for Jay Rock the God and his crew Angel and Ariel and everyone in between who who's there to just make pax W great experience.
+1:05:37
+If you want to send in your experiences from the the video game circuit in person or otherwise, grogpodzone@gmail.com is our e-mail.
+We have a Mastodon that 10s of people look at grogpod at game dev dot play.
+1:05:54
+So I was doing a little bit of live blocking from the the the the game awards, keeping an eye out if there were any good rogue lights coming out on that.
+And there certainly seem to be some interesting ones for sure.
+Shout out to Star Wars galactic racer there.
+But grogpod dot son, that's the website.
+1:06:12
+It's got all the stuff.
+It's your one stop shop for all the things.
+As we usually say, our next episode Dwarf Fortress very excited about.
+I guess to play us out from this episode will be some dwarfy tunes to get you in the mood for mining and digging deep and finding some existential horrors.
