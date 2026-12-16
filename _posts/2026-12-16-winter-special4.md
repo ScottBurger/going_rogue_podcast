@@ -11,8 +11,8 @@ voices: "scott, will, colin, andrew"
 cover-img: /assets/img/pax25.jpg
 thumbnail-img: /assets/img/pax25.jpg
 share-img: /assets/img/pax25.jpg
-duration: "54:30"
-length: 51591288 
+duration: "01:08:46"
+length: 64383456 
 tags: ["2026", grogpod, interview]
 ---
 
@@ -57,5 +57,5 @@ Intro music: GROGPOD Theme 3 by Balatro composer LouisF - https://louisfmusic.co
 Outro music: Dabu & Simon Swerwer - Drink & Industry
 
 <div class="embed-responsive embed-responsive-16by9">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/xxxxxxxxxxxxx" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/GlZ9J1tKep8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </div>
