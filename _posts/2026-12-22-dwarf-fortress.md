@@ -1,22 +1,22 @@
 ---
 layout: post
-title: "Omegabowl 4: The 2026 Roguelike Playoffs"
-date: 2026-12-16
+title: "Dwarf Fortress (with Dan Reese)"
+date: 2026-12-22
 file: 
 description: "
 "
 explicit: "yes" 
-keywords: "steam, roguelike, podcast, gaming, rogue-like, rogue-lite, roguelite, white knuckle"
+keywords: "steam, roguelike, podcast, gaming, rogue-like, rogue-lite, roguelite, dwarf fortress, kitfox, tarn adams"
 voices: "scott, will, colin, andrew"
-cover-img: /assets/img/hades2_hero.jpg
-thumbnail-img: /assets/img/hades2_hero.jpg
-share-img: /assets/img/hades2_hero.jpg
+cover-img: /assets/img/df_ascii_wide.png
+thumbnail-img: /assets/img/df_ascii_wide.png
+share-img: /assets/img/df_ascii_wide.png
 duration: "2:02:58"
 length: 102411456   
-tags: ["2026", grogpod, omegabowl]
+tags: ["2006", squad management, honorary rogue, Guest Episode]
 ---
 
-
+Strike the Earth! The great roguelike Dwarf Fortress has come: an enormous colony sim menacing with spikes and goblins, beware is poisonous menus! With a reputation of being one of the hardest, most complex games almost any game ever created, we dig deep into 56 different types of metal strata in search of chasms, artifacts, adamantine spires and the horrors that lie within. 
 
 <div class="container">
   <audio controls style="width: 100%;">
@@ -36,7 +36,7 @@ tags: ["2026", grogpod, omegabowl]
 ---
 
 
-Next episode: Roguelike developer interviews from PAX West 2026!
+Next episode: Omegabowl 4
 
 Contact us at grogpodzone@gmail.com!
 
