@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "Roguelike Dev Interviews at PAX West 25"
+title: "Roguelike Dev Interviews at PAX West 26"
 date: 2026-12-16
-file: 
+file: https://grogpod.s3.us-west-2.amazonaws.com/pax26.mp3
 description: "
 "
 explicit: "yes" 
@@ -18,12 +18,12 @@ tags: ["2026", grogpod, interview]
 
 PAX is back, all right! Due to scheduling shenanigans, our winter special episode comes a couple weeks early as Scott goes back to PAX for the third time to interview roguelike developers on the show floor. Lots of great discussions on AI development, the benefits of showing games to live audiences and not just online, meetups with strangers, technical problems, genre definition frustrations, and feet-based speedruns! 
 
-Be sure to check out our standalone interview we did with the solo dev behind The Void Rains Upon Her Heart!
+[Be sure to check out our standalone interview we did with the solo dev behind The Void Rains Upon Her Heart!](https://grogpod.zone/2026-09-16-void-rains/)
 
 
 <div class="container">
   <audio controls style="width: 100%;">
-    <source src="https://grogpod.s3.us-west-2.amazonaws.com/paxwest-25.mp3" type="audio/mpeg">
+    <source src="https://grogpod.s3.us-west-2.amazonaws.com/pax26.mp3" type="audio/mpeg">
   </audio>
 </div>
 
@@ -31,16 +31,17 @@ Be sure to check out our standalone interview we did with the solo dev behind Th
 
 ---
 * 00:00 - Intro
-* 3:09 - Live on the streets!
-* Alex showcasing Wilderings: The Lost Spring - https://store.steampowered.com/app/2217470/Wilderings_The_Lost_Spring/
-Jack, Hugh, Max showcasing Brigador Killers - https://store.steampowered.com/app/903930/Brigador_Killers/
-Vincent showcasing Fugue Shot - https://store.steampowered.com/app/3538440/Fugue_Shot_Minigame_Roguelike/
-Alex showcasing Dungeon Lurker - https://store.steampowered.com/app/4669960/Dungeon_Lurker/
-Andrea, Ella, Oliver, Adam showcasing Disaster Response Force - https://store.steampowered.com/app/4735850/Disaster_Response_Force/
-Caitlin Andrews showcasing DigiPen - https://www.digipen.edu/
-
-
-* 49:56 - Show wind down
+* 4:18 - Live on the streets!
+* 8:30 - [Wilderings: The Lost Spring](https://store.steampowered.com/app/2217470/Wilderings_The_Lost_Spring/)
+* 13:39 - [Brigador Killers](https://store.steampowered.com/app/903930/Brigador_Killers/)
+* 21:35 - [Fugue Shot Minigame Roguelike](https://store.steampowered.com/app/3538440/Fugue_Shot_Minigame_Roguelike/)
+* 25:39 - [Dungeon Lurker](https://store.steampowered.com/app/4669960/Dungeon_Lurker/)
+* 32:48 - [Disaster Response Force](https://store.steampowered.com/app/4735850/Disaster_Response_Force/)
+* 38:11 - [DigiPen Intitute of Technology](https://www.digipen.edu/)
+* 45:20 - Interlude - Seattle Online Broadcaster's Association, Day 1 recap
+* 50:37 - Day 2's lost interviews
+* 55:58 - [Greater Seattle Area Retro Gamers](https://www.facebook.com/groups/gsarg/)
+* 1:03:45 - Show wind down
 
 ---
 
@@ -53,8 +54,8 @@ https://grogpod.zone
 
 Intro music: GROGPOD Theme 3 by Balatro composer LouisF - https://louisfmusic.com/
 
-Outro music: 
+Outro music: Dabu & Simon Swerwer - Drink & Industry
 
 <div class="embed-responsive embed-responsive-16by9">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/hALQHBpwysY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/xxxxxxxxxxxxx" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </div>
