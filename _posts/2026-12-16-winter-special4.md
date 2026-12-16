@@ -8,9 +8,9 @@ description: "
 explicit: "yes" 
 keywords: "steam, roguelike, podcast, gaming, rogue-like, rogue-lite, roguelite, pax"
 voices: "scott, will, colin, andrew"
-cover-img: /assets/img/pax25.jpg
-thumbnail-img: /assets/img/pax25.jpg
-share-img: /assets/img/pax25.jpg
+cover-img: /assets/img/paxwide.PNG
+thumbnail-img: /assets/img/paxwide.PNG
+share-img: /assets/img/paxwide.PNG
 duration: "01:08:46"
 length: 64383456 
 tags: ["2026", grogpod, interview]
