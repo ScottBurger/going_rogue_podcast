@@ -2,7 +2,7 @@
 layout: post
 title: "Dwarf Fortress (with ☼Dan Reese☼)"
 date: 2026-12-22
-file: 
+file: https://grogpod.s3.us-west-2.amazonaws.com/dwarf-fortress.mp3
 description: "
 "
 explicit: "yes" 
@@ -11,8 +11,8 @@ voices: "scott, will, colin, andrew"
 cover-img: /assets/img/df_ascii_wide.png
 thumbnail-img: /assets/img/df_ascii_wide.png
 share-img: /assets/img/df_ascii_wide.png
-duration: "2:02:58"
-length: 102411456   
+duration: "2:07:23"
+length: 105698640   
 tags: ["2006", squad management, traditional roguelike, honorary rogue, Guest Episode]
 ---
 
@@ -20,9 +20,11 @@ Strike the Earth! The great roguelike Dwarf Fortress has come: an enormous colon
 
 [Listen to Scott and Dan's previous Dwarf Fortress adventures on the Ultra64 Podcast here!](https://ultra64podcast.podbean.com/e/beyond-64-dwarf-fortress-with-scott-burger-and-dan-reese/)
 
+[Check out Andrew's new twitch stream with his wife here!](https://www.twitch.tv/elaineandandrew)
+
 <div class="container">
   <audio controls style="width: 100%;">
-    <source src="">
+    <source src="https://grogpod.s3.us-west-2.amazonaws.com/dwarf-fortress.mp3">
   </audio>
 </div>
 
@@ -33,10 +35,10 @@ Strike the Earth! The great roguelike Dwarf Fortress has come: an enormous colon
 
 ---
 
-* 01:08 - Game Stats 
-* 03:00 - One Sentence Description
-* 1:38:39 - Rankings & Final Thoughts
-* 1:49:53 - Similar Games & Show Wind Down
+* 01:42 - Game Stats 
+* 03:30 - One Sentence Description
+* 1:34:45 - Rankings & Final Thoughts
+* 1:49:47 - Similar Games & Show Wind Down
   
 ---
 
