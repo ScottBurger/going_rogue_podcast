@@ -36,6 +36,8 @@ Robert Lippens - Podcasting mentor and friend of the show for 20 years
 
 Lauren J - DnD dungeon master, cozy game enthusiast and #1 fan of Dahlia
 
+Dan Reese - A short, sturdy creature fond of drink and industry (and Angband)
+
 
 ## What is a Roguelike?
 
