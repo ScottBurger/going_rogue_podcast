@@ -31,7 +31,7 @@ Strike the Earth! The great roguelike Dwarf Fortress has come: an enormous colon
 
 
 
-[Custom RSS](https://grogpod.zone/feed.xml) | [Apple Podcasts](https://podcasts.apple.com/us/podcast/hades-2/id1650474911?i=1000797385164) | [Spotify](https://open.spotify.com/episode/2LykgLM8PERcbTB2UKVyKB) | [YouTube Music](https://music.youtube.com/playlist?list=PL-ShOmyMvd4jYFChE6tgj0JYG8RKK4xe0) | [Transcript](https://github.com/ScottBurger/going_rogue_podcast/blob/master/docs/transcripts/hades2.txt)
+[Custom RSS](https://grogpod.zone/feed.xml) | [Apple Podcasts](https://podcasts.apple.com/us/podcast/dwarf-fortress-with-dan-reese/id1650474911?i=1000808954311) | [Spotify](https://open.spotify.com/episode/2hoC1l2OGyuc35RqUfoQAj) | [YouTube Music](https://music.youtube.com/playlist?list=PL-ShOmyMvd4jYFChE6tgj0JYG8RKK4xe0) | [Transcript](https://github.com/ScottBurger/going_rogue_podcast/blob/master/docs/transcripts/hades2.txt)
 
 ---
 
