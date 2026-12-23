@@ -1,0 +1,1443 @@
+0:14
+Greetings friends and welcome to the Grog Pod Roguelike Podcast where each episode we dig too deep on a roguelike game, battle the demons inside, and if the game's value is appraised high enough, revisit it at the end of year recap tournament.
+I am your overbearing noble dwarf host of the podcast Scott Berger, and with me are my legendary dwarven explorers.
+0:36
+Oh hello, I am Andrew explodes into Gore Harshman.
+And it's Colin, the desiccated husk you find in the mines five days after he's gone missing.
+And we are joined with a with an Uber special guest of Masterwork Crafts dwarf ship, who is who's joining us for this extra super special episode of Dwarf Fortress.
+0:58
+Yeah.
+Hello.
+I'm Dan Reece.
+For the purposes of this podcast, I am Euristemic podcast guest, a short, sturdy creature fond of drinking industry.
+Excellent.
+Yes, Dan and and I have this actually the the second time that Dan and I will be have have talked about door fortress on a podcast, noted frequent guests of the grog pod.
+1:21
+Woody had a podcast ages and ages ago that helped to inspire the inception of this one where Dan and I were brought in as expert guest witnesses to convince Woody and his Co host of the of the the fondness of Dwarf Fortress and hoping to replicate that success today.
+1:39
+But as if that wasn't spoilery enough, this week we are talking slaves to our mock colon God of Blood Chapter 2 Colon Dwarf Fortress released I think originally or October 8th or August 2006, with an extra super special Steam release relatively recently, December 6th, 2022.
+2:05
+This is most definitely APC exclusive and this was developed by noted B12 games Zach and Tarn Adams based out of a couple local boys based out of Poulsbo, WA right across the water from us.
+Well known for a a smattering of extreme indie games of the early 2000s, including Cobalt quest, World War One, medic and I think their other best known title outside of Dwarf Fortress 1 Liberal crime squad, which is a stay tuned and 1/2 for when that day comes.
+2:41
+But this dwarf fortress is now actually has a publisher.
+They've grown up a little.
+They've got they've finally got a a big boy publisher kit Fox Games noted for publishing our 2025 game of the year, Cave of Cud, upcoming Streets of Fortuna and and another game, Astronauts, which I have not had the pleasure to play yet.
+3:00
+But Dwarf Fortress hauls the the lumber in at the number 57th most popular roguelike game on Steam, amazingly with 32,000 and seven total reviews.
+3:15
+Unsurprisingly, your average player of Dwarf Fortress has almost exactly 100 hours of gameplay in it.
+But all that to say, Dan, one of your dwarves, has created a masterwork yak wool mitten, and on it is A1 sentence description of what one does in Dwarf Fortress.
+3:35
+Yes, all crafts dwarf ship or all crafts dwarf ship is of the highest quality.
+It's.
+Not craftsmanship, critically, which is one of many wonderful details in this game.
+Craft dwarf ship.
+Dwarf Fortress is a unnecessarily deep deep SIM game.
+3:56
+The the main, to me, the main version of it is sort of a, a city builder.
+You this called fortress mode and you, you try to establish a functioning Society of dwarves who have various needs and individual personalities and inevitably the fortress will fall apart for one reason or another.
+4:24
+So I think.
+Yes, this this is a game who's who?
+Well, all the you know, if if you we've gotten gotten into a mood that that sentence can can run on forever depending on the materials that you need to make it.
+So I think this is a game Dwarf Fortress, whose whose reputation precedes it by quite the country mile, often described as like the most complex or harshest learning curve or like the hardest game ever made kind of thing.
+4:56
+And that, that was sort of almost a draw for me when I had heard about Dwarf Fortress from originally, I think we were originally playing Minecraft back in like the early 20 tens when that first launched.
+I found out, oh, there's this game called Dwarf Fortress that inspired it.
+5:11
+Let me go and give that a look.
+Dear Lord, what is happening in there?
+Because 2010 Dwarf Fortress, very different.
+Oh yeah, modern day Dwarf.
+Fortress as a As a data scientist, you were attracted to the fact that it looked like a spreadsheet.
+Yeah, it looked like a.
+5:27
+Cross between a spreadsheet and that.
+Oh, so true.
+Yeah, it is very matrix Y.
+Yeah, I'm, I'm curious what other people's like first impressions or like how did, how did you first hear about Dwarf Fortress?
+What sort of like clearly I mean other, I'm I'm sure Andrew for the podcast, this was maybe your first time experimenting with and I'm curious to hear around the table.
+5:48
+Where did you first hear about Dwarf Fortress and what kind of drew you to it initially?
+I feel like I just osmos it from the Internet, like being around video games that feel like the so many things referenced back to Dwarf Fortress as an inspiration.
+6:05
+I definitely tried playing it at some point in the mid twenty 10's and didn't love the the graphics and control schemes.
+One of those has been fixed.
+But yeah, it was it was at that point not enough to draw me in to put any significant amount of time into it.
+6:27
+But definitely like always been kind of there in the back of my head is like a game that the people who make the games I like like this game.
+I am a long time admirer, dare I say, a fan of this game, and the fact that I've known about this game for well over a decade and have only recently, like actually tried to play it is a testament to what a product it is like.
+6:58
+You don't have to really even be a Dwarf Fortress player to appreciate and enjoy the rich circumstances and stories that come out of this game.
+Yeah, I heard about this game on a little website called 4 Chan in the video game channel there was that Channel was just always full of green tech stories telling these wild tales, which initially I, I don't even think I necessarily believed that it was actually the product of a game because of these stories were so wacky and wild.
+7:35
+And it's like, Oh my gosh, how how could this possibly be being generated by a video game?
+I believe let's hear one of a a member of my Dungeons and Dragons group started playing it and he tried to set me up with a copy of it and a tile set to make the graphics a little more understandable.
+7:56
+And I goofed around with it but ultimately ended up playing more do Morel than than this game.
+But I very much have enjoyed hearing about it, and I was lucky enough to attend a panel at the Penny Arcade Expo many years ago on procedural level generation which had present.
+8:18
+I've mentioned this panel before, but one one of the luminaries that was on this panel was the original dev, the creator of this game.
+And hearing him talk about like the challenge of trying to come up with the proper terminology and descriptors for objects in the game, like instruments, like describing what this what this instrument sounded like.
+8:40
+And like, it was such just like the game.
+He gave a very like verbose and in depth explanation of his process of trying to research this and how to quantify like what things sound like and how an instrument would issue different noises.
+8:56
+And the entire room was like so wrapped and we we felt like, wow, we're being really shown behind the curtain into this dev's sort of brilliant game developer mind.
+And someone behind us in in a slightly derogatory way, after he answered this question, the developer answered this question, said, God, this guy is so autistic.
+9:18
+And he may very well be autistic, but but my mind went to like, yeah, well, you know, autistic perhaps.
+But he's, he's also on just brilliant genius.
+As far as I'm concerned.
+This is, this is was it was a very cool panel.
+It was very interesting to hear about because this game, meaning we're talking about meaningful random generation game play impacting random generation.
+9:41
+This this game has got it in spades.
+Arguably, arguably more than our previous game, our previous game, No Man's Sky.
+And and but ironically, it's it's the antithesis.
+This is this is, well, there's still no men, but they're all underground anyway.
+9:57
+Also, this guy, you get the point.
+You get the point.
+And furthermore, so the fact that it.
+Yeah, go ahead, Scott.
+Yeah, so Andrew, it sounds like you kind of knew about this game from like the general again, like the kind of general Internet ethos as well.
+Dan, I think like your experience with Dwarf Fortress goes like almost back to its roots, right?
+10:17
+Yeah, certainly not back to its roots.
+I mean, it's I think if you've delve deep into the, the real life life lower of Zach and Tarn Adams, yeah, they they put out a lot of games.
+You just listed a bunch.
+I've never heard of Scott, but the so I started playing in 2007, 2008 and I remember so my when I picked up the game they had just released, they had just released a Z levels.
+10:48
+They just introduced the idea of like vertical Z levels, which now is, you know deeply.
+Hard to imagine without it.
+Yeah, and it used to be that you would play the entire game on a single layer.
+You would dig into a mountain and there would be a river and and magma.
+11:06
+But now all of those things still exist, but you're digging down.
+And so you end up having, as you playing the game, you end up have to having to have this sort of 3D model in your head of what's going on and how things can move around it.
+So, yeah, I mean, I, I, I got into the game, I had a, a 14 inch MacBook at the time, which was not very capable of playing any real games.
+11:29
+And I wanted to play, you know, a complicated game or, you know, strategy game.
+And this one was free and had a really devoted fanbase.
+So I got really excited about it, played a lot of it.
+And then for years, I could not convince anybody that it was interesting.
+11:45
+It just looks, it looks like the Matrix, you know, you just got letters on the screen.
+So yeah, just it's hard to, it's hard to explain why what you're looking at is exciting, because it is at least classic, classic Doar Fortress is it's just an ASCII grid.
+12:03
+Yeah.
+And what was the what was the fan base like back then?
+The online fan base.
+I think there still is a lot of this, so I I don't participate in forums 'cause I don't like being called slurs by 14 year olds.
+But the, but I would lurk and so there's a lot of people would would do write up the stories of their forts from from when their dwarves arrive at the location to what they're trying to do to how it collapsed because they didn't create enough liquor for their dwarves.
+12:39
+All of the sort of all the gameplay that emerges because you have all these different individual dwarves with their own distinct personalities.
+If you if you're following it closely, there are stories that emerge from that.
+So I got, I got excited about people trying to try to write up some of the, the, the little, little dramas that emerge through gameplay.
+13:03
+And then I, I got in trouble in grad school because I was watching video, like how to play videos instead of prepping for a presentation I was supposed to give.
+So yeah, it, it, it, it sucks you in.
+It's, it's also just one of those things because it is, is difficult to play.
+13:21
+It can be fun to watch a video of someone who knows what they're doing playing it.
+Definitely it's it is a spectator's game for sure, especially now that it has a fancy graphics.
+Yeah, I think the, the journey for Door Fortress is, is a very long one.
+13:39
+And yeah, I think that because so I, I originally jumped into, I think it was version like 30.25 or something like ages ago that pre Steam release.
+And the first time I was like playing around with them, like I have no idea what's happening.
+13:55
+Like there's more like keystroke commands than in like 5 simultaneous games of StarCraft.
+There's more units running around than 10 games StarCraft and like, I really have absolutely zero clue as what's happening.
+14:10
+And two things that kind of helped onboard me at the time were the lazy noob pack and Dwarf therapists, which are these two kind of extra programs that you can download that hook into like the behind the scenes running of Dwarf Fortress and kind of helped to like manage the game a little better.
+14:29
+You can install more graphical tile sets.
+I think Andrew, that's kind of like what you were touching on of someone saying like, hey, you should install this thing and then boom, it was like, oh, wow, like those are trees.
+That's a that that little face is a dwarf.
+Like, OK, yeah, I think I can get it now.
+And after like getting over a learning hump and playing it.
+14:46
+And there was there was one time I was at a family get together at a relative's house that I was super bored at.
+Had this again, crappy laptop that couldn't play anything else.
+So I got all download Dwarf Fortress on this.
+I think I had, oh, there's no Internet either.
+15:01
+So I had to like preload the Dwarf Fortress Wikipedia pages in browser tabs and then take it over to my grandma's house while while we watched golf for like 5 hours straight.
+But I'm sitting there like playing Dwarf Fortress, like going through different tabs and just like slowly cranking on the game.
+15:17
+I think that week over, I think it was like a Thanksgiving week.
+I must have easily, easily put in like 80 or 90 hours that week just because, yeah, it like it sucks you in and you're like, oh.
+My gosh, like what about?
+This thing, what about that thing?
+And all of a sudden you're like, no, I got to wipe the slate clean and try doing all this stuff all over again.
+15:36
+But yeah, the journey between then of like this extremely esoteric indie game with a capital I where only surviving off of community donations and Tarn Adams being I believe, or a like an assistant math professor that dropped dropped out of, you know, being a math professor to pursue door fortress.
+16:01
+Very admirable.
+But but yeah, they wound up they wound up only surviving on community donations forever and ever until I think I don't remember if it was Tarn or his brother Zach that had a health scare.
+And if Breaking Bad has taught us anything that the US healthcare system requires that cha ching sound.
+16:19
+So they wound up saying, hey, you know what, maybe in order to survive something like that happening again, we should maybe do like a premium release of this game to kind of help with the monetization factor.
+And I was pleasantly surprised when the Steam release came out.
+16:36
+I'm like, Oh my God, there's like an actual graphical tile set and the menu system has like changed dramatically.
+And I, I dabbled with it a little bit when it first came out, but I knew we would, it was a stay tuned and 1/2 for the podcast.
+So I was like, OK, we're going to bottle it up.
+I'm going to save it for when we get to it.
+16:53
+And just in, I think, I think the past two weeks I've put at least 45 hours on it, on it on the Steam Deck exclusively.
+So I think there have been miles.
+And this time you didn't even have to go to a grandparents house or or cash to the wiki locally. 45 hours.
+17:12
+Nice.
+Does it play well on a on a steam deck?
+I've I've wondered how it.
+Would translate you would think that and and the fact that like I can even say the phrase I I played Dwarf Fortress for 40 hours on the Steam Deck unimaginable the. 10 years ago because.
+17:28
+You'd be like what the Hell's the Steam Deck?
+But.
+But just like Dwarf Fortress's reputation as this incredibly obtuse menu driven nightmare of UX bad decisions has, has kind of preceded itself, which is what sort of driven this sort of almost necessity of these third party software software things to help kind of on board people a little easier.
+17:58
+But but yeah, maybe maybe we we can jump into like, all right, yeah, We, we you know that that's kind of the quick background.
+There's documentaries made about Dwarf Fortress has been featured in the New York Times, It's been featured in the Museum of Modern Art.
+Yeah, it has quite the reputation and I think well deserved.
+18:20
+But maybe we should jump into like, all right, what, what, what is this game really?
+Because we we could talk for millions of hours about how great it is and all these fun stories and stuff, but how is it to play?
+What is the playing experience?
+And I feel like the damn kind of what you were talking about with like the one Z level experience, a lot of people find familiar with something like Rim World or Factorio, where it's just one single kind of plain sandbox playing space that you're in versus this kind of complicated 3D like Mania maze.
+18:53
+But Dwarf Fortress, I think starts off with this absolutely great and hilarious and almost almost kind of like this is the game in a nutshell intro video, which is it's very charming.
+It it starts with like this ASCII scene of a mountain and there's these little ASCII faces running around.
+19:16
+And the music behind it is, I think it's Tarn Adams playing the guitar.
+I think he put it together in Garage Band.
+I think I had heard that a long time ago.
+I, I, I think he was using some presets, but he, he didn't want to have to pay anybody any rights for the music.
+19:32
+Sure, but it has like this it just like this spooky, kind of melancholic tone to it of like, you know, there's it's just a faraway fantasy land and and the camera goes through this horribly grainy ASCII mountain in inside the caves like Dan was describing in kind of like a direct linear path going and, you know, panning past ASCII dwarfs battling each other and ASCII.
+20:02
+Metal Smith like pounding on a little ASCII anvil and there's these little ASCII symbols sparking off of it.
+It's like from a from an art design perspective, it's very evocative.
+It's very unique.
+And then crucially, the camera comes to the very end and there's this lone dwarf chipping away at some like very conspicuous indigo material and then cracking through and the the Little Axe falls down and then the the dwarf is looking around and then goes and then as it is.
+20:32
+That that that little dwarf scream is etched into my brain.
+It's kind of the Tim the Toolman Taylor thing from home, Home improvement.
+Yeah.
+Yeah, but equally so, yeah, when the dwarves get happy, happy, they do the as well.
+20:51
+I understand that that sound was also developed in Garage Band. so after that little The cinematic, it kicks you into this this title menu, which in the original it's it's this very kind of, again, kind of melancholic, borderline spooky guitar music that just kind of really sets this tone that's so different than a lot of these other traditional roguelikes of this era that like it feels like it actually has this kind of cinematic quality to it that that really draws you in from like a like Misty Mountains, Lord of the Rings kind of feeling to it.
+21:53
+Yeah, I just don't get from any other kind of game from that era, which is really great.
+And I don't remember if the Steam version has this intro or if it's like you just see it once and then.
+Never again.
+No, I've been in preparation for the pod.
+22:09
+I've been playing World War Fortress and I'm exclusively using the Steam version now, but the, they, I mean, they have some, some beautiful like art depicting various dramatic scenes of a dwarf's life.
+22:25
+But yeah, the, the little animatic of the, the ANSI dwarf picking at the wall and then being overwhelmed by whatever's on the other side.
+That's you have to play classic mode for that.
+But yeah, that kind of that kicks you out into like Dwarf fortresses, like welcome, welcome to the last game you'll ever need to play for the rest of your life menu where you have, I guess at least in the Steam version, when you hit the start button, it kind of presents you with well, like you are asked to generate a world first.
+23:01
+Yes.
+And this is something that well, I guess, yeah, okay, we'll start with world Gen. where you are actually building out a procedural world that can be either very small or very big.
+It can be very young or very old.
+23:17
+And along with all those comes with tons of complications associated with them of how many civilizations are interacting with each other?
+Are there dinosaurs or not?
+Are there going to be necromancers showing up to your dwarf fortress repeatedly?
+23:34
+Yes, as it so happens and hey, this is come on, this is one of the quintessential traditional RPG sequences.
+We need to generate a world love to see a generation screen.
+And you know, it's got all kind of messages coming by generating staircases, generating logs, generating logs upon logs, determining just what how many necromancers are going to show up a lot or infinite.
+24:03
+But it's it's it's this is on ironically, sort of a very traditional looking classic generation screen.
+And you know, this generation screen means business because there's a pause button like, oh, OK, hold on, where where is this taking a while?
+We got to hold up.
+I also like that it can it like it'll fail generation be like now that one wasn't good enough.
+24:24
+I got to redo it again because didn't meet the standards, which I'm always like, Dan, do you know, like what it what it's rejecting in that?
+You can, you can get really into depth on the, on the like world generation characteristics.
+24:39
+So I often because I'm a little baby, I like to play where there's lots of minerals.
+So I, I can always have some, some metal for my dwarfs to mine.
+So I always set that to high.
+So what what is being procedurally generated is a geologically plausible universe with, you know, different layers of stone in the distribution that they would be if your volcanoes were here and your oceans were here.
+25:09
+And if you if, if the, you know, particular seed that it's processing on doesn't give you a world that has a certain quantity of that, that meets your threshold of how much minerals or how much of whatever thing you you set, it will just restart.
+25:28
+So you you can you can get really into depth on on how specific you want things to to go.
+Yeah, it's generating rivers, river valleys, climates for various regions as well.
+And it from what I remember about the, the Steam release and seeing like all the different like visual layers that you could export like, well, I want to see like, like the atmospheric pressure level, you know, you know, just the level of extreme detail you can see being exported was incredible.
+25:59
+These are these are things that do go back to classic mode, you know, 15 or 20 years ago, you could pump out this is the, this is your climate map or this, these are the trade links on the three different continents that you've you've created.
+And those are those are all actively happening in the background as you play.
+26:19
+You know, this, this particular area have elephants.
+So if you're trading with them, you might get, you know, ivory goods from them and that, but that trade may stop if if the goblins overrun your trading partner, they don't want to trade with you anymore.
+26:37
+Like there's all this sort of extra stuff that happens in the background that you don't learn about unless you really are, you know, going back and forward between orcas mode or legend mode.
+Like there are, there are ways to do that, but it's, it has a real feel of, of, of being a real world where you know that the elephants don't live over here in this area because the climate wouldn't support them that that sort of thing.
+27:04
+With how like goofy and silly fantasy games can get, this one goes to extreme lengths, yeah, to make it plausible, to make it like, like an actual living world, which is something that that I love so much about it.
+27:21
+That like, whatever I'm doing, even just within the space of my own little fortress, like all there's all this other stuff happening around that I feel like I'm kind of, even though my play space is sort of limited to an area which we'll talk about, I do feel like, oh, like I'm part of this living, breathing world in in an interesting way.
+27:41
+So you do the world, Janet.
+It's generating all these histories of fantastic heroes and giant monsters and all these battles and civilizations of that rise and fall and all these things.
+And this kind of set seeds the game for you.
+27:57
+And of which there's there's basically like 3 games packaged into this.
+And maybe I should have said this like more up at the top of this episode will likely be a part one of two with the second one coming to be determined.
+But we'll talk largely about Fortress mode in this one.
+28:14
+The other two game modes are Dwarf Fortress Adventure mode and Legends mode, which to briefly touch on adventure mode is kind of like your single, your single player RPG, traditional roguelike open world.
+28:31
+You're exploring the world that you've just made, but either as a human swordsman, a dwarf Bard or an emu man wrestler or you know, whatever, half dozen other races and things, combinations and backgrounds.
+28:46
+And then Legends mode is the way that you can kind of see all of that procedural history laid out in front of you, as well as like the deeds that you have done either in fortress mode or legend mode as they get rewritten back into the legends.
+And if you play as another Dwarf fortress from another civilization, like the legends of, you know, oh, Collins fortress of magma halls rang true throughout the Kingdom.
+29:13
+And you know, here's like a dwarf 100 years later making an engraving on a wall about this, you know, great battle that was fought there from the legends that that are passed down so.
+It's and you may have refugees who had lived there, or their children might pop up in your Fort.
+29:30
+Yeah.
+And so Dwarf Fortress also crucially has this kind of double Helix aspect to it that I think went into a lot of their original game design, which was like they wanted to do a colony SIM that you could explore later that like you could build, you could build the colony and then you could retire it and then revisit it in an event as an adventure.
+29:51
+And see, oh, like, oh, look, everything's running smoothly.
+I've set it up for success.
+Great.
+Or if in my case, it always falls into ruin and there's goblins everywhere.
+But it does have this kind of like, and on the flip side, like if you do an adventurer, like you can retire that adventurer and that adventurer might show up in a future fortress that you build and it could reside there and, you know, marry your spear dwarf and they can have ten dozen children and 10 other lovers and stuff like that.
+30:18
+So you know your standard Dwarf Fortress experience.
+Well, and that adventure would have memories of the things you had done while playing as them.
+So if they have skills as a poet or as a writer, they might create a work which would then be passed on carrying their legend.
+30:36
+The the, the level of, of simulation of how information spreads is really interesting.
+So you all had mentioned the, you know, necromancers.
+If you're in an area where there's necromancers, you have there's problems.
+The way that that works is the early in the creation of the sort of cultural history in any given world, somebody discovers the secrets of life and death and they can share that information or they can write it down.
+31:08
+And then you get more necromancers.
+Sometimes they get killed, but because they had engraved the secrets of life and death on a wall, some adventurer finds it 150 years later.
+Like, it really does get it.
+It gets really deep that you get these, these this like really complicated, convoluted lore that is strikingly realistic.
+31:30
+It's not just that, you know, every, every world has, you know, 2 to 24 necromancers like that.
+There's a culture of necromancy that spreads.
+Not many games I can think of where there's a dissemination of information across history.
+31:48
+Very few, very few.
+And now earlier I called this a traditional rogue light game and some people from Berlin might be saying whoa, whoa, whoa, whoa.
+This for so many reasons, is not a traditional rogue light game.
+First of all, it doesn't have perma death, but kind of does.
+And also like your expected, like when you abandoned a fortress, like you have an option to like just throw the world away or it's like it asks you, do you want to save this, to like this current world, this current timeline.
+32:18
+And it says that's the recommended option.
+It's like the game is designed with the hope, the intention, the desire for you to die for that, for that fortress to fail, to permanently stop being a functional fortress so that it adds to that legacy and and builds on the world in the simulation and the emerging story that you get.
+32:41
+Yeah, when a fortress is over, that's not the end of the world's story by a long shot.
+Yeah, this was the game that re embark so you can come back to a fortress with a new set of seven dwarves and and try to re establish it.
+And reconquer it.
+We're talking Minds of Moria style, yeah.
+33:01
+Yeah, this was the game Dwarf Fortress was the game that that sold me on the concept of quote losing is fun exclamation mark where this like Dwarf Fortress was my patient 04 roguelike games.
+Weirdly enough, this was the one that I had like first played in.
+33:16
+Like I'm obviously like the ASCII menu stuff was a bit of a barrier.
+But the one that got me thinking of like, yeah, like this kind of intentional cycle of doing things over and having like that kind of learning process wasn't really any other game I had thought of that that really had had had done that in my previous game playing experience.
+33:40
+So that that really kind of kicked open the doors for all these other games for doing this wild podcast for coming full circle with door fortress again.
+Yeah, I think like the the, the losing is fun aspect of it really kind of drives home that like, you know, hey, like the the intent here is to like play around and just like screw around stuff and see what happens.
+34:05
+And even if like, Oh no, like all my dwarfs have starved to death like that, there's some either lesson to be learned there or like that kind of memory or aspect gets carried forward in some other way that you wouldn't, would never expect.
+34:20
+And it's such a unique twist on that even even that the other more traditionally focused, you know, Berlin interpretation Rook like games might might not do even the slightest.
+So I really appreciate the the twist that they've they've taken with it, especially with this, with this kind of legends background.
+34:39
+Can I ask the the the Grug folk does does does Berlin?
+What what?
+Why are we referring to Berlin as having rules about what is an intergrug likely?
+There's something called the Berlin interpretation of like what is a rogue like?
+34:57
+It's like the most it's the strictest definition of, you know, it has to be ASCII, it has to be turn based, it has to be grid based, permadeth.
+And it's it's like we don't really we are like we're pretty loose with our definition of what we are calling roguelikes for this podcast.
+35:16
+We're really just like anything that even a whiff of roguelike so.
+It's basically a checklist of like is this game net hack or not?
+Yeah, it it seems like it's, it's so, so restrictive that at some point you're only just playing one of two or four games.
+35:33
+Right, Yeah, I mean, I think for for us, our what we've boiled down to, for like, what is a game that can go on this podcast is, is there a meaningful randomization and in the, in the way that the game plays and can you play it twice and have it be different, preferably runs of some sort.
+35:55
+So like we did Rim World like 2 years ago and that starts stretching the boundary even more than Dwarf Fortress of like, is this a roguelike?
+Because you end up playing a single world for so long.
+And Dwarf Fortress, it's it's like one of those, one of some, there's a couple games we've played where the better you are at the game, the less like a roguelike it becomes.
+36:17
+Because like, yeah, the first couple times you play it, you die because you whoops, I didn't make food.
+I, you know, my dwarfs didn't need food for the first six months that I was playing.
+And then winter came and turns out I hadn't built a farm.
+36:35
+And they do need food.
+They just can't find it on the ground anymore.
+So it's probably a good time for us to to jump into the actual fortress mode of the game.
+So we we touched briefly on it adventure and legends mode coming soon date TBD, But probably after the procedural myth and magic system, we talked a little bit about like there's procedural instruments and procedural like there.
+37:01
+There's already kind of a procedural mythology system with indoor fortress, but it was supposed to come this year with with magic.
+Like actual wait.
+Wait.
+The instruments are procedurally generated.
+Yes, so.
+Oh my God, that's why I was like man I haven't heard any of these weird ass instruments.
+37:19
+Completely bonkers.
+So every time you create a new world, the the societies within your world develop new kinds of instruments, and you don't necessarily know what different pieces need to go into the instrument.
+So if you're trying to build them in your fortress, you might need different workshops to build the keyboard or the strings or whatever.
+37:40
+You know, it really frustrated me this previous playthrough with the instrument stuff.
+I'm just like, why would you build it like this?
+Why would you build the system like this?
+Like I.
+Well, and it's, it's procedural because.
+It's procedurally generated OK.
+About the the interview that that he saw, like that's the kind of obsession that I really appreciate from Tarn.
+38:02
+The the sort of lead developer is, it matters to him how sound is produced because he wants the system that he is implementing for how randomly generate, not randomly procedurally generated instruments like he wants them all to be plausible sound producing machines.
+38:22
+Yeah, yeah, OK.
+Yeah, this.
+Isn't some like well act together, you know random name generator or mad libs like?
+Well, I, I mean, I'll, I'll say that it, it was plausible enough that I assume I thought they were just either very weird obscure real instruments or instruments that had been handmade for Dwarf Fortress like.
+38:47
+Keyboard, guitar What?
+It didn't.
+Yeah, it didn't for a second cross my mind that this too has what had been procedurally generated.
+Yeah, they, they, they have all sorts of goofy names, but but as part of that world building and world generation, there are mythologies.
+39:03
+There's effectively like the magic system is already kind of in the game already, but there's it's, it's like at like 99.9% done.
+And what 100% would be would be like, oh, in adventure mode, you can pick a, a wizard class that shoots fireballs and you can set like huts on fire and stuff.
+39:21
+But as of right now, it's like, oh, fire as a thing exists in the game.
+The ability to like cast it as like an action doesn't.
+But there might be, you know, stories about creatures that have done this and things like that.
+So like the groundwork and all the, the structure is there.
+39:40
+But but once the myth and magic update comes out like that, I have a feeling we'll just totally reinvent a game that's always totally reinventing itself, which will be interesting for us to revisit with like an adventure mode specific focus, I think.
+39:58
+Yeah, but.
+And and so the myth and magic specific myth and magic update is, is long-awaited.
+These they've been developing it for for years off and on.
+The the introduce introduction of of religion happened four or five years ago.
+40:13
+And that was that was like a a necessary predecessor to the myth and magic.
+So it's it's all it.
+He's he's got this, this like this mentality that you can't, I mean, it wouldn't be difficult.
+Everybody who's played a role-playing game before, it's easy to just say my character shoots A fireball.
+40:34
+That wouldn't be hard to implement in the game.
+What what Tarn is trying to do is find a way to procedurally generate the technique by which fireballs are produced that can be passed on.
+And maybe it's different among this group of dwarves and that crew of Dwars because they developed it independently.
+40:52
+They're trying to see if they can procedurally generate Brandon Sanderson for each of your games, where he like a system that creates an entire magic system bespoke.
+And my understanding is that the, the development's taking so long because like the instruments, like the geological structure of the world, they're trying to make sure that, you know, these religions and this magic could actually work in real life.
+41:17
+So it's, that's extra tricky making actual functional magic.
+No, it sounds like a huge undertaking and that the implications of spell casting and how that could affect your your the function of your fortress and how the world works are pretty huge.
+41:37
+That's exciting.
+I I didn't realize that this was a a forthcoming update at all.
+Yeah, imagine like instead of a goblin siege, there's a wizard siege where they have like earth, earth bending magic and they can just, oh, what's this?
+A giant Stonewall that you have protecting your fortress?
+Well, there's a giant hole in there now and we're inside.
+41:55
+What are you going to do about it?
+So I am very excited to see all of the new ways in which my fortresses can be pummeled to into dust and then have that dust written into the the annals of history as a result.
+So, so that'll be super interesting for us to stay tuned in on.
+42:13
+But for now, we're going to talk about the the fortress mode, which starts not unlike not unlike the beginning of an RTS match where you've got sort of like you're starting workers and you're starting like building base.
+42:28
+It's not really building base.
+It's a it's a wagon because of course your your group of seven dwarves very apartment have travelled they've they've they've struck out on their own and they are looking to create a new home for themselves.
+But said wagon has has broken down and let's talk about this wagon.
+42:47
+This Sprite is out of control.
+It looks great.
+This is this is like classic SNES level quality graphics and it looks good as hell and all little dwarfs look unique and fun and great and the little environment they're in also looks great.
+43:07
+And you set about, you know, building your starting buildings and doing your build order and sending them out to go gather go gather resources and stuff.
+But unlike regular RTS game, you are pretty quickly generally going to be starting to dig, starting to layout staircases and pathways down into the earth.
+43:33
+Yeah.
+And I think the one thing that's worth calling out with the premium version, the Steam version here is that for better or worse, like there's Door Fortress.
+I, you know, in the so many handful of weeks that we had between this and our last episode for people to say like, you know who are listening along, like, oh, I'd love to learn about Dwarf Fortress.
+43:53
+Weeks is not is not nearly enough time.
+Months is maybe not enough time.
+It's probably measured in either like glacial time spans or more on like a geological time scale, like how long it takes to learn Dwarf Fortress.
+So I think like the tutorial that is presented in the premium version is good in that it gets you like sort of the basics to start your first failed fortress.
+44:18
+And that's fine.
+Like if this fortress like burns to the ground horribly or all of your doors started us, that's fine because the next fortress that you'll have, you will be like, maybe I'll embark over in this zone and see what happens.
+But but generally this tutorial I think is pretty good where it goes.
+It has walks you through the world building process.
+44:36
+It kind of like guides you along of like, Oh, this is what happens when you click on these different age sliders or mineral sliders.
+Here's like a, a place for you to embark between like forests or high mountains and deserts and all those things.
+Here's like settings for aquifers.
+44:53
+And then you unload.
+You know, you can you can kind of set like a recommended layout or you know, if you want to be very prescriptive about it, you can say, all right, I want these 7 dwarfs to be all gatherers and just one miner or I want all miners or something like that.
+45:11
+But it teaches you how to mine through the earth.
+It teaches you how to build a stockpile, how to build your first kind of work stations and then kind of just sort of let's you loose of like all right, that's kind of it.
+Go get them, Tiger, Which for better or worse, is for how complicated I think people make Dwarf Fortress have to be.
+45:34
+In a nutshell, that's kind of all that you're doing now.
+There's like a billion more geological layers of of menu systems and goofy things that you're having to manage ten ways from Sunday on top of that.
+But generally speaking, you are just mining resources, You're creating little stockpiles of things.
+45:54
+You're making little workshops for the dwarfs to go and do their stuff in, and that's kind of it.
+And this is Dwarf Fortress is very much a game of you making the fun yourself.
+Like it's not giving you an objective of like, oh, your objective is to go drill down to the central magma core of the Earth and find the the Dwarven goblet of Yendor and bring it back up to the surface.
+46:18
+There's no kind of central guiding objective like that.
+Or again, like another comparison with Rim world where your goal is to build a spaceship to get off the planet.
+This is like, hey, like you've embarked on a on a fortress making journey.
+Let's see what you got kind of a thing.
+46:35
+And there are some aspects that will, that can kind of guide what your fortress may wind up being.
+Because when you pick a fortress, you're picking a civilization that it's a part of, it's part of this world generation procedure.
+46:50
+And maybe that civilization is a bunch of dancing maniacs and they love dancing.
+And when you build a fortress, you're still in communication with your mountain homes, with your capital city of your civilization.
+And they'll send you new migrants who might be more inclined to be dancers than minors.
+47:09
+And if you are like, oh man, I got to really get down to that magma layer, see what's going on down there, But they're all just singing and dancing all day.
+Well, that could be a side effect of you picking the the dancing sieve as a result.
+So those are sort of things that you pick up.
+47:24
+Maybe you have to build a dance hall to make your dwarfs happy enough to do the things you want them to do.
+Also true, yes, but the game like there's only so much that you can jam into a tutorial where like the game itself is is the tutorial like there's no way that you could tutorialize, you know, like armor production facilities to to fend off goblin wave attacks and then eventually building up enough siege armor to go and fight their capital.
+47:52
+Like there's no way that you can tutorialize that.
+That is just exploring the game mechanics, reading the wiki obsessively for dozens of hours, watching tons of YouTube videos, etcetera, etcetera.
+But Dan, I'm curious like on creating a fortress like what is what is a good first time goal for a new player to to seek towards that could be accomplished in maybe like an hour or two?
+48:19
+I, I mean, making it to, you know, surviving for a full year is, is a great goal.
+I think we mentioned the, the winter, Colin, I think you mentioned not being ready for the winter.
+So usually you'll, you'll arrive in the spring and you've got a little bit of time when you can run around and find some berries or fish or whatever, depending on your Biome.
+48:42
+If you, if you're out of you embark on a glacier, things are going to be more difficult.
+But I think the tutorial, like you said it, there's only so prescriptive that it can get since everything is going to be different for every playthrough, Brett.
+But setting it up so that your dwarves are producing more food and drink than they consume.
+49:03
+And usually I consider a fortress to have been successful if I'm able to repel a goblin siege or, you know, capture some wild animals.
+Usually on a given embark, I just sort of start and then I'll I'll develop my goal through play.
+49:22
+But the, you know, sometimes I'll, I'll embark on a volcano because I want to play a volcano map or I'm doing a waterfall map right now.
+Just different, just different sort of geological features can influence your play.
+49:38
+Dwarfs really like it when there's mist.
+So if you build at the base of a of a waterfall, your dwarfs will put up with a lot more because they're getting missed on their faces every once in a while.
+It makes them gives them a happy thought.
+Well, that's all it takes.
+And to be clear that the game is not, you know, totally aimless by default.
+49:55
+In the tutorial, it does say, hey, why don't you focus on, like, getting to the next milestone of your fortress?
+And it's like, oh, yeah, OK, that's good.
+That is a good way to go.
+Yeah.
+And I think that like with with how open-ended the game is, 1, I think goal could be just to see like how far down can you dig?
+50:18
+Because the intracinematic, I think while it was sort of developed in that one Z layer universe, the multiple Z layers aspect is what I think that is the DNA that makes Dwarf Fortress, Dwarf Fortress because as compared to Rimworld, that's also 1Z level number one, you're managing like 10 times the population in door fortress.
+50:43
+So you have all those interpersonal relationships, but like you're trying to figure out, you know, where do I put all these dwarves?
+Like how do I build the all these bedrooms?
+Do I build them all in like 1 giant floor out of like 100 or so, you know, layers of elevation?
+51:00
+Do I do I start thinking more 3D of building like almost kind of like a skyscraper into the ground of like apartment complexes and how do I wrap those together?
+Things like that.
+But as you dig down to find more valuable resources like your standard golds, your 10,000 different types of this game has to be like a geologist wet dream because you have like every single possible mineral or stone that exists in the real world you got.
+51:35
+Some that don't.
+You got lignite, you got jet, you got shifts slates, you got pyrite, you got chalk of all things.
+Claystone.
+A lot of my current fortress is mudstone right now.
+And I, I had to look up like, is mudstone a real thing?
+51:50
+Is that just like mud they made into a stone?
+But no, it's a real thing.
+You can get polished stones.
+And yeah, like rock Tumblr enthusiasts would be all over Dwarf Fortress and be like, look at these polished mudstones.
+It's glorious.
+Lots of room polishing in this game as well.
+52:06
+But but as you dig deeper into into the earth, you might encounter aquifers where your dwarves will say, oh, no, I've encountered a stone that's like that's damp.
+I'm going to halt all of my construction.
+And that creates a big logistical challenge of like, how do you, how do you get around underground lakes now?
+52:25
+How do you, Dan?
+Did they always automatically stop?
+Has that always been a feature?
+Oh, no, of course not.
+I'm shocked to hear this.
+I don't know, 15 years ago if you were digging down, you might only do 5 levels at a time and you would follow the minor because if you.
+52:44
+You're like the world's worst manager.
+Just like totally micromanaging standing.
+You have one, one minor building, those downs downward staircases because he's going to run into something, either water or or magma, or you open up into a underground cavern that has terrible creatures in it.
+53:06
+There's there's a lot that can happen.
+There are a lot of reasons to dig just because it's fun as well.
+But you know, that's where the resources are.
+And if you're, if you want a silk industry, you have to go down and find The Cave spiders that produce the silk.
+53:24
+There's a lot in the sort of middle game where you do want to be underground, but you really could do every.
+I mean, you could play the game just fine, not going into the Earth at all, not embarking with a minor.
+53:40
+It just wouldn't be very dwarfy.
+I do want to.
+Nor would it be very traditional rogue likey, because of course traditional rogue likes were going down level by level through the dungeons.
+Like, it's very interesting.
+Yeah, there wouldn't be an exploration.
+I I do want to call out the fact that yeah, your doors will will annoyingly stop if there's damp stuff around.
+54:04
+You can turn that off by going to the labor menu, then the standing orders menu, then the other menu.
+And then you can hit the check box that says mining continues through damp stone.
+And then that will effectively turn that off where dwarves will be like, look, damn stone.
+Yeah, happily dig through that.
+And there's strategies with aquifers that you can just like just keep, just keep drilling through it and just smooth all the stone behind you.
+54:25
+And that will keep it from from flooding in.
+Probably less successful with the with warm stones for for reasons that will become apparent.
+But but yeah, like there's, there's a reason for you to dig down because you know, as your fortress is maturing, as you are getting more migrants and your population is getting bigger and you are creating more fortress value over time, eventually parts of your citizenry will become overtaken by a strange mood.
+54:57
+And a dwarf will go and rush over to A to a carpentry workshop or a stone Mason workshop and say, oh, I've got to have this.
+I've got to have this.
+I've got this idea for this amazing invention.
+And they're running around looking for for these very specific materials.
+And if you don't have those specific materials, you have one dwarf month in order to procure them.
+55:19
+Should you fail to do so, they will go crazy and they will start killing everybody.
+We think, we think we've all been there before.
+But I recently just had a dwarf that was in a in a strange mood, wanting to build this thing, but he needed all these things.
+55:35
+I'm like, OK, well I've got all those except for cut gems and and for silk cloth.
+Where the hell do I get silk cloth?
+The traders are nowhere near, but I had already drilled down to the cavern layers and so I'd thought like, Oh well, OK, there's some, some spider silk down there.
+55:54
+I'll build a loom workshop down at like the layer 3 cavern level.
+I'll set it to collect webs and then make a silk spider web cloth.
+And then as soon as that was done, the crazed dwarf ran 100 Z levels down into the earth and picked it up and ran 100 Z levels back up to the surface and put it into his little contraption and made a, made some scepter that the, that is of, of extreme value.
+56:24
+But, but that's, that's another kind of this, you know, where we talked about No Man's Sky, where there's all these different things you can do in the game, but none of them talk to each other.
+And they're all kind of these independent silos.
+Dwarf Fortress is like the exact opposite where there's all these interconnected systems that all talk to each other for better or worse, where digging down allows you to like have access to these other materials that dwarves maybe craving.
+56:50
+It opens up new new animals for you to trap and create items out of or pets out of depending on your disposition.
+If you know, if you were noble kings or Queens or demanding we need we need 10 tons of of elk bird meat, Well, you'll know the exact cap room to go into and harvest them from.
+57:15
+But but also, you know, if you want a higher value goods of like, oh, this dwarf really needs like platinum or these other resources that are only found deep that incentivizes you to drill deep.
+So you collect these resources.
+Collecting them increases the value of your fortress.
+57:33
+And as your fortress increases in value, well, it starts getting a target on its back, either from other civilizations or people wanting to trade with you or say, Hey, this, this place has got a lot of cool stuff.
+I'm going to bring my trade wagons over.
+And you might be visited by a nearby human or elven civilizations, or you may get a knock on your door from I think they're always in conflict with with you by default, but goblin civilizations as well, yeah.
+58:01
+I I believe that they always are in conflict with you, but because of the way the sort of history is developed procedurally, sometimes the goblin civilization is led by a person or a human or a dwarf.
+Sometimes there are goblins or cobalts who live in a dwarf or they may come as a migrant if they're part of the dwarf society.
+58:22
+So individuals will move between these societies as well.
+That that's a more recent addition, but I really enjoy that.
+There's also a thing where sometimes they don't knock on the door.
+If you live near if you created your fortress near a place where there are goblins and cobalts, sometimes they will sneak into your Fort to steal things.
+58:48
+Like children?
+Like children.
+So yeah, Goblin will show up with nothing but a loincloth and a bag and they'll try and.
+Put a baby.
+Into a bag and they'll race back off if they get off the map.
+That baby now is in this other society and will be raised in that society.
+59:08
+And you know, if you continue to play for 15 years, you might have they might show up in your in a siege.
+Eris Mcgoblin might come back.
+Yeah.
+One thing that I, I failed to touch on a second ago is, yeah, there's caverns down deep.
+59:24
+So like, you know, you, you dig down through like soil layers down to like stone layers and there's cavern.
+There's like typically 3 layers of caverns.
+And then you get to the magma sea where much like the the intro, there is a very high chance of these giant teal Spires coming up out of the magma.
+59:41
+And that is the most valuable resource in the game at a man.
+In Tyson.
+Yeah, what and and you'll notice so like all of all of door fortress is, is top down.
+So you're kind of seeing it like a like ACT scan almost.
+And as you are CT scanning through this giant cube that you have selected to play in, you'll notice that like, oh, these these giant adamantine Spires are hollow.
+1:00:05
+And so much like the intro cinematic, should you try to mine this very valuable resource around the the Spires?
+You can get the stuff around the edges, but depending on how on how deeply and how greedily you mined through the through the depths of Moria, if you crack open one of those fires then all of your favorite friends from the underworld will come out to join you.
+1:00:30
+Set your fortress ablaze.
+I don't remember if they start scurrying around on the overworld uncontrolled.
+It wouldn't surprise me.
+But this is sort of where like the most powerful monsters in the Dwarf Fortress universe reside is in the underworld beneath these giant adamantine, super valuable Spires.
+1:00:50
+So should you be motivated to be?
+Hey.
+Oh yeah.
+I want like the greatest armor and, you know, swords ever made.
+And I want my fortress to live on in in fame and glory forever with these adamantine artifacts.
+Oh oops, I've accidentally opened up a portal to the underworld and awakened about Rod.
+1:01:09
+Yeah.
+And so I mean there are there are ways to try to do that safely.
+Like you can have Mason right next to your you're minors, so every time they cut something out, you can build a little wall where where the the part was that they cut out.
+1:01:26
+Nothing's perfect.
+I've also seen where people will carve like fortifications, like crenellations basically so you can, you can see through into the other side and then shoot, shoot crossbow bolts and stuff.
+But the creatures on the other side, those are procedurally generated and sometimes they have poisonous dust all around them like that.
+1:01:49
+There are There's no way to know what what those creatures are other than that they hate you and want to kill you.
+Yeah, I think one time I I intentionally broke into the underworld, but I had this mousetrap maze of bridges such that as the these Balrog style monsters of of time immemorial had started rolling down, coming to to kill everyone.
+1:02:14
+Insight.
+Oh, what's this?
+A giant drawbridge, like dropping down and like crushing them into tiny bits.
+Not one, but an entire network of Bridges of Chasm.
+Amazing.
+It's spelled out their doom.
+1:02:29
+All right, Yeah, one of the.
+Things that caught my attention early on when I first started hearing about Dwarf and Forge was all of the interesting all the interesting defensive systems that exist.
+My mind always goes to the the classic lava defense, wherein you break a dam or open up a open up a mechanism to to pour a lake of lava onto the attacking enemies.
+1:03:01
+There's lots of cool, interesting architectural stuff available in this game, yeah.
+You want to be careful with with using lava as an active as an active defense because the way the lava kills a person is also modeled in The Sims.
+1:03:16
+So it's not just like after a few, after a few ticks that the person is dead.
+It is melting through first their hair, then their skin and then their fat of their, you know, their body.
+And so sometimes they have long enough that they will, while on fire, start running around and then they'll light all the trees around.
+1:03:37
+Like the level of simulation is sometimes a real a real problem.
+And maybe there's a good opportunity to mention the shoot, I forget the term, the, the, the history menu, the, the action menu, the, the actual readout of all of the detail of what is happening.
+1:03:59
+And this is where some of the best stuff in Dwarf Fortress comes from, in my opinion.
+Because you know, hey, you got 2 little sprites, 2 little battling sprites that come up and bump against each other.
+And, you know, on the overall, you just, you know, kind of see who wins or who loses or maybe, you know, one of them run away, etcetera, etcetera, Catching Fire.
+1:04:19
+But you go in and look at the details and you get a, a rather impressive amount of interesting information like, oh, this specific duel played out in a specific way and, and all the details of like who targeted what part of what body and things of that nature.
+1:04:38
+And that is something that I mean, exists in a ton of games, of course.
+I mean most RPGs you look down in the corner and you see a readout of of what's happening, but it's way more granular and I would argue more interesting in this game.
+1:04:54
+I feel like most Mortal Kombat games, most Mortal Kombat games you are not grabbing Shang Soong by his upper right back bicuspid and throw it, throwing him around the arena by it.
+No.
+Yeah.
+And, and if you, if, if someone breaks your toe, your speed is reduced, you may need to spend some time in the hospital.
+1:05:15
+Then you might need to have somebody create some bags of plaster cow powder so they can make a cast.
+Like there are all these like additional systems for, if you really want a functioning fortress, you have to have these, this sort of logistical support for your fighters.
+1:05:32
+Otherwise everybody's walking around sort of hobbled or they they just hang out in the hospital the whole time because nobody can treat them.
+They've they've thought of so much stuff and I would argue that, you know, the emerging story that's coming out of this rogue like game, which is is very important to me personally. the IT it is that much more specific, like specificity is important.
+1:05:57
+It's not just that, Hey, my 1 like, you know, protagonists dwarf that I've been following since the beginning of this fortress.
+He fought and he beat a guy.
+It's like, no, here is specifically what he did and how it went down and, and then, you know, with all the systems interacting, Hey, then down the the line, maybe a monument will be made of this battle and or maybe there'll be some poetry written so.
+1:06:20
+The monument will only be made either if he is creating it or if he's had social contact with someone who has the means to make the monument.
+Like ideas are spread in the same way as like trade goods.
+Yeah.
+So I would say that this actually starts to get into the, the point where I, my, my love of Dwarf Fortress starts going down because it is the, the start of the, the dive into minutia that is hard for me to spend the time doing.
+1:06:55
+Like I, I know that there are interesting stories being told in these combat logs, but they take a lot of effort to parse through and find those stories.
+I think there is, you know, you could have, oh, this guy fights this other guy and you have Dwarf Fortress and there's, those are the 2 ends of the spectrum.
+1:07:19
+And I would generally prefer something that's slightly more in the middle between those.
+Like, you know, it's great that his left bicuspid got got hurt, but like the fact that also every single part of his body was covered in a film of water while this was happening and you know it, it told me every every single toe that he had that was covered in water.
+1:07:42
+Oh, but the.
+Presence of water is so evocative and and imagine the wonderful artistry that can be used with that aquatic form in the monument that will be built later that you'll be exploring.
+Now I, I get what you're saying, Colin and and I maybe maybe a feature idea, it would be maybe nice to have like an option where the game sort of finds that those interesting details and provides them up front to them to like dig through the microfiche of everything single specific thing.
+1:08:10
+Like, OK, this dwarf walked down the street and you know, he used his left foot and then his right foot and.
+You know, crap like that, that that's my, my biggest critique of Dwarf Fortress is that it has so much information in it, but it does not make that information particularly easy to find or parse.
+1:08:30
+Like I want, I want more graphs.
+I want like, I understand that like if in playing Dwarf Fortress, if you wanted to graph, you'd probably have to like have your manager produce that graph.
+And I am absolutely on board with that being a thing that's like, if you want a graph, you have to have a dwarf make it for you.
+1:08:48
+But like.
+But I see what you're saying because like, because like Factorio, for example, is like, so like information forward of like, oh, I have all these things and Oh no, something is stalled somewhere.
+What's stalled?
+Let me open up like 25 simultaneous time series charts and one of them is like, oh, it's noodling along.
+1:09:08
+Then it crashes.
+Oh, that's the thing that I have to go and fix.
+But in Dwarfortress, it's like that.
+That information is there somewhere, but it's just, it's like so buried under the game's.
+Yeah.
+Presentation I guess.
+There's that and there's like when you click on things, I want to go to that thing like it was like 01 of my guys is worshipping a God.
+1:09:32
+What is that the God of?
+Like you should be able to click on that God or hover over that God like that.
+It like my modern 2026 UI vibe, is that that you should be able to either click on it or hover it to to see what it is instead, right?
+Click.
+Go to.
+1:09:47
+You have to memorize the name of that God and then you have to go pretend you're going to build a Chapel for that God.
+And then in the list of gods that you can choose to dedicate the Chapel to, you can say, oh, cool, That's what he's the God of cancel that don't actually need to make that like that's not that's a bad system for it.
+1:10:06
+And like, in some ways you say, Oh yeah, it's because they're they haven't done the UI pass.
+They're still not focusing on it yet, but it's been in, it's, it's 20 years.
+So like they, they could have, like I know that they're, they're focusing on the simulation aspect of it, but like, I, I wish that they had more effort put into helping me discover the stuff that's happening in the world.
+1:10:29
+Were you were you playing the classic version or the Steam?
+Really.
+This was the Steam version.
+So it, it's, it's, it's fun that you say all this because the Steam version is much, much more approachable.
+Yeah.
+No, no, I I have a.
+Mouse space like you can still do all the keyboard stuff, but you you can explore the menus with mice and I.
+1:10:50
+So I put like 50 hours into the Steam version or yeah, 60 an hour I guess.
+But like.
+The arguments are absolutely valid.
+I I it was.
+It was frustrating because like I, I tried very hard to play the ASCII version and it, I understand like why people like some of the, the, the keyboard based stuff, like if you get that memorized, you're, you can get it pretty like fast, but it is brute force memorization.
+1:11:19
+And so I was really hopeful when the Steam version came out that they were going to like have the UI super polished and they're like, obviously it's better than it it was for someone who is casually playing it as casually as you can.
+But I do still wish it was more polished.
+1:11:40
+And I I think it probably will get more polished and OK, Fox is still doing stuff on it.
+So I would not be surprised if in a year that they they implement stuff like that, like hover of her stuff and all that.
+I think that is the sorry I know there was some issues with my mouth with my mic, the well it.
+1:11:59
+Just it just sounded like you were a little, you know, further down.
+I think she did.
+She had.
+It was worth it for the Kitty.
+Cat symbols it was.
+Still you're still.
+Intelligible the so we had mentioned there is this this new change in Dwarf Fortress universe universe where in the last, I don't know, two years they've released this version through Steam.
+1:12:27
+It's the first paid version where you can only play it if you pay.
+It's it's actually not terribly expensive anyway, and it basically turned these two guys into millionaires overnight.
+Deservedly so.
+Absolutely.
+Deservedly so, right?
+1:12:42
+Yeah, and, and when I heard that news, like, I was so delighted.
+Like, oh, these, this has been their passion for so long.
+There's this wonderful fandom, and now it.
+Means they can being rewarded they and they can pay people to do a lot of stuff if you don't want to do it.
+1:13:03
+And so the, the benefit to us is now there is this production studio who spends all their time trying to figure out some of these, these UI issues.
+They're trying to find ways to basically make their, you know, the Steam, the Steam version exists side by side with the, the classic version.
+1:13:22
+You can still play the classic version.
+It's still updated at the same schedule as the Steam version.
+The the Steam version has all those sort of UI and graphical Polish to it, but you can still play the the game on on you know, without paying any money if you just.
+1:13:43
+Want on your old laptop?
+At your old house, my old 14 inch MacBook.
+But the, the, I think the the division of Labor very much is now the Adams brothers are kind of relying on Kit Fox to try and solve some of the, because these these UI issues are as old as the game.
+1:14:05
+Like there's interviews where he's, you know, trying to apologize to people for how hard the game is.
+He's like, well, you know, I can I could create a tutorial, but I don't want to tell people they have to press D to designate.
+Like, it's an insane, it's an insane menu, but it's just not where his passion is.
+1:14:23
+And so finding people who actually have those skills.
+Yeah, they're at the, the, the improvements are significant.
+But I, I can definitely see where your complaint is calling because it's, it's just not, it's not at the level of, of any game that you would expect to just play.
+1:14:42
+Like doing a deep clean of like a bathroom where you're like, well, it's not that bad.
+And then you start cleaning one part of it and you're like the contrast now, though, like now that I, I, I feel like in making the UI better, in some ways it made it like more aggravating to interact with it because it now I assume that it is all the way before I was like, well, it's an old program.
+1:15:07
+Like it, it like, you know, when I played video games from the 90s, I don't expect them to behave the way that a modern program does.
+And it's just part of the experience.
+So it's also hard that like Dwarf Fortress inspired Minecraft, it inspired Rim World, both of which are like these Titanic successes living in sort of the Dwarf Fortress legacy and both of which have like much bigger dev teams, much bigger amount of resources dedicated, those kinds of things I will say.
+1:15:38
+And so it's yeah.
+So it's hard that like if someone is like a big, big fan of Rimworld and that kind of very polished mouse driven UI first environment, they're like, oh, you know, I've, I've played Rimworld for 3000 hours.
+I think I've done everything I want to do in it.
+Let's try Dwarf Fortress.
+1:15:54
+Oh my God, this UI is awful.
+Well, yes, it is, but it is, I think, worth dealing with for the moment.
+Only 460 hours of Rim World, Scott, right?
+Well, you know that the general rim world addict, but well, between your hours of rim world and and factorial, probably 3000.
+1:16:13
+But but like with Dwarf Fortress, it's like 18 years being effectively solo dev by Tarn.
+And I think in it was only 2022 when they literally doubled their developer count to two people who who was who brought in this this one developer who'd worked on DF hack, which is another one of these like third party utilities that people say is like this.
+1:16:41
+Like you have to play the game with this for all the the quality of life stuff.
+I don't think you do technically.
+I can see why there's a lot of things to shortcut some of the annoying stuff about Dwarf Fortress, but as I mean, just going through this recent challenge of like, can I play this entire session on the Steam Deck?
+1:16:58
+And I totally could.
+Like it was kind of annoying to like to go and place a bed in a, in a location, select what material the bed was, go and place a bed in another location, select material, repeat, repeat, repeat, repeat for every like, migrant wave that came in.
+Yeah, it was tedious.
+Yeah, it was kind of annoying, but it also had this kind of like Zen aspect to it of like, I'm just going to click some buttons here.
+1:17:18
+That seems fine.
+And I know that like Rim World can like do that in like 3 seconds.
+Factorial has the blueprints to shortcut all that and that's fine and room and Dwarf Fortress does have kind of that stuff with DF hack.
+I know that like Colin, your argument was like, why don't they just put that stuff into the game?
+I think they are trending in that direction, yes, because Anna, Anna the the new developer that they brought in.
+1:17:40
+I was looking at like the development pace of like how many patches that they've had throughout the years and then like boom, you can see right when Anna was hired because it's like wow, like the development pace is like step tupled as a result.
+I.
+I want to say I will never say why don't they just have that done yet I I understand like how difficult it is to add things into legacy software which this absolutely starts qualifying as.
+1:18:06
+So like if I, I am sure the reason that a lot of these things don't exist is because it is technically difficult to add at this point.
+So I, I have great hope that it is, you know, I know it's still being actively worked.
+1:18:22
+So like my hope, that is in five years it is.
+God, a lot of these.
+Things.
+With the the the things that they have added in the Steam release, none of it really touches on how any of the simulation works.
+1:18:39
+It really is just AUI layer.
+And I think that there's so much that can be done just by by doing that and automating some of the just just some of the, the way that you interact with it does not need to be as baroque as it is.
+Yeah, I don't want them to like the the heart of the game is the simulation stuff.
+1:18:58
+Like I don't want the UI to start driving that.
+Like that would be even if it made the game a game that I enjoyed more, it would be worse for the world to have that game.
+You know, like I want to work fortress the way that it is it like it from the simulation level.
+1:19:18
+Yeah, I think so, as we're we're kind of talking more about stuff that you do in the game.
+My latest run in the game with my fortress Bald Mansions, I had set out with with the goal of you know, I I want to do like a military victory approach this time, instead of building like the world's tallest dwarven bookstore or my other approach was being for the for the winter season, being a dwarven Santa Claus of building as many toys as I could with a with a dwarf fortress.
+1:19:53
+But this time it was a military adventure and I'm like, OK, I'm gonna sent out to attack this goblin civilization of dread clasp across this this little valley here and wasn't technically at war with them yet.
+But I want, I think I wound up spending most of the playthrough of this time just like relearning all of the mechanics of like where do I put stuff like how does, how does this workshop take from this specific like a lot of it was like stockpiled logistics, but.
+1:20:20
+Part of it was also like, how do I drill through aquifers and then fighting that option of like just ignore the whetstone.
+A lot of it was like focusing on because I deployed in this area filled with fruit trees.
+It was very fun to see like the graphical nature of like the leaves of the fruit trees, like falling onto the ground and creating like little piles of leaves.
+1:20:43
+I thought was very it was very charming and it felt very lived in and simulationist, but like artistic that it that like it didn't need to that felt.
+Like dwarves, if your dwarves walk through a pile of leaves, they might trail some leaves on the tiles next to them as they go.
+1:21:04
+Down into your fortress.
+Yes.
+Yeah, which, as we all know, will become a fire hazard if any of them get set on fire with magma.
+But so I was, I was building out this fortress of like, OK, how do I get this thing up and running?
+It's sustainable.
+How do I create like, fruit, fruit wine and keeping all of my dwarves drunken and happy, especially the children.
+1:21:24
+And then I kept getting this constant stream of entertainers who wanted to petition resonance.
+So it wound up becoming almost like a party fortress where like 2 or maybe like a third of my civilization are just human bards and other like partygoers just drinking wine all day.
+1:21:41
+So I finally drove through the aquifer.
+I get to the caverns and then the my, my first dwarven party kind of explores starts mining some of these giant mushroom trees that exist down here for some extra wood.
+And by doing so, they awaken all of these elk birds that start running around and then just start running up through my fortress and, and scaring people and they're scared.
+1:22:05
+And it's just like a a, a literal like elk bird comes around the corner and just goes and then screams at a door from the door screams back.
+But they're currently running around my fortress completely uncontrolled.
+Then I get to the the the lower cavern layers.
+1:22:22
+I get attacked by some forgotten beasts, giant humanoids with two heads that I have to repel off.
+There was one I think like 8 year old boy who had faced off head to head to head against one of these ettens and it it ran away scared.
+1:22:40
+After he there's this little 8 year old boy dwarf chasing this giant 2 headed monster across the across the the surface.
+But then I get my my first goblin attack surprise attack by dread clasp which send in about 20 ish goblins with a big siege ram.
+1:23:01
+And I thought oh this is this is no problem.
+I got like 6 squads of dwarves ready to go.
+They've been training, they've been down in my in my little training, Marshall training in the Dwarven Dojo, in the dwarven Dojo, which I made sure to carve the ASCII dwarf face into the floor with different little.
+1:23:20
+Different snows.
+And so boy, they were ready.
+Except I had forgotten to give all of the squads except one armor.
+So when the goblins came around the corner, all these dwarves heroically ran for their lives to beat down these goblins and were shot down by so many goblin Archers.
+1:23:41
+But this the one squad, the Syrups of fog rolled through with their breast iron breastplates and swords and just cut down everything in their path totally uncontested.
+So now I am currently working on my iron industry where I have 7 metal workshops all going simultaneously with breastplate construction to get all these dwarves as as metal thrown up the horns as metal as possible in order to exact my revenge on Dread Clasp.
+1:24:10
+And I feel like this is, it's kind of like those are the sort of stories that Dwarf Fortress generates.
+Yeah, I'm taking a break from the the one I, I, I had a fortress that I was very excited about.
+1:24:26
+I had embarked on a volcano.
+I had encased the volcano, the the like open cauldron and what do you call it, the caldera of the volcano.
+I'd encased it in glass so that the magma crabs wouldn't crawl out and burn everything down.
+I was very excited and then some guests arrived at my fortress and it turned out they were a wear tortoise and they started biting people and and my fortress collapsed almost immediately.
+1:24:54
+So I I intend to return in fortress mode with some sort of a killer dwarf to kill off some of these wear tortoises so that I can reclaim the fortress.
+There's all of this stuff.
+You don't know what's going to happen until it happens, but I'm attached to this fortress.
+1:25:13
+I want to recover it, but I do it because every time I, I, I've tried to recover it just just re embarking, but there's these, these square tortoises just lying around.
+So I have to go through and kill it in first person mode.
+Yeah.
+I guess maybe another question here for Dan related to sort of these, these mechanics and things like that.
+1:25:34
+Like what what is it about Door Fortress and all these kinds of things that you interact with that that keeps you coming back because you've played this.
+I don't know how many millions of hours you've played Door Fortress for probably a lot.
+But like, what is it about all the stuff that keeps you coming back?
+1:25:50
+Is it like doing something slightly different?
+Is it about like, oh I really love this one aspect of the games and all everything in between?
+I, I mean, I do a lot of replaying of games just like a watch the same TV shows all over again.
+So like I'm, I'm playing, I'm playing Bart's Tale 3 right now.
+1:26:09
+It's a 35 year old game.
+It just the, the, it's scratching an itch.
+It is, it is a Zen activity to try and fill in an area with, you know, color matching your coffins to your, to your doors in, in your tomb area.
+1:26:32
+Like all of this stuff is, you know, it's, it's you, you're tending your little garden.
+And then it gets overrun by a forgotten beast.
+So I, I, it, it becomes it, it just becomes like, yeah, kind of a familiar thing after a while.
+1:26:48
+So I don't know if that's anything to recommend the game itself more than just how I like to play a game.
+I mean, it's like sometimes in Factorio when I'm playing, I'm like, I'm just sitting here watching my factory run.
+Like, I'm not really like, you know, like, oh, is this gonna match up to this?
+1:27:07
+And like I, I assume that you can get to a point in your fortress where you're just kind of watching it hum along efficiently for a little bit and then you decide you want to make a Spire to kill the gods or.
+So, yeah, I mean that that that is kind of the to the degree, to the extent that there's a gameplay loop, you you realize there's a problem, you find a way to sort of create a system that that problem won't be an issue anymore.
+1:27:31
+And then you you expand your horizon a little bit.
+So I was having, I was having problems with seed storage, so I had to start creating bags to put my seeds in.
+And so then I had to like build up my, my leather working and my, my cloth making industry.
+1:27:50
+Like all of this stuff just sort of leads into the next and it's fine if you don't have all your seeds organized properly, But you know, if, if you want your, if you want your farming industry to work properly, the seeds need to be near the farms.
+1:28:07
+And it just none of this stuff matters if you're choosing to play the game in a different way.
+But you can just sort of try and fine tune any aspect of what's going on with your fortress.
+Yeah, you you could almost completely ignore like all the nobles.
+1:28:24
+You could ignore like the entire defense of your fortress and just wait for goblins to come and mow it down.
+I do really like that as the game scales and you get up to like 250 dwarves, it almost just kind of looks like some sort of cellular Organism that like you can see all the little like mitochondria running around the the doing their thing and all these, these little cells interacting with each other and it it feels like this actual living Organism that you are.
+1:28:56
+It is very much like an anthill.
+And you don't you don't control an individual dwarf.
+I don't think we've touched on this in the fortress mode.
+You don't control individual dwarves at any level.
+You you set where you want, you know, a piece of furniture to be built or where you want what you want to be built in a workshop.
+1:29:16
+And then you can set like that certain dwarves will do certain skills or will work in this this workshop.
+But all of that is basically basically just decided by the individual little dwarf, like whether that's something that they intend to do.
+Yeah, it it is very much like an anthill, I think.
+1:29:36
+Is there anything?
+Else we want to touch on before we get to final thoughts and rankings at all.
+Yeah, I got a little bullet pointed list of some wacky wild dwarf shenanigans that collected.
+Sort of as I mentioned previously, my first exposure was green tech stories, and so I dug some of those up and found some new ones.
+1:30:02
+So here's a quick little ditty about a dwarf that was catapulted into the ceiling by a drawbridge raising and he was well, exploded into gore.
+Of course.
+Here's a YouTube video about like a fortress that because of the random generation of like, hey, what materials are available, you know, in in the earth here it was a very lead based fortress and like everything was made out of lead.
+1:30:31
+All the surfaces were led, all the casks that held alcohol and things were made of lead And this fortress was humming along.
+And you think that might be, you know, you think it might be a problem.
+People, you know, historians think that led to the downfall of the Roman Empire in part.
+But in this case the local the the the king, the dwarven king from from the civilization that this the original dwarfs that founded the new fortress.
+1:30:59
+He came up, he showed up and hung out and drank some of that leaded wine and declared that this fortress would be the new capital and took up residence in the lead fortress.
+There was I believe the same YouTube.
+1:31:16
+He was having some issues with various troublemakers in the dorm fortress.
+And to deal with those troublemakers, he had a dedicated executioner monkey who would pull a lever that would drop the dwarf down like, you know, 10s of thousands of feet or whatever to kill them.
+1:31:35
+And then I talked to a friend of mine, that same friend who was in my D&D group, original D&D group, and asked him about any, you know, personal fun, wacky stories.
+And he told me about an instance where he had an infestation of vampires in his Fort and he was having trouble dealing with them.
+1:31:54
+And it was bringing the whole vibe, the whole mood.
+Because there is of course a little mood meter up at the top of the UI that indicates like, you know what's how people are feeling.
+And the mood was going down.
+The non vampires were very not feeling good.
+So what he ended up doing was like there was there's some weird wackiness with like how cages work in the game.
+1:32:15
+I don't know if this whacking is still exists as prominently, but if a creature is in a cave or in a cage, they're held in a cage.
+At least during this iteration of the game, they did no longer needed to eat.
+They weren't hungry.
+So hey, perfect, you take all these hungry vampires, you put them in these cages.
+1:32:32
+And then he built he built a mine shaft that went down miles and miles and miles.
+And then he just, you know, cask of just Edgar Allan poed them down into the wall and stuck them in a bunch of cages and buried them up.
+1:32:50
+And that brought up the happiness of the entire.
+Yeah.
+And everyone was was.
+Yeah, that's right.
+Yes.
+So true.
+And lastly, there is the tale that I dug up on Reddit about a dragon attack.
+1:33:09
+That's right folks, the dragon showed up and was laying waste to this fortress and the guards set out to battle them, led by a one eyed veteran guard captain who ultimately at the climax of the battle.
+What what what happened?
+1:33:25
+The way that this this story emerged is that suddenly the the dragon was dead and the and the players like, well, what happened?
+Let me go into the log and figure it out.
+Well, apparently the so we found the dragon corpse like tons of levels below and it's like, well, how the heck did he get there and why is he dead?
+1:33:43
+The one eyed eye patch wearing grizzled veteran captain left off of a tower and struck the dragon in the head and wrote it down like Gandalf style to the bottom where boom, the dragon was killed and the veteran captain barely survived.
+1:34:01
+Barely survived and you know, got to go on to retirement.
+So that's a little collection of the wacky wild stuff that can that can happen in this game.
+And on this topic, a real quick Dan, I wanted to ask you about Speaking of old versions of the game, I want to ask you about one of the most dangerous creatures in dwarven in Dwarf Fortress history.
+1:34:20
+That would be the dreaded carp.
+The carp.
+Tell us a little bit about the carp.
+I believe they have been nerfed a little bit, but yeah.
+They needed to be nerfed because at one point they were the apex predator of the world practically.
+So yeah, I mean, Dwarf Fortress is a grid, and the dragon that you're talking about, even though it might be modeled as being enormous, still only occupies 1 cell of that grid.
+1:34:50
+But each of the individual people are.
+There's a system by which creatures are shown what size they are.
+Well, dwarfs are little and carps are big.
+So often at the beginning of a fortress, one of the ways that you'll produce food is your dwarves will fish.
+1:35:08
+They don't need fishing line or you know, lures or anything.
+They just go and dip their beards into the water and pull a pull a fish out.
+But the, if you embark and there are carp or Pike or any other kind of large fish, those creatures don't want to be eaten and they can overpower your dwarf and then pull them into the water and crown them.
+1:35:30
+So yeah, you definitely need to be.
+So basically what what has happened is most of the fish in the game are now treated as vermin, which is a creature type which is so small that it usually is not shown on the screen.
+And so they're, they're fishable.
+1:35:48
+You can still produce fish, but you don't see the carp.
+But, you know, you might still embark and there's a river and the river has hippos or alligators or, you know, fish people that you have to figure out how to how to interact with.
+But yeah, I think that that I haven't had trouble with with carps or Pikes lately.
+1:36:06
+In in quite a while there's some very good fan art of dwarves being menaced and haunted down by.
+No, it was, it was like you just restart the fortress and.
+Restart this.
+Is going to embark somewhere else.
+I was reading some explanation, I don't know how accurate it was but something about how like it seems like the fish is swimming around.
+1:36:25
+It counted like as as exercise.
+So it was like building strength and it became like a Super Howard melee combatant and.
+And that may be that may be where the distinction of, you know, whether something's treated as a creature or a vermin comes in, like whether they're developing skills.
+1:36:43
+Because I've on my current game, I have some war tyrannosaurs who are part of my part of my Fort because I embarked with the civilization that had tame tyrannosauruses.
+And they are like, you know, one is 4 years old and one is 12 years old.
+1:37:01
+And the one that's 12 years old has more experience and has it, it, I, you know, it, it just the fact that that is modeled, it's not just an interchangeable creature is pretty delightful.
+Pretty darn delightful.
+Perhaps.
+1:37:17
+Judgment we must.
+Yeah, judgment must be.
+Done.
+OK.
+Yeah.
+So in typical grogopod fashion Will slap whatever kind of numbers or noble dwarves have a have assigned to things on here going worst to 1st and we'll we'll let our special guest Dan have the final word at the very end to correct any all of the wrong things that we'll have said.
+1:37:42
+But but surprisingly, Colin, let's have let's kick us off here it.
+It hurts me to be the the worst and it hurts me to give it a, a 7.7 because like I, I don't know if there's any other game that I want to like more than I want to like to our fortress.
+1:38:01
+Like I want to give it a 10 out of 10 because I want it to like it satisfies so many things that I feel like I want out of a game.
+But there's just enough like friction in playing it that it maybe if I played it like another 50 hours, I would get over the hump of that just by brute force memorization.
+1:38:27
+But it's each time I'm like starting to get into something, some other thing pops up that just takes me out of it.
+And it's like frustrates me in a way that because it, it feels overcome able, like it shouldn't, it shouldn't be there.
+1:38:45
+Like the trading menu.
+How are they organized?
+How how are these goods organized?
+It's like it's not alphabetically.
+Sometimes they're in bin, sometimes they're not.
+It's not by category exactly.
+It's I think by the order in which they were brought to the depot for your stuff and then just random order for the but yeah, like so there there's a there's a complaints there.
+1:39:11
+But on the other hand, then it is wonderfully, delightfully weird.
+There's so much stuff going on in the simulation that I I like the stories that come out of it.
+Like I don't think there's any other game that I have encountered that has more to give in terms of like the content output that comes out of it.
+1:39:34
+That's unrelated to my personally playing it like Andrew didn't mention, but like the first one, the first story I've heard was Boat Murdered, which is has its own Wikipedia page.
+Like there aren't that many video games out there where a communal playthrough of a run of it has a Wikipedia page.
+1:39:55
+Like a well sourced documented Wikipedia page of its own.
+So like.
+I'm giving it a 7.7 with somewhat a sad heart.
+I want to like it more.
+I think it will actually probably continue to become the game that I want it to be.
+You know, there are other games where I feel sad and like, oh, this could have been such a great game, but it wasn't unlike that.
+1:40:16
+I feel like For Fortress is pretty good game now.
+If you have the time to invest in it, it can be a great game and I think it will become a great game for everyone at some point at 202035.
+Andrew.
+Well, Dan, you haven't been on the show before, so you might not be aware that this is less of a review show and more of a simulation of a review show.
+1:40:38
+And I didn't actually join the podcast for a little while.
+And well, my Co host had sort of an imperfect simulation of how to rank these games.
+And then I said, OK, well, I guess I'll just get on board and do this.
+And as soon as I adopted this outrageous method, they changed it on me.
+1:40:55
+So I was tricked.
+And so my scores can't be trusted and are all wacky and let's not pay too close attention to it.
+But bottom line is this is almost cracking.
+This is all very it's bumping up against my top ten.
+And I'm like, I mean, the grand scheme of things, I barely played this game, but like it has been like this cultural force, this video game presence it, this legendary status, Dwarven dwarf and forge.
+1:41:22
+Excuse me, that's a different product.
+Dwarf Fortress.
+Rather, Dwarf Fortress is so entertaining that you barely even need to play it.
+As mentioned previously, you can be experienced and enjoyed in so many different ways.
+It's so gratifying to see that the people who have worked so hard on it are now able to, you know, kind of put everything into it.
+1:41:42
+And as you pointed out, Dan, now everyone is benefiting from the fact that they have money and an actual development team and so much art.
+There's so many sprites.
+It's it's it's super impressive.
+It looks great.
+The so I'm giving it a pretty high score just based on like it's super heavy Rep.
+1:42:03
+But I do need to take into account a little bit my personal, my personal tastes of, of video games moment to moment.
+I don't find playing Dwarf Fortress super exhilarating for my FPS meathead brain.
+So I did have to put Doom the rogue like just a little bit ahead of it.
+1:42:22
+Dwarf Fortress is coming in with 8.11 Andrew points, making it an A tier game.
+Easy A tier right behind Dumarel, right ahead of Warhammer 40,000 Dark Tide, which is saying something because Dark Tide is like my number one most played game this year.
+1:42:39
+Dwarf Fortress.
+It is it's, it's, it's a legend.
+It's the legend folks.
+And I think the legend's just going to grow and grow and grow.
+And we're going to see lots of wall etchings and monuments and poetic ballads sang about it on all sorts of wacky, wild, but technically feasible dwarven instruments for generations to come.
+1:43:05
+I'll go next.
+I am giving Dwarf Fortress, sadly a 9.4 out of 10 on the Scott scale.
+This would be Dwarf Fortress would be my number one game of the podcast.
+But, and I say it like again, another kind of painful anguished, but I'm like, I'm holding the Dwarf Fortress T-shirt right now.
+1:43:28
+This was my gateway game into roguelikes.
+I love Dwarf Fortress's journey.
+I love the like, just all, every little aspect about it.
+And normally I hate, hate, hate, hate hate, hate games in which I have to manage farming, have to manage people's happiness, bow ring.
+1:43:47
+But there's something about Dwarf Fortress that just feels like no, but they're they're the ones doing it for me and it feels very hands off in a delightful way.
+So 9.4 for me ties Dwarf Fortress with a bunch of other games like Dead Cells, Noita, Risk of Rain 2 just barely ahead of Hades 2, which might be my my most played game of the year so far.
+1:44:09
+I guess we'll have to, I don't know.
+Well, I guess we'll have to see what this Dwarf Fortress played through.
+But but yeah, I mean, it would be my number one game of the podcast if not for the menu system.
+And I know that this is a thing that people talk about a lot.
+And I know that this is a thing that it's gotten miles better than where it was before.
+1:44:28
+I think it still has a ways to go, but the, and it's, it's, it's like very like Colin was saying kind of minute stuff about like, oh, stone pots are classified as a furniture, but it's not really a but like they'd show up in like 3 different other menu systems.
+1:44:44
+And like the categorization, particularly as someone who used to work in a library is very frustrating.
+Like just tell me all the things that it could be.
+And like, why can't I just control F and find the pot and put it here and do the thing that I wanted to.
+And again, this is a, it's sort of like living in the shadow of like these other games that have come after it.
+1:45:04
+And it was developed by one dude for almost 20 years.
+And I, I think it, you know, for better or worse, it, it, it kind of shows that to some degree.
+But I think as the team expands, I think these are all things that could be fixed.
+I think all of my nitpicks about it are just things that can be, you know, easily polished up with time.
+1:45:24
+But yeah, the Polish is, is you can notice the parts of the fortress that are rough hewn and the other parts that are, are well polished and engraved.
+But the goods here, there's a lot to like about Dwarf Fortress.
+If you can get kind of over that initial hump of, Oh my God, this is so complicated.
+1:45:42
+It's maybe the most creative story generating piece of software ever designed.
+I think if you can kind of interface with it and see the systems that are coming out of it, it's unparalleled with that kind of stuff.
+The Kit Fox remaster that has been put out on the Steam release, $30 might sound like a lot, but for me, it felt like this was like me giving back to the devs for like 20 years of of like, like creating the goodwill and like the heart of roguelikes, which is this kind of community driven development.
+1:46:18
+Like they're, they put their heart and soul into this game.
+And 30 bucks was an easy price for me to say Yep, absolutely.
+And I've definitely gotten more than $30.00 of fun for me out of it.
+I think the soundtrack to this game is incredible.
+There is no need for the premium version of steam to have this heart of the soundtrack to it.
+1:46:37
+But it's it's so it's so no good with its dwarfiness.
+We didn't really talk much about the sound or soundtrack, but there's like, if you have someone singing in your fortress, like the, the soundtrack will come out of it'll be like, and this was in a recent update only.
+So, you know, go back and and play it if you haven't seen this.
+1:46:54
+But like the sound will be like localized from like that one little entity singing.
+And if you scroll away, like you can hear the soundtrack playing like off to the left side of your speakers.
+And you know, it's, it's just like such an evocative little detail.
+I think the pixel art for this release is amazing.
+1:47:11
+Like there's a lot of games that do this kind of like fantasy SNES style pixel art, but the way that it's incorporated with the procedural generation and the way that it's presented in, in just a very Dwarf fortress way.
+Like the as the people in the, as your dwarves get older, their beards get longer and they get grayer.
+1:47:30
+Like great little details like that.
+Amazing, love that stuff.
+I think the wiki for this game is a heroic resource because maybe the game is borderline unplayable without it, but it's so detailed.
+Like there are flow charts for possibly every little thing you could think about.
+1:47:48
+Like how do I get my armor industry up?
+How do I do a a a plant farming industry?
+What's like, how do I do clothing and dyes and stuff?
+You got a boy, you got a flow chart for everything there.
+This game truly feels limitless.
+It may be limitless and it's complexity also, but you know, I'm I'm willing to to jump into that and seeing just kind of where it takes me.
+1:48:13
+And I feel like every time that I've jumped into Dwarf Fortress and gotten invested in it, it's always taken me in a new interesting and unique direction that I never thought it would.
+So I think overall, Dwarf Fortress for me is something like a foundational gaming pillar.
+1:48:28
+Maybe it's not something that's for everybody, and that's OK, but it's legacy and its impact that it's had on video gaming, on roguelakes in particular, is like a central pillar to the genre, and I'm very glad that we've gotten the opportunity to talk at least about one part of it.
+1:48:45
+We've been going two hours just on one mode of the game.
+Like there's so much to uncover and unpack here.
+I think the chord looks loops to this game are very fun discovery building out these kind of industries, fighting monsters and and learning from your mistakes and watching stuff just spectacularly fail.
+1:49:01
+Like oops, I flipped this lever and now my my fortress is flooded with with muddy carp or lava men or things like that.
+It's just it's it's so much fun.
+So overall, yeah, I think this would be my number one game of the podcast if those little things about like, you know, at the trade depot, like I want to sort by the total value of the stuff, but it's showing me like all the like, I don't care what's made of Birch versus Pinewood, right?
+1:49:31
+Just show me what's what's organized by the most valuable stuff.
+So I think those are all fixable problems.
+I'm excited to see where this game goes in maybe like the next 10 years or so as they expand out the dev team and all that.
+But gosh, I mean, I'm glad we're doing a Part 2 on this because there's, I have 25 pages of notes on this game and I, we barely touched on half of them.
+1:49:51
+So yeah, it's, it's a top tier game for me.
+I'm glad that we've we've had the the time to cover it.
+Stay tuned in 3/4.
+For.
+US next year when will you do the fortress mode?
+Or adventure mode or Dan Adventure mode?
+1:50:07
+Yes, Dan takes out where?
+Where does kind of Dwarf Fortress sit in your pantheon of of of games?
+How does it rank relative to roguelike games that you've played?
+I mean, I, I came to Dwarf Fortress because I love roguelikes, right?
+1:50:24
+So I, I played a lot of Aangband and I, I think it was, I think I had done a search of like modern ASCII games in 2007, which is what led me to the game.
+So it, it's, it's right there in the list.
+It, it's definitely something that I, I just keep coming back to.
+1:50:43
+I'm very excited about the, the, the premium release.
+I think they've added so many good quality of life changes.
+It is visually attractive.
+I, I still like aesthetically the, the old sort of ASCII grid just because I, you know, stared at it for better part of two decades.
+1:51:02
+But the, the, the art is like just remarkable and the level of detail, like you mentioned that, you know, you've got 1000 little dwarfs running around.
+They all look different.
+And if you examine them, then they'll it'll the the the actual art of what has been produced on screen is like reflected in the what's being said about the, the dwarf in their in their description.
+1:51:29
+But the fact that they're actually were models for the we're tortoises that overran my my fortress.
+They were terrifying.
+All of this is just all of that just sort of creates this level of unexpected fun for every way through every new fortress that you build.
+1:51:48
+I would just recommend, you know, it can be a huge learning curve and if you're just in it for the, you know, for how stories get produced, there are tons and tons of that stuff out in the community.
+The one I would just sort of recommend is there's a YouTube creator called Crog Smash, Scrugg Smash, who does like artistic recreations of different dwarf stories that he's created.
+1:52:20
+He's also very good at the game, but that's he does a very good job of, of telling you of showing you how the stories can be, can be gleaned from the game that's being played.
+So I, since the, since the Adams brothers became millionaires, they have both said, you know, this is probably what I'm going to be doing for the rest of my life.
+1:52:41
+This is my legacy.
+I'm, I'm going to be playing this game probably for the rest of my life.
+And I'll be following with them as they, as they continue to update it.
+And I really do hope that they are able to get the, the, the UI to a point where it's not, not so intimidating and so just ridiculous because I, I do want people to be able to, to have fun with this game.
+1:53:07
+Sweet.
+Well, as we wind down here some similar games to Dwarf Fortress to check out, but there are none.
+There are no similar games to this because how could there be?
+But there are some that if you squint hard enough can be you can kind of see like why I sort of included them on this list.
+1:53:25
+So previous episodes we did one on Rim World, which we knew that we were going to do Dwarf Fortress.
+So we opened up the the floodgates.
+We we attached the, the lever with the, the stone mechanisms and we open up the floodgates to to talk about Rim World related to flooding.
+1:53:42
+We also talked about against the storm way back when, which I think I was the only one that liked that game.
+But that one is another kind of unit, like offhand, like let the units do their do their thing to kind of satisfy the objectives.
+Much more roguelikey in that you're going on sort of like individual runs of objectives.
+1:54:03
+But there's other games on this list that again, there's there's varying flavors to how these could be similar or not.
+But one that comes up a lot is Ellen or Ilona, which is the free version, which is like a JRPG kind of Dwarf Fortress adventure mode analog to some degree.
+1:54:25
+It's very, very open world.
+It's very you can kind of do anything world game in it.
+Unreal World is another one that's like a Bronze Age Dwarf Fortress adventure mode, but in terms of like the colony SIM aspect of it.
+I think conquest of Elysium keeper RL rogue Fort was was one that came out recently.
+1:54:47
+Rogue Fort had much as you might, you might think has a lot to do with cheese making.
+So it's like what if what if fortress, but like all about the cheese making industry.
+There's one rise to ruins.
+There's one Ember Outpost and then then there's one that I think kind of leans more into like the Dwarf Fortress Legends mode, which is very interesting, but is another kind of weird bespoke beast called Ultima Ratio Regim, which I don't know if it actually has any quests in it per SE or if they were planning on adding quests very recently.
+1:55:18
+But it's this game.
+It's like a very like narratively procedural storytelling game that is not very like combat focused, but is another kind of like one of these weird bespoke experiments of procedural generation that is, it's such its own bizarre flavor.
+1:55:36
+So so keep an eye out for any of those games, particularly with the Steam sale going on right now.
+And I'm sure we'll, you know, revisit that list for for more of an adventure mode take when we get to the procedural myth and magic stuff coming up soon.
+1:55:53
+But, but winding down here, Dan, thank you for being our our expert dwarf on the on the pod, our visiting scholar, as it were.
+Anything you want to plug or shout out as we as we wind this episode down?
+1:56:12
+I don't think so.
+Thanks for having me on.
+Always happy to talk to Board Fortress and definitely looking forward to the Myth of Magic release.
+You want to check out Dan's episode?
+Oh yes, Woody's podcast It is.
+Let's see your episode number.
+1:56:28
+Oh, I don't know.
+It's in here someplace.
+Well, it's, I mean, it's the only one for it's it's the only one that's dwarf and forge related.
+Beyond 64 Dwarf Fortress with Scott Berger and Dan Reece can be found easily enough on the Internet's The Ultra 64 Podcast.
+1:56:47
+Yes, I'll link it.
+What were?
+The results?
+Well, no, actually, it might be a spoiler.
+Woody was very, very frustrating.
+Yeah, I'm surprisingly sad.
+Well, that sounds that that could be.
+That could be a recipe for.
+I think he also gets frustrated with a game that you can't finish and win.
+I think that's.
+It.
+1:57:05
+Ain't like battle Toads in that way.
+There's no there's no victory cinematic.
+Real quick, I have a plug.
+My wife and I are doing some Twitch streaming.
+If you want to live vicariously through us as a person who is able to play Grand Theft Auto 6, come check it out.
+1:57:26
+We're, we're doing some, some streams at twitch.tv/elaine and Andrew and it's been a hoot so far.
+Because that's, that's Speaking of, of wacky wild things that can happen.
+Grand Theft Auto 6 There's there's a lot going on there, and yet it's still not in as deep a simulation as Dwarf Fortress.
+1:57:51
+Well, awesome.
+That's going to wind down our extreme extremely bespoke masterwork episode Part 1 on door Fortress.
+Thanks again, Dan for being here.
+You can find if you want to send in your if you want to send in your fortress history legends to the podcast, you can send that to our e-mail grogpodzone@gmail.com.
+1:58:15
+Our Mastodon Grogpod at game dev dot place and the website that is all the stuff you can just go there to find.
+Everything is grogpod dot zone.
+I did have one shout out I wanted to do real quick.
+I had gotten stuck in my fortress one time because I was wondering why are my dwarfs just kind of standing around not doing anything?
+1:58:36
+They're starving to death.
+What's going on here I popped into the door Fortress discord and a user named Grendel was more than happy to jump in and help me debug my world.
+So I, he downloaded my world file and was jumping in the fortress.
+He was poking around.
+1:58:51
+He's like, yeah, you got your dwarf set into a Burrow.
+That's that's the problem.
+I'm like, Oh yeah, of course.
+Because of that first forgotten beast attack.
+I mean, the emergency bunker room.
+So, so shout out to Grendel for for helping.
+Thank you.
+Grendel.
+1:59:06
+That was quite frustrating, but but yeah, the the Dwarf Fortress, the Kid Fox Discord, great resource for getting people's help on stuff there.
+Between that and the wiki and all the other resources that exist out on the Internet for Dwarf Fortress, just an amazing kind of ecosystem and community out there willing to help with whatever sort of Faye mood that has encountered you.
+1:59:28
+But that's going to wind down our Dwarf Fortress episode.
+Thanks everyone for sticking in for so long, especially with me with the power being out here.
+Half a million people in the Seattle area out of their power this weekend because of the epic snowstorm.
+And I'm recording through my Wi-Fi hotspot, hotspot on my phone, connected to my laptop, surrounded by LED candles and a very deep in the dwarven minds here, Grog Pod Studios.
+1:59:52
+So I appreciate everyone taking the time to find all the scheduling and stuff to make it happen.
+But our next episode, it's going to wind down Season 4 of the Grog Pod.
+We are revisiting all of our top games of the season.
+Of which, oh, of which I totally skipped it.
+Dwarf Fortress will be one of them.
+2:00:09
+I was on, I was worried that it wasn't gonna make the cut, but Dwarf Fortress wound up being our number 12 game of the podcast out of 108 that we've reviewed so far.
+So very excited to to revisit that during the Omega Bowl on our next episode, where we pit all of our top games of the year against each other and kind of have have a time to to revisit them, which is nice, But but that's enough of us blathering on about all that.
+2:00:40
+Stay tuned for our next episode of recap.
+In the meantime, we'll play out with some some music for you to to dig deep into the earth, find some adamantine Spires, and see what kind of juicy circus clowns lie within.
