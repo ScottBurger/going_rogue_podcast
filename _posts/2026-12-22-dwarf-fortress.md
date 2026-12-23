@@ -46,8 +46,7 @@ Strike the Earth! The great roguelike Dwarf Fortress has come: an enormous colon
 * 42:13 - Fortress Mode Begins: Wagon, Digging & Tutorial Limits
 * 54:57 - Strange Moods, Cavern Layers & Dangerous Adamantine Spires
 * 1:08:10 - UI Critique: Buried Information & Kitfox's Steam Polish
-* 1:29:36 - Dwarf Stories: Vampire Cages, Lead Fortress & Dragon Slaying
-* 1:34:20 - The Dreaded Carp
+* 1:29:36 - Dwarf Stories: Vampire Cages, Lead Fortress, Dragon Slaying, The Dreaded Carp
 * 1:34:45 - Rankings & Final Thoughts
 * 1:49:47 - Similar Games & Show Wind Down
   
